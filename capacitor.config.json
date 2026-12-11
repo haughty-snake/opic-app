@@ -1,0 +1,6 @@
+{
+  "appId": "com.opic.alcoach",
+  "appName": "OPIc AL Coach",
+  "webDir": "dist",
+  "android": { "allowMixedContent": false }
+}

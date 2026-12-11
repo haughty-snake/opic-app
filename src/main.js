@@ -1,0 +1,60 @@
+import './styles.css';
+import { stopSpeaking } from './lib/speech.js';
+import home from './views/home.js';
+import roadmap from './views/roadmap.js';
+import cards from './views/cards.js';
+import patterns from './views/patterns.js';
+import grammar from './views/grammar.js';
+import listening from './views/listening.js';
+import speaking from './views/speaking.js';
+import mock from './views/mock.js';
+import scripts from './views/scripts.js';
+import dialog from './views/dialog.js';
+import settings from './views/settings.js';
+
+export const ROUTES = [
+  { path: 'home', label: '홈', ico: '🏠', view: home, group: '학습', tab: true },
+  { path: 'roadmap', label: '로드맵', ico: '🗺️', view: roadmap, group: '학습' },
+  { path: 'cards', label: '단어·숙어', ico: '🧠', view: cards, group: '기초 체력', tab: true },
+  { path: 'patterns', label: '회화 패턴', ico: '🧩', view: patterns, group: '기초 체력' },
+  { path: 'grammar', label: '말하기 문법', ico: '🏗️', view: grammar, group: '기초 체력' },
+  { path: 'listening', label: '듣기·받아쓰기', ico: '🎧', view: listening, group: '훈련', tab: true },
+  { path: 'speaking', label: '쉐도잉·말하기', ico: '🎙️', view: speaking, group: '훈련' },
+  { path: 'dialog', label: '대화 롤플레이', ico: '💬', view: dialog, group: '훈련' },
+  { path: 'scripts', label: '문제은행·템플릿', ico: '📚', view: scripts, group: 'OPIc 실전' },
+  { path: 'mock', label: '모의고사', ico: '⏱️', view: mock, group: 'OPIc 실전', tab: true },
+  { path: 'settings', label: '설정·백업', ico: '⚙️', view: settings, group: '기타', tab: true },
+];
+
+function renderNav(active) {
+  let html = `<div class="brand"><img src="./icon.svg" alt=""/><span>OPIc AL Coach</span></div><nav class="nav">`;
+  let g = '';
+  for (const r of ROUTES) {
+    if (r.group !== g) { g = r.group; html += `<div class="nav-group">${g}</div>`; }
+    html += `<a href="#/${r.path}" id="nav-${r.path}" class="${r.path === active ? 'on' : ''}">${r.ico} ${r.label}</a>`;
+  }
+  document.getElementById('sidebar').innerHTML = html + '</nav>';
+  document.getElementById('tabbar').innerHTML = ROUTES.filter((r) => r.tab)
+    .map((r) => `<a href="#/${r.path}" id="tab-${r.path}" class="${r.path === active ? 'on' : ''}"><b>${r.ico}</b>${r.label.split('·')[0]}</a>`).join('');
+}
+
+let cleanup = null;
+function route() {
+  const [path, qs] = (location.hash.slice(2) || 'home').split('?');
+  const r = ROUTES.find((x) => x.path === path) || ROUTES[0];
+  if (typeof cleanup === 'function') cleanup();
+  stopSpeaking();
+  renderNav(r.path);
+  const root = document.getElementById('view');
+  root.style.animation = 'none'; void root.offsetWidth; root.style.animation = '';
+  cleanup = r.view(root, new URLSearchParams(qs || ''));
+  window.scrollTo(0, 0);
+  document.title = `${r.label} · OPIc AL Coach`;
+}
+
+window.addEventListener('hashchange', route);
+route();
+
+if ('serviceWorker' in navigator && location.protocol.startsWith('http') && !location.hostname.match(/localhost|127\.0\.0\.1/)) {
+  navigator.serviceWorker.register('./sw.js').catch(() => {});
+}
