@@ -38,9 +38,24 @@ function renderNav(active) {
     html += `<a href="#/${r.path}" id="nav-${r.path}" class="${r.path === active ? 'on' : ''}">${r.ico} ${r.label}</a>`;
   }
   document.getElementById('sidebar').innerHTML = html + '</nav>';
+
+  let topbar = document.getElementById('topbar');
+  if (!topbar) {
+    topbar = document.createElement('header');
+    topbar.id = 'topbar';
+    topbar.className = 'topbar';
+    document.getElementById('app').prepend(topbar);
+  }
+  const cur = ROUTES.find((r) => r.path === active) || ROUTES[0];
+  topbar.innerHTML = `
+    ${active !== 'home' ? `<a href="#/home" class="top-btn" aria-label="홈으로">‹</a>` : `<img src="./icon.svg" class="top-ico" alt=""/>`}
+    <div class="top-title">${cur.label}</div>
+    <a href="#/settings" class="top-btn" aria-label="설정">⚙️</a>
+  `;
+
   document.getElementById('tabbar').innerHTML = ROUTES.filter((r) => r.tab)
-    .map((r) => `<a href="#/${r.path}" id="tab-${r.path}" class="${r.path === active ? 'on' : ''}"><b>${r.ico}</b>${r.label.split('·')[0]}</a>`).join('')
-    + `<button id="tab-more" type="button"><b>☰</b>전체</button>`;
+    .map((r) => `<a href="#/${r.path}" id="tab-${r.path}" class="${r.path === active ? 'on' : ''}"><b>${r.ico}</b><span>${r.label.split('·')[0]}</span></a>`).join('')
+    + `<button id="tab-more" type="button"><b>☰</b><span>전체</span></button>`;
 
   let drawer = document.getElementById('mobile-drawer');
   let backdrop = document.getElementById('mobile-backdrop');
@@ -53,8 +68,8 @@ function renderNav(active) {
     drawer.className = 'drawer';
     document.body.append(backdrop, drawer);
   }
-  drawer.innerHTML = `<div class="row" style="justify-content:space-between;margin-bottom:10px"><b>전체 메뉴</b><button id="drawer-close" class="btn ghost small">닫기 ✕</button></div>
-    <div class="drawer-grid">${ROUTES.map((r) => `<a href="#/${r.path}" class="${r.path === active ? 'on' : ''}">${r.ico} ${r.label}</a>`).join('')}</div>`;
+  drawer.innerHTML = `<div class="sheet-handle"></div><div class="row" style="justify-content:space-between;margin-bottom:12px"><b>전체 메뉴</b><button id="drawer-close" class="btn ghost small">닫기 ✕</button></div>
+    <div class="drawer-grid">${ROUTES.map((r) => `<a href="#/${r.path}" class="${r.path === active ? 'on' : ''}"><b>${r.ico}</b><span>${r.label}</span></a>`).join('')}</div>`;
   const toggle = (open) => { drawer.classList.toggle('open', open); backdrop.classList.toggle('open', open); };
   toggle(false);
   document.getElementById('tab-more').onclick = () => toggle(!drawer.classList.contains('open'));
