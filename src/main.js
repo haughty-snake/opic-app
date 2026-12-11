@@ -1,5 +1,7 @@
 import './styles.css';
 import { stopSpeaking } from './lib/speech.js';
+import { subscribe } from './lib/store.js';
+import { autoBackupSilent } from './lib/backup.js';
 import home from './views/home.js';
 import roadmap from './views/roadmap.js';
 import cards from './views/cards.js';
@@ -73,6 +75,7 @@ function route() {
 }
 
 window.addEventListener('hashchange', route);
+subscribe(() => autoBackupSilent());
 route();
 
 if ('serviceWorker' in navigator && location.protocol.startsWith('http') && !location.hostname.match(/localhost|127\.0\.0\.1/)) {

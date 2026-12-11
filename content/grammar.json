@@ -1405,6 +1405,396 @@
           "en": "We managed to meet the deadline, which was a huge relief for the whole team."
         }
       ]
+    },
+    {
+      "id": "g38",
+      "title": "사역·지각동사 (make / let / have / see / hear)",
+      "level": "IM2",
+      "stage": "고등 필수",
+      "summary": "남에게 ~하게 시키거나 허락할 때는 **사역동사(make/let/have) + 목적어 + 동사원형**, 보고 들은 장면을 묘사할 때는 **지각동사(see/hear/watch) + 목적어 + 동사원형/-ing**를 씁니다.\n스토리텔링에서 상황 묘사를 훨씬 생생하게 만들어 줍니다.",
+      "points": [
+        "make + 목적어 + 동사원형 (강제/감정 유발: made me wait / made me laugh)",
+        "let + 목적어 + 동사원형 (허락: let me know / let me go)",
+        "have + 목적어 + 동사원형 (부탁/지시) 또는 p.p. (수동: had my hair cut)",
+        "see/hear/watch + 목적어 + 동사원형(전체) / -ing(진행 중인 장면)"
+      ],
+      "drills": [
+        {
+          "ko": "그 코미디 영화는 나를 크게 웃게 만들었다.",
+          "en": "The comedy movie made me laugh out loud."
+        },
+        {
+          "ko": "도착하면 나한테 알려줘.",
+          "en": "Let me know when you get there."
+        },
+        {
+          "ko": "어제 미용실에서 머리를 잘랐다.",
+          "en": "I had my hair cut at the salon yesterday."
+        },
+        {
+          "ko": "나는 공원에서 어떤 남자가 기타 치는 걸 봤다.",
+          "en": "I saw a man playing the guitar in the park."
+        },
+        {
+          "ko": "밖에서 누군가 내 이름을 부르는 소리를 들었다.",
+          "en": "I heard someone call my name outside."
+        },
+        {
+          "ko": "매니저님이 나에게 그 보고서를 다시 확인하게 하셨다.",
+          "en": "My manager had me double-check the report."
+        }
+      ]
+    },
+    {
+      "id": "g39",
+      "title": "현재완료진행 (have been ~ing)",
+      "level": "IM2",
+      "stage": "고등 필수",
+      "summary": "과거에 시작해서 **지금 이 순간까지 계속 진행 중인 행동**을 강조할 때 **have/has been + -ing**를 씁니다.\n단순 현재완료보다 '얼마나 오랫동안 꾸준히 해왔는지' 느낌을 살려 OPIc 취미·직장 답변에 아주 좋습니다.",
+      "points": [
+        "형태: have/has been + 동사-ing",
+        "for + 기간 (for two years), since + 시점 (since last month)과 단짝",
+        "최근의 지속적 노력·습관 강조: I've been working out lately.",
+        "상태동사(know, like, have)는 진행형 대신 단순 현재완료 사용"
+      ],
+      "drills": [
+        {
+          "ko": "나는 3년째 이 회사에서 일하고 있다.",
+          "en": "I've been working at this company for three years."
+        },
+        {
+          "ko": "요즘 체력을 기르려고 매일 조깅을 하고 있다.",
+          "en": "I've been jogging every day lately to stay in shape."
+        },
+        {
+          "ko": "아침부터 비가 계속 내리고 있다.",
+          "en": "It has been raining since this morning."
+        },
+        {
+          "ko": "너를 20분 넘게 기다리고 있었어.",
+          "en": "I've been waiting for you for over twenty minutes."
+        },
+        {
+          "ko": "그녀는 작년부터 스페인어를 배우고 있다.",
+          "en": "She's been learning Spanish since last year."
+        },
+        {
+          "ko": "우리는 이번 주 내내 새 프로젝트 준비를 해왔다.",
+          "en": "We've been preparing for the new project all week."
+        }
+      ]
+    },
+    {
+      "id": "g40",
+      "title": "used to vs would vs be/get used to (과거 습관 vs 익숙함)",
+      "level": "IM2",
+      "stage": "OPIc 실전",
+      "summary": "**used to + 동사원형**은 과거의 습관·상태(지금은 아님), **would + 동사원형**은 과거의 반복 행동을 뜻합니다.\n반면 **be/get used to + 명사/-ing**는 '~에 익숙하다/익숙해지다'라는 완전히 다른 뜻이므로 형태와 의미를 구분해야 합니다.",
+      "points": [
+        "used to + 동사원형: 예전에 ~하곤 했다 / ~였다 (상태·행동 모두 가능)",
+        "would + 동사원형: 예전에 ~하곤 했다 (반복 행동만, 상태 동사 불가)",
+        "be used to + 명사/-ing: ~에 익숙하다 (현재·과거 모두 가능)",
+        "get used to + 명사/-ing: ~에 점점 익숙해지다"
+      ],
+      "drills": [
+        {
+          "ko": "나는 어릴 때 주말마다 자전거를 타곤 했다.",
+          "en": "When I was young, I would ride my bike every weekend."
+        },
+        {
+          "ko": "예전에는 매운 음식을 전혀 못 먹었다.",
+          "en": "I didn't use to eat spicy food at all."
+        },
+        {
+          "ko": "이제는 일찍 일어나는 것에 꽤 익숙해졌다.",
+          "en": "I'm pretty used to waking up early now."
+        },
+        {
+          "ko": "처음에는 재택근무에 익숙해지는 데 시간이 걸렸다.",
+          "en": "At first, it took time to get used to working from home."
+        },
+        {
+          "ko": "예전에는 우리 동네에 작은 서점이 하나 있었다.",
+          "en": "There used to be a small bookstore in my neighborhood."
+        },
+        {
+          "ko": "새 노트북 자판에 아직도 적응하는 중이다.",
+          "en": "I'm still getting used to the new laptop keyboard."
+        }
+      ]
+    },
+    {
+      "id": "g41",
+      "title": "간접화법 & 명사절 (whether / if / what)",
+      "level": "IM3",
+      "stage": "OPIc 실전",
+      "summary": "남이 한 말을 전달하거나 불확실한 내용, 핵심을 명사절로 묶어 말할 때 **that / whether / if / what**을 씁니다.\n의문문 어순이 아니라 **주어 + 동사(평서문 어순)**를 유지하는 것이 핵심입니다.",
+      "points": [
+        "전달: He told me (that) ~ / She asked if/whether ~",
+        "whether / if + 주어 + 동사 (~인지 아닌지)",
+        "what + (주어) + 동사 (~하는 것: what I need, what happened)",
+        "간접화법 시제 일치: 주절이 과거면 종속절도 과거로 자연스럽게 맞춤"
+      ],
+      "drills": [
+        {
+          "ko": "그녀는 내가 내일 회의에 참석할 수 있는지 물었다.",
+          "en": "She asked me whether I could attend tomorrow's meeting."
+        },
+        {
+          "ko": "직원이 나에게 항공편이 지연되었다고 말했다.",
+          "en": "The staff member told me that the flight was delayed."
+        },
+        {
+          "ko": "내가 정말로 필요한 건 잠깐의 휴식이다.",
+          "en": "What I really need is a short break."
+        },
+        {
+          "ko": "그 카페가 오늘 문을 열었는지 잘 모르겠다.",
+          "en": "I'm not sure if that cafe is open today."
+        },
+        {
+          "ko": "어제 정확히 무슨 일이 일어났는지 설명해 줄 수 있니?",
+          "en": "Can you explain what exactly happened yesterday?"
+        },
+        {
+          "ko": "의사 선생님이 나에게 물을 많이 마시라고 조언하셨다.",
+          "en": "The doctor advised me that I should drink plenty of water."
+        }
+      ]
+    },
+    {
+      "id": "g42",
+      "title": "강조구문 실전 (It is ~ that / What I love is ~ / do 강조)",
+      "level": "IH",
+      "stage": "OPIc 실전",
+      "summary": "말하고 싶은 핵심 포인트를 돋보이게 할 때 **It is A that ~**, **What I love (about ~) is ~**, 그리고 동사 앞 **do/does/did** 강조를 씁니다.\nIH~AL 등급에서 단조로운 나열을 피하고 설득력을 높이는 무기입니다.",
+      "points": [
+        "It is/was + 강조 대상 + that ~ (바로 ~이다)",
+        "What I love/enjoy most about A is ~ (A에서 내가 가장 좋아하는 것은 ~이다)",
+        "The reason why ~ is that ~ (~한 이유는 ~때문이다)",
+        "주어 + do/does/did + 동사원형 (정말로 ~하다/했다)"
+      ],
+      "drills": [
+        {
+          "ko": "내가 그 동네에서 가장 좋아하는 점은 조용한 분위기다.",
+          "en": "What I love most about the neighborhood is its quiet atmosphere."
+        },
+        {
+          "ko": "내가 지각한 건 바로 지하철 연착 때문이었다.",
+          "en": "It was the subway delay that made me late."
+        },
+        {
+          "ko": "그 영화가 대단히 화려하진 않았지만, 정말 감동적이긴 했다.",
+          "en": "The movie wasn't flashy, but it did touch my heart."
+        },
+        {
+          "ko": "내가 그 직업을 선택한 이유는 성장할 기회가 많기 때문이다.",
+          "en": "The reason why I chose that job is that it offers room to grow."
+        },
+        {
+          "ko": "여행 중에 가장 기억에 남는 건 현지인들의 친절함이었다.",
+          "en": "What stood out most during the trip was the kindness of the locals."
+        },
+        {
+          "ko": "우리가 실제로 자주 만나는 건 주로 금요일 저녁이다.",
+          "en": "It's usually on Friday evenings that we get together."
+        }
+      ]
+    },
+    {
+      "id": "g43",
+      "title": "양보 표현 (no matter what / how / however)",
+      "level": "IH",
+      "stage": "OPIc 실전",
+      "summary": "'무슨 일이 있어도', '아무리 ~하더라도'처럼 **조건에 상관없이** 내 입장이나 습관을 말할 때 씁니다.\n**no matter + 의문사** 또는 **whatever / however**를 쓰면 답변의 논리성과 어휘 폭이 크게 올라갑니다.",
+      "points": [
+        "no matter what (= whatever): 무엇을 하든 / 무슨 일이 있어도",
+        "no matter how + 형용사/부사 (= however + 형/부): 아무리 ~하더라도",
+        "no matter where/when: 어디에 가든 / 언제든",
+        "even if / even though와 함께 쓰면 대조가 선명해짐"
+      ],
+      "drills": [
+        {
+          "ko": "아무리 바빠도 나는 아침 식사를 거르지 않는다.",
+          "en": "No matter how busy I am, I never skip breakfast."
+        },
+        {
+          "ko": "무슨 일이 있어도 이번 주 금요일까지는 끝낼게.",
+          "en": "No matter what happens, I'll finish it by this Friday."
+        },
+        {
+          "ko": "아무리 피곤하더라도 자기 전엔 꼭 스트레칭을 한다.",
+          "en": "However tired I feel, I always stretch before bed."
+        },
+        {
+          "ko": "어디를 여행하든 나는 현지 시장에 들르는 편이다.",
+          "en": "No matter where I travel, I tend to visit local markets."
+        },
+        {
+          "ko": "어떤 결정을 내리든 나는 네 편이야.",
+          "en": "Whatever decision you make, I'm on your side."
+        },
+        {
+          "ko": "가격이 아무리 비싸더라도 품질이 좋으면 살 가치가 있다.",
+          "en": "No matter how expensive it is, it's worth buying if the quality is good."
+        }
+      ]
+    },
+    {
+      "id": "g44",
+      "title": "과거 추측·후회 (must have p.p. / should have p.p.)",
+      "level": "IH",
+      "stage": "OPIc 실전",
+      "summary": "과거 사건에 대한 **강한 추측(must have p.p.)**이나 **아쉬움·후회(should have p.p.)**를 표현하는 조동사 완료형입니다.\n돌발 질문이나 과거 경험 스토리텔링의 마무리 멘트로 매우 자연스럽습니다.",
+      "points": [
+        "must have + p.p.: ~였음이 틀림없다 (과거 사실에 대한 강한 확신)",
+        "should have + p.p. / shouldn't have + p.p.: ~했어야 했는데 / ~하지 말았어야 했는데 (후회)",
+        "could have + p.p.: ~할 수도 있었는데 (과거의 가능성)",
+        "회화에서는 축약형(must've, should've, shouldn't've)을 자주 사용"
+      ],
+      "drills": [
+        {
+          "ko": "우산을 챙겼어야 했는데 집에 두고 왔다.",
+          "en": "I should have brought my umbrella, but I left it at home."
+        },
+        {
+          "ko": "그가 그렇게 일찍 떠난 걸 보니 급한 일이 있었음이 틀림없다.",
+          "en": "He must have had something urgent to do, leaving that early."
+        },
+        {
+          "ko": "어젯밤에 그렇게 늦게까지 깨어 있지 말았어야 했다.",
+          "en": "I shouldn't have stayed up so late last night."
+        },
+        {
+          "ko": "조금만 더 일찍 출발했더라면 기차를 탈 수 있었을 텐데.",
+          "en": "We could have caught the train if we had left a bit earlier."
+        },
+        {
+          "ko": "네가 그 발표를 준비하느라 정말 고생이 많았겠다.",
+          "en": "You must have worked really hard preparing for that presentation."
+        },
+        {
+          "ko": "이메일을 보내기 전에 다시 한번 확인했어야 했다.",
+          "en": "I should've double-checked the email before hitting send."
+        }
+      ]
+    },
+    {
+      "id": "g45",
+      "title": "분사 형용사 (-ing vs -ed)",
+      "level": "IM1",
+      "stage": "고등 필수",
+      "summary": "감정을 **유발하는 사물·상황**은 **-ing**, 그 감정을 **느끼는 사람**은 **-ed**를 씁니다.\n한국인 학습자가 가장 자주 헷갈리는 실수('I am boring' 금지!)를 바로잡아 주는 필수 문법입니다.",
+      "points": [
+        "사물/상황(감정을 주는 쪽) -> -ing (exciting, tiring, confusing, amazing)",
+        "사람(감정을 느끼는 쪽) -> -ed (excited, tired, confused, amazed)",
+        "I am bored (지루함을 느낌) vs I am boring (내가 지루한 사람임)",
+        "자주 쓰는 쌍: interesting/interested, disappointing/disappointed, surprising/surprised"
+      ],
+      "drills": [
+        {
+          "ko": "그 콘서트는 정말 신났고, 관객 모두 들떠 있었다.",
+          "en": "The concert was really exciting, and everyone in the crowd was excited."
+        },
+        {
+          "ko": "긴 비행 후에는 항상 꽤 피곤하다.",
+          "en": "I always feel pretty tired after a long flight."
+        },
+        {
+          "ko": "새 앱은 설명이 부족해서 좀 헷갈렸다.",
+          "en": "The new app was a bit confusing because it lacked instructions."
+        },
+        {
+          "ko": "나는 오래전부터 한국 역사에 관심이 많았다.",
+          "en": "I've been interested in Korean history for a long time."
+        },
+        {
+          "ko": "경기 결과는 팬들에게 다소 실망스러웠다.",
+          "en": "The game result was rather disappointing for the fans."
+        },
+        {
+          "ko": "그렇게 빨리 문제가 해결되어서 정말 놀랐다.",
+          "en": "I was really surprised that the issue was resolved so quickly."
+        }
+      ]
+    },
+    {
+      "id": "g46",
+      "title": "동명사 관용표현 (look forward to / be worth / can't help ~ing)",
+      "level": "IM3",
+      "stage": "OPIc 실전",
+      "summary": "전치사 **to** 뒤에 동사원형이 아니라 **동명사(-ing)**가 오는 표현과 회화에서 원어민이 매일 쓰는 동명사 관용구입니다.\n특히 **look forward to ~ing**는 롤플레이와 마무리 멘트에서 점수를 올려주는 단골 표현입니다.",
+      "points": [
+        "look forward to + 명사/-ing: ~를 손꼽아 기다리다 (to는 전치사!)",
+        "be worth + -ing: ~할 가치가 있다",
+        "can't help + -ing: ~하지 않을 수 없다 (어쩔 수 없이 ~하다)",
+        "feel like + -ing: ~하고 싶다 / spend + 시간 + -ing: ~하느라 시간을 보내다"
+      ],
+      "drills": [
+        {
+          "ko": "다음 달에 제주도로 여행 갈 날을 손꼽아 기다리고 있다.",
+          "en": "I'm looking forward to traveling to Jeju Island next month."
+        },
+        {
+          "ko": "그 전시회는 줄을 서서라도 볼 가치가 충분히 있다.",
+          "en": "That exhibition is definitely worth waiting in line to see."
+        },
+        {
+          "ko": "그 장면을 보자마자 웃지 않을 수 없었다.",
+          "en": "I couldn't help laughing as soon as I saw that scene."
+        },
+        {
+          "ko": "오늘은 비가 와서 집에 있고 싶다.",
+          "en": "It's raining today, so I feel like staying home."
+        },
+        {
+          "ko": "나는 주말마다 밀린 집안일을 하느라 시간을 보낸다.",
+          "en": "I spend every weekend catching up on housework."
+        },
+        {
+          "ko": "곧 다시 만나 뵙기를 기대하겠습니다.",
+          "en": "I look forward to seeing you again soon."
+        }
+      ]
+    },
+    {
+      "id": "g47",
+      "title": "도치·부정의문문·부가의문문 실전 회화",
+      "level": "AL",
+      "stage": "OPIc 실전",
+      "summary": "원어민다운 리듬과 공감을 이끌어내는 **부가의문문(tag questions)**, **부정의문문(Don't you ~?)**, 그리고 강조를 위한 **부정어·So/Neither 도치**입니다.\nAL 등급의 자연스러운 대화 호흡과 설득력 있는 억양을 완성합니다.",
+      "points": [
+        "부가의문문: 긍정문 + 부정 태그 / 부정문 + 긍정 태그 (It's nice, isn't it?)",
+        "부정의문문: 확인·놀람·권유 (Didn't you hear? / Why don't we ~?)",
+        "맞장구 도치: So do I / Neither did I",
+        "강조 도치: Rarely have I seen ~ / Not only did he ~, but he also ~"
+      ],
+      "drills": [
+        {
+          "ko": "그 식당 분위기 정말 좋지 않니?",
+          "en": "The atmosphere at that restaurant is really nice, isn't it?"
+        },
+        {
+          "ko": "어제 회의 일정 바뀐 거 못 들었어?",
+          "en": "Didn't you hear that yesterday's meeting schedule changed?"
+        },
+        {
+          "ko": "나는 매운 음식을 잘 못 먹어. — 나도 그래.",
+          "en": "I can't handle spicy food well. — Neither can I."
+        },
+        {
+          "ko": "그는 시간을 잘 지킬 뿐만 아니라 일 처리도 꼼꼼했다.",
+          "en": "Not only was he punctual, but he was also thorough with his work."
+        },
+        {
+          "ko": "이렇게 맑은 가을 하늘은 정말 보기 드물다.",
+          "en": "Rarely have I seen such a clear autumn sky."
+        },
+        {
+          "ko": "우리 내일 일찍 출발해야 하죠, 그렇죠?",
+          "en": "We have to leave early tomorrow, don't we?"
+        }
+      ]
     }
   ]
 }

@@ -1,7 +1,8 @@
 import { getState, update, exportJSON, importJSON, resetAll } from '../lib/store.js';
+import { backupToDevice, restoreFromDeviceAutoBackup, hasDeviceAutoBackup } from '../lib/backup.js';
 import { listVoices, speak, sttSupported } from '../lib/speech.js';
 import { LEVELS } from '../lib/content.js';
-import { $, esc, header, download, toast } from '../lib/ui.js';
+import { $, esc, header, toast } from '../lib/ui.js';
 
 export default function settings(root) {
   function render() {
@@ -43,11 +44,25 @@ export default function settings(root) {
       </div>
 
       <div class="card stack" style="margin-top:16px">
-        <h2>💾 학습 데이터 Export / Import</h2>
-        <p class="muted small">PC와 스마트폰 간에 학습 진행상황을 옮기거나, 주기적으로 JSON 백업 파일을 보관하세요.</p>
+        <h2>💾 학습 데이터 백업 / 복구 (앱 삭제 대비)</h2>
+        <p class="muted small">
+          별도 서버가 없으므로, 앱을 삭제하거나 기기를 바꿀 때를 대비해 백업 파일을 보관해 주세요.
+          ${s.profile.lastBackupAt ? `<br/>최근 백업: <b>${new Date(s.profile.lastBackupAt).toLocaleString('ko-KR')}</b>` : '<br/><span style="color:var(--warn)">아직 백업 기록이 없습니다.</span>'}
+        </p>
         <div class="row">
-          <button id="exp" class="btn primary">⬇️ JSON 내보내기 (Export)</button>
-          <label class="btn" style="cursor:pointer">⬆️ JSON 불러오기 (Import)<input type="file" id="imp" accept=".json" style="display:none" /></label>
+          <button id="exp" class="btn primary">⬇️ 백업 내보내기 / 공유</button>
+          <label class="btn" style="cursor:pointer">⬆️ 백업 파일 불러오기<input type="file" id="imp" accept=".json" style="display:none" /></label>
+          <button id="copy-json" class="btn">📋 클립보드 복사</button>
+          <button id="auto-rec" class="btn ghost" style="display:none">🔄 기기 자동백업 복구</button>
+        </div>
+        <details>
+          <summary>텍스트(JSON) 붙여넣기로 복원하기</summary>
+          <div class="stack" style="margin-top:8px">
+            <textarea id="paste-json" placeholder="복사해 둔 백업 JSON 텍스트를 여기에 붙여넣으세요..."></textarea>
+            <button id="paste-imp" class="btn primary">붙여넣은 데이터로 복원</button>
+          </div>
+        </details>
+        <div class="row">
           <span class="spacer"></span>
           <button id="reset" class="btn ghost" style="color:var(--bad)">🗑️ 전체 초기화</button>
         </div>
@@ -65,10 +80,37 @@ export default function settings(root) {
     $('#auto', root).onchange = (e) => update((st) => { st.settings.autoplay = e.target.checked; });
     $('#test-tts', root).onclick = () => speak('Hi! Welcome to OPIc AL Coach. Let us practice speaking English together.');
 
-    $('#exp', root).onclick = () => {
-      download(`opic-al-coach-backup-${new Date().toISOString().slice(0, 10)}.json`, exportJSON());
-      toast('백업 파일을 다운로드했습니다.');
+    $('#exp', root).onclick = async () => {
+      try {
+        const res = await backupToDevice({ share: true });
+        toast(res.mode === 'android' ? `저장 및 공유 완료 (${res.path})` : '백업 파일을 다운로드했습니다.');
+        render();
+      } catch (err) { toast(err.message || '백업 중 오류가 발생했습니다.'); }
     };
+    $('#copy-json', root).onclick = async () => {
+      try {
+        await navigator.clipboard.writeText(exportJSON());
+        update((st) => { st.profile.lastBackupAt = Date.now(); });
+        toast('백업 JSON을 클립보드에 복사했습니다. 메모장 등에 붙여넣어 보관하세요.');
+      } catch { toast('클립보드 복사가 차단되었습니다. 파일 내보내기를 이용해 주세요.'); }
+    };
+    $('#paste-imp', root).onclick = () => {
+      try {
+        importJSON($('#paste-json', root).value);
+        toast('학습 데이터를 복원했습니다!');
+        render();
+      } catch (err) { toast(err.message); }
+    };
+    hasDeviceAutoBackup().then((ok) => {
+      const btn = $('#auto-rec', root);
+      if (ok && btn) {
+        btn.style.display = 'inline-flex';
+        btn.onclick = async () => {
+          try { await restoreFromDeviceAutoBackup(); toast('기기 Documents 자동 백업에서 복구했습니다!'); render(); }
+          catch (e) { toast(e.message); }
+        };
+      }
+    });
     $('#imp', root).onchange = async (e) => {
       const f = e.target.files?.[0];
       if (!f) return;

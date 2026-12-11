@@ -1,4 +1,5 @@
 import { getState, update, streak, today } from '../lib/store.js';
+import { needsBackupReminder, backupToDevice, hasDeviceAutoBackup, restoreFromDeviceAutoBackup } from '../lib/backup.js';
 import { content, LEVELS, levelIndex } from '../lib/content.js';
 import { isDue, isLearned } from '../lib/srs.js';
 import { $, esc, header, toast } from '../lib/ui.js';
@@ -49,6 +50,17 @@ export default function home(root) {
       </div>
     </section>
 
+    ${needsBackupReminder() ? `
+      <div class="card row" style="justify-content:space-between;margin-bottom:16px;border-color:rgba(251,191,36,.45)">
+        <div><b>💾 앱 삭제·기기 변경 대비 백업</b><div class="small muted">최근 7일 이상 백업하지 않았습니다. JSON 파일로 안전하게 보관하세요.</div></div>
+        <button id="quick-backup" class="btn primary small">지금 백업</button>
+      </div>
+    ` : ''}
+    <div id="reinstall-restore" class="card row" style="display:none;justify-content:space-between;margin-bottom:16px;border-color:rgba(52,211,153,.5)">
+      <div><b>🔄 이전 학습 기록이 기기에서 발견되었습니다</b><div class="small muted">앱 재설치 전 Documents에 자동 백업된 기록을 바로 복구할 수 있습니다.</div></div>
+      <button id="quick-restore" class="btn primary small">복구하기</button>
+    </div>
+
     <div id="diag-box" class="card stack" style="display:none;margin-bottom:20px">
       <h2>🎯 빠른 자가 레벨 진단</h2>
       <p class="muted small">현재 내 말하기 상태에 가장 가까운 항목을 고르세요.</p>
@@ -91,6 +103,25 @@ export default function home(root) {
     const box = $('#diag-box', root);
     box.style.display = box.style.display === 'none' ? 'block' : 'none';
   };
+  if ($('#quick-backup', root)) {
+    $('#quick-backup', root).onclick = async () => {
+      try { await backupToDevice({ share: true }); toast('백업을 완료했습니다!'); home(root); }
+      catch (e) { toast(e.message || '백업 오류'); }
+    };
+  }
+  const totalXP = Object.values(s.activity || {}).reduce((a, b) => a + b, 0);
+  if (totalXP === 0) {
+    hasDeviceAutoBackup().then((ok) => {
+      const box = $('#reinstall-restore', root);
+      if (ok && box) {
+        box.style.display = 'flex';
+        $('#quick-restore', root).onclick = async () => {
+          try { await restoreFromDeviceAutoBackup(); toast('이전 학습 기록을 복구했습니다!'); home(root); }
+          catch (e) { toast(e.message); }
+        };
+      }
+    });
+  }
   root.querySelectorAll('[data-setlv]').forEach((b) => {
     b.onclick = () => {
       const lv = b.dataset.setlv;

@@ -23,14 +23,23 @@ export function review(card, grade, now = Date.now()) {
 export const isDue = (card, now = Date.now()) => !card || card.due <= now;
 export const isLearned = (card) => !!card && card.interval >= 21;
 
-// Build a session: due reviews first, then up to `newLimit` unseen cards
-export function buildQueue(items, srs, { newLimit = 10, now = Date.now() } = {}) {
+// Ebbinghaus forgetting-curve retention estimate: R = exp(-t / S) in 0..100%
+export function retention(card, now = Date.now()) {
+  if (!card || !card.reps) return 0;
+  const stability = Math.max(card.interval || 0.25, 0.25); // days
+  const lastReviewed = (card.due || now) - card.interval * DAY;
+  const elapsedDays = Math.max(0, (now - lastReviewed) / DAY);
+  return Math.round(Math.exp(-elapsedDays / stability) * 100);
+}
+
+// Build a session: due reviews first (lowest retention first), then up to `newLimit` unseen cards
+export function buildQueue(items, srs, { newLimit = 10, now = Date.now(), urgentOnly = false } = {}) {
   const due = [], fresh = [];
   for (const it of items) {
     const c = srs[it.id];
-    if (!c) fresh.push(it);
-    else if (c.due <= now) due.push(it);
+    if (!c) { if (!urgentOnly) fresh.push(it); }
+    else if (c.due <= now || (urgentOnly && retention(c, now) <= 70)) due.push(it);
   }
-  due.sort((a, b) => srs[a.id].due - srs[b.id].due);
+  due.sort((a, b) => retention(srs[a.id], now) - retention(srs[b.id], now));
   return [...due, ...fresh.slice(0, newLimit)];
 }

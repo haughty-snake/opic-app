@@ -1,6 +1,7 @@
+import { getState, update } from '../lib/store.js';
 import { content, QTYPE } from '../lib/content.js';
 import { speak } from '../lib/speech.js';
-import { $, esc, header, chips } from '../lib/ui.js';
+import { $, esc, header, chips, toast } from '../lib/ui.js';
 
 export default function scripts(root) {
   let tab = 'questions'; // questions | templates
@@ -47,7 +48,7 @@ export default function scripts(root) {
               <div class="en" style="font-weight:600">${esc(q.q)}</div>
               ${q.tips?.length ? `<div class="small muted">💡 ${q.tips.map(esc).join(' · ')}</div>` : ''}
               <details>
-                <summary>모범답변 비교 (IM vs AL)</summary>
+                <summary>모범답변 비교 (IM vs AL) & 내 스크립트 메모</summary>
                 <div class="grid two" style="margin-top:10px">
                   <div class="card" style="padding:12px">
                     <div class="row" style="justify-content:space-between;margin-bottom:6px"><span class="tag">IM 모범답변</span><button class="btn ghost small" data-say="${esc(q.sample?.IM || '')}">🔊</button></div>
@@ -56,6 +57,14 @@ export default function scripts(root) {
                   <div class="card" style="padding:12px;border-color:rgba(34,211,238,.35)">
                     <div class="row" style="justify-content:space-between;margin-bottom:6px"><span class="tag cyan">AL 모범답변</span><button class="btn ghost small" data-say="${esc(q.sample?.AL || '')}">🔊</button></div>
                     <div class="small" style="line-height:1.6">${esc(q.sample?.AL || '')}</div>
+                  </div>
+                </div>
+                <div class="stack" style="margin-top:10px">
+                  <label class="small muted">✍️ 나만의 답변 스크립트 (자동 백업 대상)</label>
+                  <textarea data-myscript="${esc(q.id)}" placeholder="여기에 내 경험에 맞춘 답변 스크립트를 적어두면 Export 시 함께 백업됩니다.">${esc(getState().myScripts?.[q.id] || '')}</textarea>
+                  <div class="row">
+                    <button class="btn small" data-save-script="${esc(q.id)}">💾 스크립트 저장</button>
+                    <button class="btn ghost small" data-say-script="${esc(q.id)}">🔊 내 스크립트 듣기</button>
                   </div>
                 </div>
               </details>
@@ -69,6 +78,17 @@ export default function scripts(root) {
     root.querySelectorAll('[data-type]').forEach((b) => (b.onclick = () => { type = b.dataset.type; render(); }));
     root.querySelectorAll('[data-topic]').forEach((b) => (b.onclick = () => { topic = b.dataset.topic; render(); }));
     root.querySelectorAll('[data-say]').forEach((b) => (b.onclick = () => speak(b.dataset.say)));
+    root.querySelectorAll('[data-save-script]').forEach((b) => (b.onclick = () => {
+      const qid = b.dataset.saveScript;
+      const val = root.querySelector(`[data-myscript="${qid}"]`)?.value || '';
+      update((st) => { st.myScripts = st.myScripts || {}; st.myScripts[qid] = val; });
+      toast('나만의 스크립트를 저장했습니다.');
+    }));
+    root.querySelectorAll('[data-say-script]').forEach((b) => (b.onclick = () => {
+      const qid = b.dataset.sayScript;
+      const val = root.querySelector(`[data-myscript="${qid}"]`)?.value?.trim();
+      if (val) speak(val); else toast('먼저 스크립트를 입력하세요.');
+    }));
   }
 
   render();

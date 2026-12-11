@@ -5,7 +5,7 @@ export const SCHEMA_VERSION = 1;
 export function defaultState() {
   return {
     version: SCHEMA_VERSION,
-    profile: { level: 'NH', target: 'AL', name: '', createdAt: Date.now() },
+    profile: { level: 'NH', target: 'AL', name: '', createdAt: Date.now(), lastBackupAt: 0 },
     settings: { rate: 0.95, voice: '', autoplay: true, showKo: true },
     srs: {},            // cardId -> { ef, interval, reps, due, lapses }
     checklist: {},      // checklistItemId -> true
@@ -16,6 +16,7 @@ export function defaultState() {
     mocks: [],          // { date, answers:[{qid, transcript, seconds, wpm, selfScore}] }
     activity: {},       // 'YYYY-MM-DD' -> xp
     favorites: {},      // itemId -> true
+    myScripts: {},      // questionId -> personal script text
   };
 }
 
