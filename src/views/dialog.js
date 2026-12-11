@@ -6,14 +6,21 @@ import { $, esc, header, marksHTML, toast } from '../lib/ui.js';
 
 export default function dialog(root) {
   let curId = null;
+  let lv = 'ALL';
   let rec = null;
 
   function renderList() {
     const s = getState();
+    const list = lv === 'ALL' ? content.dialogs : lv === 'BASIC' ? content.dialogs.filter((d) => d.level === 'NH' || d.level === 'IL') : content.dialogs.filter((d) => d.level !== 'NH' && d.level !== 'IL');
     root.innerHTML = `
-      ${header('대화 롤플레이 시뮬레이션', '상대방(A)의 말을 TTS로 듣고, 내가 B 역할로 직접 대답해 보세요.')}
+      ${header('대화 롤플레이 시뮬레이션', '중·고등 일상 기본 대화부터 OPIc 롤플레이까지, 상대방(A)의 말을 듣고 B 역할로 직접 대답해 보세요.')}
+      <div class="chips">
+        <button class="chip ${lv === 'ALL' ? 'on' : ''}" data-lv="ALL">전체 (${content.dialogs.length})</button>
+        <button class="chip ${lv === 'BASIC' ? 'on' : ''}" data-lv="BASIC">중·고등 기본 회화 (NH~IL)</button>
+        <button class="chip ${lv === 'OPIC' ? 'on' : ''}" data-lv="OPIC">중·고급 실전 (IM~AL)</button>
+      </div>
       <div class="grid">
-        ${content.dialogs.map((d) => {
+        ${list.map((d) => {
           const st = s.dialogs[d.id];
           return `
             <div class="card link" data-open="${esc(d.id)}">
@@ -28,6 +35,7 @@ export default function dialog(root) {
         }).join('')}
       </div>
     `;
+    root.querySelectorAll('[data-lv]').forEach((el) => (el.onclick = () => { lv = el.dataset.lv; renderList(); }));
     root.querySelectorAll('[data-open]').forEach((el) => (el.onclick = () => { curId = el.dataset.open; startDialog(); }));
   }
 

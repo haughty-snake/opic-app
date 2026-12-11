@@ -1,0 +1,1246 @@
+{
+  "items": [
+    {
+      "id": "q001",
+      "type": "intro",
+      "topic": "자기소개",
+      "level": "IM",
+      "q": "Let's start the interview now. Tell me a little bit about yourself.",
+      "tips": [
+        "이름보다 성격·일상·관심사 위주로 말하기",
+        "30초~1분이면 충분, 외운 티 나지 않게 자연스럽게",
+        "마지막에 'That's pretty much about me.'로 마무리"
+      ],
+      "sample": {
+        "IM": "Hi, my name is Minsu and I live in Seoul with my family. I work at an IT company as a software developer, so I'm usually pretty busy on weekdays. In my free time, I like listening to music and walking in the park near my house. I'm kind of a calm and easygoing person. I also love trying new cafés on weekends. That's pretty much about me.",
+        "AL": "Oh, okay, let me see... where do I start? Well, my name is Minsu, and I'm in my early thirties. I live in Seoul with my parents and a really lazy cat named Tofu. I work as a software developer at a mid-sized IT company, and honestly, the job keeps me pretty busy, especially when we have deadlines. But you know, I try hard to keep a good work-life balance. After work, I usually go for a walk along the river near my apartment, and it really helps me clear my head. On weekends, I'm a big café person. I love finding little hidden coffee shops and just reading or people-watching for hours. Personality-wise, I'd say I'm pretty easygoing, but I can be a bit of a perfectionist at work. Lately, I've been trying to improve my English because I want to work abroad someday, and that's actually one of the reasons I'm taking this test. So yeah, that's pretty much about me."
+      }
+    },
+    {
+      "id": "q002",
+      "type": "intro",
+      "topic": "자기소개",
+      "level": "IH",
+      "q": "Tell me about yourself. What kind of person are you, and what do you usually do in your daily life?",
+      "tips": [
+        "성격 형용사 2~3개 + 구체적 예시로 뒷받침",
+        "직장/학교 → 취미 → 목표 순서로 구조화",
+        "현재형 위주로, 계획은 미래형으로 시제 다양화"
+      ],
+      "sample": {
+        "IM": "I'm a university student majoring in business. I'm outgoing and I like meeting new people. On weekdays, I go to classes and study at the library. In the evenings, I sometimes work out at the gym. On weekends, I hang out with my friends or watch movies at home. My goal is to get a good job at a global company, so I'm studying English hard these days.",
+        "AL": "Sure! Well, I'm a senior at university, majoring in business administration. If I had to describe myself in a few words, I'd say I'm outgoing, curious, and, um, a little bit impatient sometimes. For example, I'm the kind of person who talks to strangers at a party without hesitating, but I really hate waiting in long lines, haha. My typical day goes like this: I wake up around seven, grab a quick breakfast, and head to campus. I usually have classes until the afternoon, and then I study at the library or meet up with my team for group projects. A couple of times a week, I hit the gym to blow off some steam. On weekends, I like to recharge by watching movies or going on short trips with friends. Right now, my biggest goal is landing a job at a global company after graduation, so I've been putting a lot of effort into my English. I've definitely improved, but I know I still have a long way to go."
+      }
+    },
+    {
+      "id": "q003",
+      "type": "describe",
+      "topic": "집",
+      "level": "IM",
+      "q": "In your background survey, you indicated that you live in a house or an apartment. Please describe your home to me. What does it look like? How many rooms are there?",
+      "tips": [
+        "입구부터 방 순서대로 공간 이동하며 묘사",
+        "가장 좋아하는 공간 하나를 골라 이유 설명",
+        "There is/are, It has 구문 활용"
+      ],
+      "sample": {
+        "IM": "I live in an apartment on the 12th floor in Seoul. It has three bedrooms, two bathrooms, a living room and a kitchen. When you walk in, you can see the living room first. There is a big sofa and a TV. My favorite room is my bedroom because it's cozy and quiet. I have a desk, a bed and a bookshelf there. I really like my home because it's bright and comfortable.",
+        "AL": "Okay, so I live in a fairly typical Korean apartment on the 12th floor of a high-rise building. It's not huge, but it's really cozy. When you first walk in, there's a small entrance where we take off our shoes, and then you step right into the living room. The living room is probably the heart of our home. It has a big gray sofa, a wall-mounted TV, and a large window that lets in tons of sunlight in the morning. Right next to it is the kitchen, which is kind of small, but my mom keeps it super organized. We have three bedrooms and two bathrooms. Honestly, my favorite spot is my own room. I recently redecorated it with warm lighting, a few plants, and a comfy reading chair, so it feels like my little hideaway. Oh, and we also have a balcony where we dry laundry and sometimes drink coffee on weekends. Overall, it's nothing fancy, but it feels like home, you know?"
+      }
+    },
+    {
+      "id": "q004",
+      "type": "routine",
+      "topic": "집",
+      "level": "IH",
+      "q": "What do you usually do at home on weekdays and on weekends? Tell me about your typical routine at home.",
+      "tips": [
+        "평일 vs 주말로 나눠 대비시키기",
+        "usually, sometimes, once in a while 등 빈도부사 활용",
+        "집안일(chores) 표현: do the dishes, do laundry, vacuum"
+      ],
+      "sample": {
+        "IM": "On weekdays, I'm usually busy, so I only spend the evenings at home. After dinner, I watch TV or use my phone in the living room. Sometimes I do the dishes to help my mom. On weekends, I sleep late and relax. I clean my room and do laundry on Saturday. On Sunday, I often cook simple food like pasta and watch movies all day. I like weekends at home.",
+        "AL": "Well, my routine at home is totally different on weekdays and weekends. On weekdays, I basically just eat and sleep at home, haha. I get back from work around seven, have dinner with my family, and then I usually do the dishes since my mom cooks. After that, I take a shower and spend an hour or so watching YouTube or reading in bed. I try to go to bed before midnight, but, uh, that doesn't always happen. Weekends are much more relaxed. I sleep in until like ten, and then I make myself a big brunch, usually eggs and toast. Saturday is chore day, so I vacuum my room, change the sheets, and do a load of laundry. It sounds boring, but honestly, I find cleaning kind of therapeutic. On Sundays, I try not to do anything productive at all. I just binge-watch a drama or play games with my brother. It's the best way to recharge before another busy week."
+      }
+    },
+    {
+      "id": "q005",
+      "type": "past",
+      "topic": "집",
+      "level": "AL",
+      "q": "Tell me about a memorable experience you had at home. Maybe something funny, unexpected, or a problem that happened. Give me all the details: when it happened, what happened, and how it ended.",
+      "tips": [
+        "언제/누구/무슨 일/결과/느낌 순으로 스토리 구성",
+        "과거시제 일관 + 과거진행형으로 배경 묘사",
+        "마지막에 교훈이나 현재 감정으로 마무리"
+      ],
+      "sample": {
+        "IM": "Last winter, the water pipe in our bathroom broke. It was very cold, and water came out everywhere. I was alone at home, so I was very scared. I called my dad and he told me to turn off the main valve. Then we called a repairman. He fixed it the next day. After that, I learned how to turn off the water. It was a stressful but memorable day.",
+        "AL": "Oh, there's one experience I'll never forget. It was last January, during a really brutal cold wave. I was home alone because my parents had gone to visit my grandma. I was watching a movie late at night when I suddenly heard this weird hissing sound coming from the bathroom. I went to check, and, oh my gosh, water was literally spraying out of a pipe under the sink! The pipe had frozen and cracked. I totally panicked. I had no idea what to do, so I grabbed towels and tried to block it, which, obviously, didn't work at all. Finally, I called my dad, and he calmly told me to find the main water valve near the front door and shut it off. It took me a few minutes to find it, but I managed to do it. By then, the bathroom floor was flooded, and I spent like two hours mopping up. The next day, a plumber came and replaced the pipe. Looking back, it's kind of funny, but at the time I was so stressed out. Now I always know where the main valve is!"
+      }
+    },
+    {
+      "id": "q006",
+      "type": "compare",
+      "topic": "집",
+      "level": "AL",
+      "q": "Compare the home you lived in when you were a child with the home you live in now. What are the similarities and differences? How have homes in your country changed over time?",
+      "tips": [
+        "과거(used to) vs 현재 대비 구조",
+        "whereas, while, compared to 비교 표현",
+        "사회적 변화(아파트화, 스마트홈)로 확장하면 AL에 유리"
+      ],
+      "sample": {
+        "IM": "When I was a child, I lived in a small house with a yard. It was old, but I could play outside with my dog. Now I live in a big apartment. It's newer and more convenient, but there is no yard. In the past, many Koreans lived in houses, but now most people live in apartments. I miss my old house sometimes, but I like my apartment because it is clean and safe.",
+        "AL": "That's an interesting question. When I was little, my family lived in a small two-story house in the countryside. It was pretty old, and in winter it got freezing cold because the insulation was terrible. But it had a small yard where my grandpa grew vegetables, and I used to spend hours playing out there with our dog. Now, I live in a modern apartment in Seoul, and honestly, it's way more convenient. Everything is new, it has floor heating that actually works, and there's a gym and a convenience store right in the complex. The downside is, well, there's no yard, and I don't really know my neighbors, whereas back then everyone in the neighborhood knew each other. In terms of how homes in Korea have changed, I'd say the biggest shift is that most people now live in high-rise apartments. Also, homes are getting smarter. You can control the lights and heating with your phone. It's super convenient, but I do feel like we've lost some of that warm, community feeling."
+      }
+    },
+    {
+      "id": "q007",
+      "type": "describe",
+      "topic": "동네",
+      "level": "IM",
+      "q": "Please describe your neighborhood. Where is it located, and what is it like? What kind of places are there?",
+      "tips": [
+        "위치 → 분위기 → 주요 장소 순서로",
+        "조용한/번화한 등 분위기 형용사 사용",
+        "장단점 한 가지씩 덧붙이기"
+      ],
+      "sample": {
+        "IM": "I live in a neighborhood in the eastern part of Seoul. It's a quiet residential area with many apartments. There is a big park, a subway station, and a lot of restaurants and cafés near my home. There is also a traditional market. I like my neighborhood because it's convenient and safe. The only problem is that it's a little crowded on weekends.",
+        "AL": "Sure. My neighborhood is in the eastern part of Seoul, near the Han River. It's mainly a residential area, so it's filled with apartment complexes, but it's surprisingly lively. Right in front of my building, there's a main street lined with all kinds of shops: bakeries, convenience stores, little restaurants, and of course, about a hundred cafés, haha. About five minutes away, there's a subway station, which makes commuting super easy. What I love most, though, is the park by the river. In the evening, it's packed with people jogging, walking their dogs, or just chilling on the grass. There's also an old traditional market that has been there for decades, and the food stalls there are amazing, especially the tteokbokki. If I had to point out one downside, it would be the traffic on weekends. It gets really congested. But overall, it's a great place to live, and I can't imagine moving anywhere else anytime soon."
+      }
+    },
+    {
+      "id": "q008",
+      "type": "routine",
+      "topic": "동네",
+      "level": "IH",
+      "q": "What do you usually do in your neighborhood? Which places do you often go to, and who do you go with?",
+      "tips": [
+        "자주 가는 장소 2~3곳 + 그곳에서 하는 일",
+        "누구와, 얼마나 자주를 구체적으로",
+        "I tend to ~, I usually end up ~ 표현"
+      ],
+      "sample": {
+        "IM": "I often go to the park in my neighborhood. I walk there after dinner with my mom about three times a week. On weekends, I go to a café near my house to study. Sometimes I meet my friends at a restaurant on the main street. I also go to the supermarket to buy groceries. My neighborhood has everything I need, so I don't need to go far.",
+        "AL": "Well, I spend quite a lot of time in my neighborhood because, honestly, it has pretty much everything I need. Most evenings, after dinner, my mom and I go for a walk in the riverside park. We usually walk for about forty minutes and just chat about our day. It's become kind of our little ritual. On Saturday mornings, I tend to go to this tiny café around the corner. The owner knows me by now, so he starts making my iced Americano the moment I walk in, haha. I usually sit there for a couple of hours reading or catching up on work. Then, once or twice a month, I meet up with my old school friends who also live nearby, and we grab some fried chicken and beer at a place on the main street. And of course, I go grocery shopping at the traditional market on Sundays because the vegetables there are way cheaper and fresher than at the supermarket."
+      }
+    },
+    {
+      "id": "q009",
+      "type": "past",
+      "topic": "동네",
+      "level": "AL",
+      "q": "Tell me about a memorable event or experience that happened in your neighborhood. What happened, and why was it so memorable?",
+      "tips": [
+        "축제, 사고, 이웃과의 일화 등 구체적 사건 선택",
+        "배경 설명 → 사건 전개 → 결말 → 느낌",
+        "감정 표현: I was blown away, I couldn't believe it"
+      ],
+      "sample": {
+        "IM": "Last year, there was a festival in my neighborhood park. There were many food trucks and a small concert. I went there with my friends in the evening. We ate street food and listened to music. At the end, there were fireworks. It was very beautiful. I didn't know my neighborhood could be so exciting. It was a really fun night.",
+        "AL": "Oh, I actually have a great one. Last autumn, my neighborhood held its very first street festival in the riverside park. I didn't expect much, to be honest, because it's usually such a quiet area. But when I got there with a couple of friends, I was totally blown away. The whole park was packed with food trucks, local artists selling handmade stuff, and there was even a small stage where local bands were performing. We spent the whole evening trying different street foods. My favorite was this crazy spicy grilled squid. Then, around nine o'clock, they suddenly turned off all the lights, and a fireworks show started over the river. Everyone just stopped and looked up, and it was honestly magical. What made it really memorable, though, was that I ended up chatting with neighbors I'd never talked to before, even though we'd lived in the same building for years. Since then, we greet each other all the time. It made me feel much more connected to my neighborhood."
+      }
+    },
+    {
+      "id": "q010",
+      "type": "compare",
+      "topic": "동네",
+      "level": "AL",
+      "q": "How has your neighborhood changed since you first moved there? Compare what it was like then and what it is like now.",
+      "tips": [
+        "used to / now 대비로 구조화",
+        "새 건물, 교통, 상점, 사람 등 변화 항목 나열",
+        "변화에 대한 개인 의견(좋다/아쉽다)으로 마무리"
+      ],
+      "sample": {
+        "IM": "When I first moved to my neighborhood ten years ago, it was very quiet. There were not many stores, and there was no subway station. Now it has changed a lot. There are many new apartments, cafés and a big shopping mall. A subway station opened three years ago. It is more convenient now, but it's also more crowded and noisy. I sometimes miss the old quiet days.",
+        "AL": "Wow, it's changed a lot. When we first moved here about ten years ago, the area was still kind of underdeveloped. There were a lot of empty lots, a few old low-rise buildings, and honestly, there wasn't much to do. To get downtown, I had to take a bus for like forty minutes. But over the years, everything transformed. They built a bunch of new apartment complexes, and then about three years ago, a new subway line opened right in the area, which was a total game changer. Now there are trendy cafés, a huge shopping mall, and tons of restaurants. On the bright side, life is so much more convenient. On the other hand, housing prices have skyrocketed, and the streets are way more crowded and noisy than before. Some of the small family-run shops I used to love have closed down because they couldn't afford the rent. So I have mixed feelings, I guess. I appreciate the convenience, but I kind of miss the cozy, small-town vibe it used to have."
+      }
+    },
+    {
+      "id": "q011",
+      "type": "describe",
+      "topic": "음악감상",
+      "level": "IM",
+      "q": "You indicated in the survey that you enjoy listening to music. What kind of music do you like? Who are your favorite singers or musicians?",
+      "tips": [
+        "장르 + 좋아하는 이유 + 대표 가수/곡",
+        "음악이 주는 감정 효과 언급",
+        "genre, lyrics, melody, catchy 어휘 활용"
+      ],
+      "sample": {
+        "IM": "I like listening to many kinds of music, but my favorite is pop music. I really like Taylor Swift because her songs are catchy and her lyrics are about real life. I also like K-pop, especially IU. Her voice is very beautiful and calm. When I feel stressed, I listen to her songs and feel better. Music is a big part of my life.",
+        "AL": "Oh, I'm a huge music lover, so this is a fun question. I listen to all kinds of genres depending on my mood, but if I had to pick one, I'd say indie pop is my favorite. I love how it's not too mainstream and the melodies are kind of dreamy. Lately I've been really into a band called Lauv, well, actually he's a solo artist, but anyway, his songs are super catchy and the lyrics are really honest about feelings like loneliness and heartbreak. On the Korean side, I've been a fan of IU for years. Her voice is just so clear and emotional, and she writes a lot of her own songs, which I really respect. When I'm working, I switch to lo-fi or jazz because songs with lyrics distract me. And when I'm working out, it's all about upbeat hip-hop. I guess for me, music is like a soundtrack for every moment of my day. I honestly can't imagine living without it."
+      }
+    },
+    {
+      "id": "q012",
+      "type": "routine",
+      "topic": "음악감상",
+      "level": "IH",
+      "q": "When and where do you usually listen to music? How do you listen to it? Tell me about your music-listening habits.",
+      "tips": [
+        "시간대·장소별 습관 (출퇴근, 운동, 자기 전)",
+        "기기/앱: streaming app, wireless earbuds, playlist",
+        "make a playlist, put on music 등 동사구"
+      ],
+      "sample": {
+        "IM": "I listen to music almost every day. I usually listen on my phone with wireless earbuds. On the subway to work, I listen to K-pop. When I study, I listen to calm piano music. Before I go to bed, I listen to slow songs. I use a music streaming app and I make my own playlists. Music makes my day more fun.",
+        "AL": "I'd say I listen to music pretty much all day long. My day actually starts with music, because my alarm is one of my favorite songs, haha. On my way to work, I always pop in my wireless earbuds and listen to an upbeat playlist on the subway. It really helps me wake up and get in a good mood. At the office, if I need to focus, I put on some lo-fi beats or classical music in the background. In the evening, when I go jogging, I switch to high-energy hip-hop or EDM to keep me going. And before bed, I usually listen to acoustic or slow ballads to wind down. I use a streaming app, and I'm kind of obsessed with making playlists. I have one for rainy days, one for driving, one for cleaning, you name it. I also love discovering new artists through the app's recommendations. Every Monday, I check out the new weekly playlist it makes for me."
+      }
+    },
+    {
+      "id": "q013",
+      "type": "past",
+      "topic": "음악감상",
+      "level": "AL",
+      "q": "Tell me about a memorable experience related to music, such as a concert or performance you went to. When was it, who did you go with, and what made it so special?",
+      "tips": [
+        "공연 전 기대감 → 현장 분위기 → 하이라이트 → 여운",
+        "sing along, the crowd went wild 등 생생한 표현",
+        "오감 묘사(소리, 조명, 열기)로 디테일 추가"
+      ],
+      "sample": {
+        "IM": "Two years ago, I went to a Coldplay concert in Seoul with my best friend. It was very hard to get tickets, so we were very excited. The stadium was full of people. Everyone got a light-up wristband. When they sang 'Yellow', everyone sang together. It was so beautiful. I will never forget that night.",
+        "AL": "The most memorable music experience I've ever had was definitely the Coldplay concert in Seoul a couple of years ago. Getting tickets was a nightmare. My friend and I were both refreshing the website at exactly 8 p.m., and we finally got two seats after like twenty minutes of panic. On the day of the concert, we got to the stadium hours early just to soak up the atmosphere. When we went in, everyone was handed an LED wristband, and we had no idea what it was for. Then, when the show started and the band came out, all the wristbands lit up at the same time in different colors. The whole stadium was glowing, and honestly, I got goosebumps. The highlight was when they played 'Fix You'. Fifty thousand people were singing along, and some people around me were literally crying, including me, haha. After the concert, we were so hyped we couldn't even sleep. It was one of those nights I'll remember for the rest of my life."
+      }
+    },
+    {
+      "id": "q014",
+      "type": "compare",
+      "topic": "음악감상",
+      "level": "AL",
+      "q": "How has your taste in music changed over the years? Compare the music you liked when you were younger with the music you like now. Also, how have the ways people listen to music changed?",
+      "tips": [
+        "과거 취향 vs 현재 취향 + 변화 이유",
+        "CD/MP3 → 스트리밍 기술 변화로 확장",
+        "used to, these days, nowadays 대비 표현"
+      ],
+      "sample": {
+        "IM": "When I was a teenager, I liked K-pop idol music because it was exciting. Now I like calm music like jazz and acoustic songs. I think I changed because I'm older and I want to relax. In the past, people bought CDs or used MP3 players. Now most people use streaming apps on their phones. It is cheaper and easier, but I miss buying albums.",
+        "AL": "My taste has changed quite a bit. Back in middle school, I was totally obsessed with K-pop idol groups. I knew all the dance moves, and I'd spend all my allowance on albums and posters. But as I got older, I started getting into more mellow stuff like indie, jazz and R&B. I think it's because my life got busier and more stressful, so now I want music that helps me relax rather than pumps me up. As for how people listen to music, the change is massive. When I was a kid, people bought CDs, and then we moved on to MP3 players, where you had to download each song and transfer it to the device. It was such a hassle! Now, everything is streaming. You pay a small monthly fee and have access to millions of songs instantly. It's incredibly convenient, but I feel like music has become kind of disposable. People skip songs after ten seconds. Back then, we'd listen to a whole album over and over, and I think we appreciated music more deeply."
+      }
+    },
+    {
+      "id": "q015",
+      "type": "describe",
+      "topic": "영화",
+      "level": "IM",
+      "q": "You indicated that you like watching movies. What kinds of movies do you like, and why? Who is your favorite actor or director?",
+      "tips": [
+        "장르 + 이유 + 좋아하는 배우/감독",
+        "plot, twist, special effects, acting 어휘",
+        "대표 영화 한 편을 예로 들기"
+      ],
+      "sample": {
+        "IM": "I like watching action movies and comedies. Action movies are exciting because of the special effects. Comedies make me laugh and forget my stress. My favorite actor is Ma Dong-seok. He is strong but also funny. I liked his movie 'The Roundup' very much. I usually watch movies on weekends.",
+        "AL": "I'm a big movie fan, and I'm open to most genres, but I especially love thrillers and sci-fi movies. I really enjoy movies that keep me on the edge of my seat and have a crazy plot twist at the end. For sci-fi, I love how they make you think about the future and what it means to be human. My all-time favorite director is Christopher Nolan. His movies like 'Inception' and 'Interstellar' are just mind-blowing. You literally have to watch them two or three times to fully understand them, haha. For Korean films, I really admire Bong Joon-ho. 'Parasite' was a masterpiece. It was funny, dark and socially meaningful all at the same time. As for actors, I really like Song Kang-ho, because he can play any kind of role so naturally. Honestly, movies are my favorite way to escape reality for a couple of hours."
+      }
+    },
+    {
+      "id": "q016",
+      "type": "routine",
+      "topic": "영화",
+      "level": "IH",
+      "q": "Tell me about what you usually do when you go to the movies. Who do you go with, and what do you do before and after the movie?",
+      "tips": [
+        "영화 전(예매, 간식) → 관람 → 영화 후(식사, 대화) 순서",
+        "book tickets online, grab popcorn 표현",
+        "극장 vs 집(OTT) 비중 언급 가능"
+      ],
+      "sample": {
+        "IM": "I usually go to the movies with my friends once a month. First, we book tickets online with an app. Before the movie, we buy popcorn and cola. After the movie, we go to a restaurant and talk about the movie. Sometimes I watch movies at home on Netflix. But I like the theater more because the screen is big.",
+        "AL": "So, I usually go to the movies about twice a month, mostly with my girlfriend or a couple of close friends. The process is pretty much always the same. First, we check reviews and decide what to watch, and then I book the tickets online through an app, because popular movies sell out fast. I'm kind of picky about seats, so I always go for the middle of the theater. We usually arrive about twenty minutes early to grab some caramel popcorn and a big soda. That's non-negotiable, haha. During the movie, I'm one of those people who turns off my phone completely, because I hate distractions. After the movie, we almost always go somewhere for dinner or a drink and talk about the movie for like an hour, discussing the plot, the ending, and whether it was worth the money. Lately, though, I watch a lot more on streaming services at home, because tickets have gotten so expensive."
+      }
+    },
+    {
+      "id": "q017",
+      "type": "past",
+      "topic": "영화",
+      "level": "AL",
+      "q": "Tell me about a memorable movie you saw recently or a memorable experience you had at a movie theater. What happened, and why do you remember it?",
+      "tips": [
+        "영화 줄거리는 짧게, 경험/감정 위주로",
+        "예상치 못한 사건(정전, 울음, 웃음)으로 흥미 유발",
+        "It turned out that ~ 등 반전 표현"
+      ],
+      "sample": {
+        "IM": "Last month, I watched 'Inside Out 2' with my sister. I thought it was a kids' movie, but it was very touching. The story was about a girl's emotions. I cried at the end. My sister laughed at me, but she also cried. After the movie, we talked about our feelings. It was a special day.",
+        "AL": "I have a funny story about that, actually. A few months ago, I went to see a horror movie with a few friends. I'm honestly a total scaredy-cat, but my friends kept pushing me, so I finally gave in. We got seats right in the middle, and the theater was packed. About halfway through the movie, there was this super quiet, tense scene, and everyone was holding their breath. Right at that moment, my phone, which I thought was on silent, started ringing really loudly. And my ringtone was a cheerful children's song! The whole theater burst out laughing. I was so embarrassed I wanted to disappear. I fumbled with my phone and finally turned it off, but for the rest of the movie, I couldn't focus at all. After the movie, my friends teased me nonstop, and they still bring it up whenever we hang out. Looking back, it was hilarious, and it kind of broke the tension of the scary movie. But since then, I always double-check that my phone is completely off."
+      }
+    },
+    {
+      "id": "q018",
+      "type": "compare",
+      "topic": "영화",
+      "level": "AL",
+      "q": "Compare watching movies at a theater with watching them at home. What are the advantages and disadvantages of each? Which do you prefer and why?",
+      "tips": [
+        "장단점을 항목별로 대조(화면, 비용, 편안함)",
+        "On the one hand / on the other hand",
+        "최종 선호와 이유로 명확히 결론"
+      ],
+      "sample": {
+        "IM": "Watching movies at a theater is exciting because the screen is big and the sound is great. But tickets are expensive and other people can be noisy. Watching at home is cheap and comfortable. I can pause the movie and eat anything. But the screen is small. I prefer watching at home because I can relax in my pajamas.",
+        "AL": "That's a tough one, because both have their own charms. Watching at a theater is definitely a special experience. The screen is massive, the sound system is incredible, and for action or sci-fi movies, it's just way more immersive. There's also something exciting about laughing or gasping together with a crowd. On the other hand, it's gotten really expensive. With tickets and snacks, it's easily thirty or forty thousand won for two people. And sometimes there are annoying people kicking your seat or checking their phones. Watching at home, on the other hand, is super convenient and cheap. With streaming services, I can watch whatever I want, whenever I want, in my pajamas. I can pause it to grab snacks or use the bathroom. The downside is that I get distracted easily at home and end up checking my phone. So overall, I'd say I prefer theaters for big blockbusters, but for dramas or comedies, home is the way to go."
+      }
+    },
+    {
+      "id": "q019",
+      "type": "describe",
+      "topic": "공원",
+      "level": "IM",
+      "q": "You indicated that you like going to parks. Describe a park you often go to. Where is it, and what does it look like?",
+      "tips": [
+        "위치 → 시설(산책로, 벤치, 호수) → 분위기",
+        "계절별 모습 묘사로 디테일 추가",
+        "walking trail, lawn, fountain 어휘"
+      ],
+      "sample": {
+        "IM": "I often go to Olympic Park near my house. It's very big and beautiful. There are walking trails, a big lake and lots of trees. There are also many benches and a large grass area. In spring, there are many flowers. Many people come to walk, jog or have picnics. I like this park because it's peaceful.",
+        "AL": "The park I go to most often is Olympic Park, which is about ten minutes from my place by bike. It's honestly huge. You could easily spend a whole day there. When you enter through the main gate, you see this enormous open lawn where people have picnics and fly kites. There are long walking trails that wind through the park, and they're lined with tall trees, so they're nice and shady in summer. In the middle, there's a beautiful lake with a little wooden bridge, and you can see ducks swimming around. There's also a famous spot called 'Lonely Tree,' which is a single tree standing on a grassy hill, and it's super popular for photos. What I love most is how the park changes with the seasons. In spring, it's full of cherry blossoms, and in autumn, the leaves turn bright red and yellow. It's really my go-to place when I need to recharge."
+      }
+    },
+    {
+      "id": "q020",
+      "type": "routine",
+      "topic": "공원",
+      "level": "IH",
+      "q": "What do you usually do when you go to the park? Who do you go with, and how often do you go?",
+      "tips": [
+        "활동(산책, 자전거, 피크닉) + 동행 + 빈도",
+        "루틴 순서대로: 도착 → 활동 → 마무리",
+        "주중/주말 차이 언급"
+      ],
+      "sample": {
+        "IM": "I go to the park about three times a week. On weekdays, I go alone after work and walk for an hour. I listen to music while I walk. On weekends, I go with my family and have a picnic. We bring kimbap and fruit. Sometimes I ride a bike there. Going to the park makes me feel healthy and happy.",
+        "AL": "I try to go to the park at least three or four times a week, since it's so close to my place. On weekdays, I usually go alone after dinner. I put on a podcast and walk briskly around the lake for about an hour. It's my way of digesting dinner and also clearing my mind after work. On weekends, it's more of a social thing. My family and I often pack a picnic, like gimbap, fruit and some snacks, and we lay out a mat on the lawn and just hang out for a few hours. My dad usually falls asleep, haha. Sometimes I rent a bike and ride around the park with friends, and then we grab coffee at the café near the entrance. Every once in a while, there are free outdoor concerts or flea markets, and I love checking those out. Honestly, the park is like my second living room."
+      }
+    },
+    {
+      "id": "q021",
+      "type": "past",
+      "topic": "공원",
+      "level": "AL",
+      "q": "Tell me about a memorable or special experience you had at a park. What happened, and why was it memorable?",
+      "tips": [
+        "특별한 날(생일, 프로포즈, 사고) 하나에 집중",
+        "과거진행형으로 배경 설정 (I was walking when ~)",
+        "감정 변화를 단계적으로 표현"
+      ],
+      "sample": {
+        "IM": "Last spring, I went to the park with my friends to see cherry blossoms. While we were walking, I found a lost puppy. It was very scared. We looked for the owner for an hour. Finally, a little girl ran to us crying. It was her dog. She thanked us many times. I felt very happy that day.",
+        "AL": "One experience that really sticks with me happened last spring. I was walking in the park with a friend during cherry blossom season, and the place was packed. While we were walking along the lake, we noticed a tiny white puppy wandering around, looking totally lost and scared. It didn't have a collar, just a little red bandana. We couldn't just leave it there, so I picked it up and we started asking people around if they knew who it belonged to. Nobody did. We walked around the whole park for almost an hour, and honestly, I was starting to think we'd have to take it to a shelter. Then, near the main gate, we heard someone shouting a name. It was a little girl with her mom, both looking really panicked. The moment the puppy saw them, it went crazy, wagging its tail. The girl burst into tears and hugged it so tightly. Her mom thanked us like ten times and even tried to buy us coffee. It was such a heartwarming moment. It made the whole day special."
+      }
+    },
+    {
+      "id": "q022",
+      "type": "compare",
+      "topic": "공원",
+      "level": "AL",
+      "q": "Compare the parks in your country now with the parks from when you were young. What changes have you noticed? What do people do in parks these days?",
+      "tips": [
+        "시설·규모·이용자 변화 비교",
+        "요즘 트렌드: 반려견, 러닝크루, 캠핑, 텐트",
+        "개인 의견과 바라는 점으로 마무리"
+      ],
+      "sample": {
+        "IM": "When I was young, parks in Korea were small and simple. There were only a few benches and a playground. Now, parks are much bigger and nicer. There are bike paths, exercise machines and clean bathrooms. These days, many people walk their dogs or jog in the park. Some people even camp with small tents. I think parks are much better now.",
+        "AL": "Parks have changed a lot since I was a kid. Back then, most neighborhood parks were pretty small and kind of shabby. There was usually just a rusty playground, a few benches, and maybe some old exercise equipment that older people used. Bathrooms were, well, let's just say you avoided them, haha. Nowadays, parks are so much better. The city has invested a lot in green spaces, so we have huge riverside parks with bike lanes, running tracks, clean restrooms, and even outdoor libraries. What people do in parks has also changed. These days, you see tons of people walking their dogs, since pet ownership has exploded. Running crews are also super popular among young people, so in the evenings you see groups jogging together. And on weekends, the riverside parks are full of small pop-up tents where families camp out and order fried chicken delivery right to the park. I think parks have become a real part of people's lifestyle, which is great. I just wish there were fewer people on weekends."
+      }
+    },
+    {
+      "id": "q023",
+      "type": "describe",
+      "topic": "해변/여행",
+      "level": "IM",
+      "q": "You indicated that you enjoy going to the beach. Describe a beach you like to go to. Where is it, and what is it like?",
+      "tips": [
+        "위치 + 풍경(모래, 물색, 파도) 묘사",
+        "주변 시설(카페, 횟집, 숙소) 추가",
+        "오감 묘사: the sound of the waves, salty air"
+      ],
+      "sample": {
+        "IM": "My favorite beach is Haeundae Beach in Busan. It's very famous in Korea. The sand is soft and white, and the water is blue. There are many hotels, cafés and seafood restaurants near the beach. In summer, it's very crowded with tourists. I like walking on the beach at night because it's beautiful and cool.",
+        "AL": "My favorite beach has to be Hyeopjae Beach on Jeju Island. Honestly, the first time I saw it, I couldn't believe it was in Korea. The water is this incredible emerald and turquoise color, and it's so clear you can see the sand on the bottom. The sand itself is white and super soft, mixed with little bits of crushed shells. The water is shallow for quite a way out, so it's perfect for families and for people like me who aren't great swimmers. Right in front of the beach, there's a small island called Biyangdo, which makes the view look like a postcard. Along the road behind the beach, there are a bunch of cute cafés and little restaurants that serve fresh seafood and black pork. My favorite thing is to sit on the sand around sunset with a cold drink and just listen to the sound of the waves. It's the most relaxing place I know."
+      }
+    },
+    {
+      "id": "q024",
+      "type": "routine",
+      "topic": "해변/여행",
+      "level": "IH",
+      "q": "What do you usually do when you go to the beach? Tell me about your typical day at the beach from beginning to end.",
+      "tips": [
+        "아침 도착 → 낮 활동 → 저녁 순서",
+        "활동 동사: swim, sunbathe, build sandcastles, surf",
+        "준비물: sunscreen, beach towel, parasol"
+      ],
+      "sample": {
+        "IM": "When I go to the beach, I usually go with my friends in summer. We arrive in the morning and rent a parasol. We put on sunscreen and swim in the sea. Around noon, we eat fried chicken on the beach. In the afternoon, we play beach volleyball. In the evening, we eat seafood and watch the sunset. It's always a fun day.",
+        "AL": "So a typical beach day for me goes something like this. My friends and I usually head out early in the morning to beat the traffic and grab a good spot. As soon as we get there, we rent a parasol and a few chairs, and I slather on sunscreen because I burn really easily. Then we basically jump straight into the water. We swim, float around on tubes, and sometimes try paddleboarding if it's not too wavy. Around lunchtime, we order fried chicken delivery right to the beach, which is kind of a Korean beach tradition, haha. In the afternoon, when the sun is strongest, we just lie under the parasol, nap, or read. Later on, we play some beach volleyball or take silly photos. As the sun goes down, we head to a seafood restaurant for fresh raw fish and grilled clams. Then we finish the night sitting on the sand, setting off little fireworks and chatting until late."
+      }
+    },
+    {
+      "id": "q025",
+      "type": "past",
+      "topic": "해변/여행",
+      "level": "AL",
+      "q": "Tell me about a memorable trip to the beach. When did you go, who did you go with, and what happened that made it so memorable?",
+      "tips": [
+        "예상치 못한 일(날씨, 분실, 해프닝)이 스토리를 살림",
+        "시간 순서 연결어: at first, then, all of a sudden, in the end",
+        "결말에 감정/교훈"
+      ],
+      "sample": {
+        "IM": "Three years ago, I went to Gangneung beach with my college friends. On the first day, the weather was perfect. We swam and ate seafood. But on the second day, it rained all day. We stayed in our room and played cards. It was actually very fun. We laughed a lot. It's one of my best memories.",
+        "AL": "I'll never forget a beach trip I took with my college friends about three years ago. We went to Gangneung right after final exams, and we were so excited. The first day was perfect: sunny, hot, and the water was amazing. We swam all afternoon and had a huge seafood dinner. But here's where it gets memorable. That night, we decided to go swimming in the dark, which was, in hindsight, a terrible idea. One of my friends, Jihoon, lost his car key in the water! We spent almost an hour searching with our phone flashlights, but obviously, we couldn't find it. We were stuck. The next morning, we had to call a locksmith from the city, and it cost a fortune. On top of that, it started pouring rain, so we were just stuck in our guesthouse playing cards all day. At the time, it was frustrating, but now it's our favorite story. Whenever we meet up, someone always says, 'Jihoon, do you still have your keys?'"
+      }
+    },
+    {
+      "id": "q026",
+      "type": "compare",
+      "topic": "해변/여행",
+      "level": "AL",
+      "q": "Compare going to the beach in summer with going to the beach in other seasons. Which do you prefer? Also, how have beaches in your country changed over the years?",
+      "tips": [
+        "여름(붐빔, 수영) vs 비수기(한적, 산책) 대비",
+        "해변 변화: 개발, 깨끗해짐, 서핑 문화",
+        "선호와 이유로 결론"
+      ],
+      "sample": {
+        "IM": "In summer, the beach is very lively. I can swim and enjoy many events. But it's very crowded and hot. In winter, the beach is quiet and peaceful. I can walk and think alone. I prefer the beach in autumn because the weather is nice and there are not many people. These days, beaches in Korea are cleaner and have more cafés.",
+        "AL": "Going to the beach in summer and in other seasons feels like two completely different experiences. Summer is all about energy. The beaches are packed, there's music everywhere, and you can swim, play sports, and enjoy festivals. But honestly, it can be overwhelming. It's boiling hot, finding parking is a nightmare, and prices for everything go way up. Going in the off-season, like in late autumn or winter, is much more peaceful. You can't swim, of course, but walking along an empty beach with a warm coffee while listening to the waves is so calming. It's great for clearing your head. Personally, I've come to prefer the off-season, especially early autumn. As for how Korean beaches have changed, I'd say they've become much cleaner and more stylish. In the past, beaches were full of trash and old, run-down motels. Now, there are trendy cafés, nice hotels, and even surfing schools, especially on the east coast in places like Yangyang. Surfing has become really popular among young people, which wasn't a thing at all ten years ago."
+      }
+    },
+    {
+      "id": "q027",
+      "type": "describe",
+      "topic": "국내여행",
+      "level": "IM",
+      "q": "You indicated that you like to travel within your country. Tell me about a place in your country that you like to visit. Where is it, and what makes it special?",
+      "tips": [
+        "장소 위치 + 특징(자연, 음식, 문화)",
+        "외국인에게 소개하듯 설명하면 자연스러움",
+        "must-visit, famous for, a hidden gem 표현"
+      ],
+      "sample": {
+        "IM": "I like to visit Gyeongju. It's in the southeast of Korea. It was the capital of the old Silla kingdom, so there are many historical places like Bulguksa Temple. The city is very beautiful and peaceful. There are also nice cafés in old Korean houses. I recommend riding a bike around the city. It's a really special place.",
+        "AL": "One place I absolutely love to visit is Gyeongju, which is in the southeastern part of Korea. It's often called a 'museum without walls,' because it was the capital of the Silla Kingdom for about a thousand years, so the whole city is full of historical sites. You have Bulguksa Temple, the Seokguram Grotto, and these huge grassy royal tombs right in the middle of town, which look kind of like little hills. What makes it special, though, is that it's not just history. In the past few years, an area called Hwangnidan-gil has become super trendy, with cafés and shops inside traditional hanok houses. So you get this cool mix of old and new. My favorite thing to do is rent a bike and ride around the city, especially at night, when the Donggung Palace and Wolji Pond are lit up and reflected on the water. It's breathtaking. If any foreigner asked me where to go besides Seoul, I'd definitely recommend Gyeongju."
+      }
+    },
+    {
+      "id": "q028",
+      "type": "routine",
+      "topic": "국내여행",
+      "level": "IH",
+      "q": "How do you usually prepare for a domestic trip? What do you usually do when you travel within your country?",
+      "tips": [
+        "준비(검색, 예약, 짐 싸기) → 여행 중 활동 순서",
+        "교통: KTX, rent a car, express bus",
+        "맛집 탐방, 사진, 카페 투어 등 한국적 여행 습관"
+      ],
+      "sample": {
+        "IM": "Before a trip, I search for information on the internet and blogs. I book a guesthouse and KTX tickets. I pack light, just clothes and a charger. During the trip, I visit famous places and take a lot of photos. I also try local food. In the evening, I usually go to a café or walk around. I travel in Korea two or three times a year.",
+        "AL": "When I plan a domestic trip, I usually start about two or three weeks in advance. First, I decide where to go based on the season. For example, the east coast in summer, or the mountains in autumn for the foliage. Then I check blogs and Instagram for must-visit spots and, most importantly, good restaurants, because for me, food is like half the reason to travel, haha. I book KTX tickets and a guesthouse or hotel online. If the place is hard to get around without a car, I rent one. When it comes to packing, I try to pack light, just a backpack with a few clothes, a portable charger and some snacks. Once I'm there, I tend to follow a loose schedule. I usually visit one or two main attractions in the morning, then have a long lunch at a famous local restaurant, and then go on a café tour in the afternoon. In the evening, I like strolling around and trying street food or local markets."
+      }
+    },
+    {
+      "id": "q029",
+      "type": "past",
+      "topic": "국내여행",
+      "level": "AL",
+      "q": "Tell me about a memorable domestic trip you took. Where did you go, who did you go with, and what happened during the trip?",
+      "tips": [
+        "여행지·동행·기간 → 하이라이트 사건 → 소감",
+        "문제 발생과 해결 구조가 AL에 효과적",
+        "생생한 묘사: breathtaking, unforgettable"
+      ],
+      "sample": {
+        "IM": "Last fall, I went to Jeju Island with my family for four days. We rented a car and drove around the island. We climbed Seongsan Ilchulbong to see the sunrise. It was very beautiful. We also ate black pork barbecue. It was delicious. On the last day, our flight was delayed because of the wind, but it was still a great trip.",
+        "AL": "The most memorable domestic trip I've taken was a hiking trip to Seoraksan Mountain with my dad last October. It was kind of a big deal, because my dad had always wanted to climb to the top, Daecheongbong Peak, and I finally agreed to go with him. We started super early, around four in the morning, using headlamps. At first, it was fine, but after a few hours, my legs were killing me. I seriously thought about turning back, but my dad, who's almost sixty, kept going like it was nothing, which was kind of embarrassing, haha. After about six hours, we finally reached the summit. And oh my gosh, the view was absolutely breathtaking. The whole mountain range was covered in red and orange autumn leaves, and there was a sea of clouds below us. My dad got a little emotional and said this was one of his bucket-list items. We stayed in a mountain shelter that night and had instant ramen, which honestly tasted like the best meal ever. It really brought us closer."
+      }
+    },
+    {
+      "id": "q030",
+      "type": "compare",
+      "topic": "국내여행",
+      "level": "AL",
+      "q": "Compare traveling within your country with traveling abroad. What are the pros and cons of each? Which do you prefer?",
+      "tips": [
+        "비용·시간·언어·새로움 기준으로 비교",
+        "Whereas / In contrast / That being said",
+        "결론에서 상황별 선호를 제시하면 세련됨"
+      ],
+      "sample": {
+        "IM": "Traveling in Korea is cheap and easy. I don't need a passport, and I can speak the language. I can go on a weekend trip. But it is not very new. Traveling abroad is more exciting because I can see different cultures and food. But it is expensive and takes a long time. I prefer traveling abroad, but I travel in Korea more often.",
+        "AL": "Both have their pros and cons. Traveling domestically is super convenient. I don't need a passport, there's no language barrier, and since Korea is relatively small, I can go almost anywhere and come back in a weekend. It's also much cheaper, especially with the KTX. The downside is that it can feel a bit familiar. The food, culture and even the cafés are kind of similar everywhere. Traveling abroad, in contrast, is a completely new experience. Everything is different, the language, the food, the architecture, and that sense of discovery is really exciting. It broadens your perspective. That being said, it's expensive, it takes a lot of planning, and things like jet lag or language problems can be stressful. So, which do I prefer? I'd say overseas trips are more memorable, but domestic trips are more practical. I usually do one big overseas trip a year and take short domestic trips whenever I need a break."
+      }
+    },
+    {
+      "id": "q031",
+      "type": "roleplay",
+      "topic": "호텔",
+      "level": "IM",
+      "q": "I'd like to give you a situation and ask you to act it out. You are planning a trip and want to book a hotel room. Call the hotel and ask three or four questions about the room and the services they offer.",
+      "tips": [
+        "인사 → 상황 설명 → 질문 3~4개 → 감사 인사 순서로 구성하세요.",
+        "Do you have...? / Is it possible to...? / How much is...? 패턴을 다양하게 쓰세요."
+      ],
+      "sample": {
+        "IM": "Hi, I'm calling because I want to book a room for next weekend. Do you have any rooms available from Friday to Sunday? I'd like a double room, if possible. How much is it per night? Also, is breakfast included in the price? And one more thing, do you have a parking lot for guests? I'm going to drive there. Okay, thank you so much for your help. I'll call back to confirm.",
+        "AL": "Hi there, how are you doing? My name is Minsu, and I'm calling because I'm planning a short trip to your city next weekend, and a friend of mine highly recommended your hotel. So, I was wondering if you have any double rooms available from Friday the 12th to Sunday the 14th. Oh, that's great to hear. Um, could you tell me how much it would be per night? And is breakfast included, or do I have to pay extra for that? Actually, I'm also kind of curious about the location. Is the hotel within walking distance of the subway station? Because I'm not going to rent a car this time. Oh, and one last thing, I usually get up really early to work out, so do you have a fitness center or a pool, and what time does it open? Perfect, that sounds amazing. Honestly, it's exactly what I was looking for. Thank you so much for answering all my questions. I'll talk it over with my friend and get back to you by tonight."
+      }
+    },
+    {
+      "id": "q032",
+      "type": "roleplay",
+      "topic": "호텔",
+      "level": "IH",
+      "q": "I'm sorry, but there is a problem I need you to resolve. When you arrive at the hotel, you find out that your reservation has been lost and there are no rooms like the one you booked. Explain the situation to the front desk staff and offer two or three alternatives to solve this problem.",
+      "tips": [
+        "문제 상황을 구체적으로 설명하고 감정(당황함)을 살짝 표현하세요.",
+        "대안은 Would it be possible to...? / Maybe you could... 로 2~3개 제시하세요.",
+        "마무리로 감사와 합의된 해결책을 정리하세요."
+      ],
+      "sample": {
+        "IM": "Excuse me, I have a problem. I booked a double room two weeks ago, but you say you don't have my reservation. I have the confirmation email right here. I'm really tired, so I need a room tonight. Can you give me a different room, maybe a bigger one, at the same price? Or can you find a room at another hotel near here? If not, please give me a refund. Thank you.",
+        "AL": "Excuse me, I think there's been some kind of mistake. I made a reservation for a double room about two weeks ago, and I actually have the confirmation email right here on my phone. But you're saying there's no record of it, and all the double rooms are fully booked? Wow, honestly, I'm a little shocked, because I've been traveling all day and I'm exhausted. Okay, let's try to figure this out together. First of all, would it be possible to upgrade me to a suite or any larger room for the same price? Since it was your system's mistake, I think that would be fair. If that's not possible, maybe you could book me a room at a nearby hotel of similar quality and cover the taxi fare. Or, as a last option, I could take a single room tonight and move to a double room tomorrow, with a discount for the inconvenience, of course. Oh, you can do the upgrade? That's such a relief. Thank you so much for being so understanding and helpful."
+      }
+    },
+    {
+      "id": "q033",
+      "type": "roleplay",
+      "topic": "호텔",
+      "level": "AL",
+      "q": "That's the end of the situation. Have you ever had a problem when you stayed at a hotel or another place during a trip? What happened, and how did you deal with it? Please tell me the story in as much detail as possible.",
+      "tips": [
+        "언제/어디서/누구와 → 문제 → 해결 → 느낀 점 순서의 스토리텔링.",
+        "과거시제와 과거진행형, had p.p.를 섞어 시간 흐름을 보여주세요."
+      ],
+      "sample": {
+        "IM": "Two years ago, I went to Busan with my family. We stayed at a hotel near the beach. But when we got to our room, the air conditioner was broken. It was summer, so it was very hot. I called the front desk, and they sent someone, but he couldn't fix it. So they gave us another room with an ocean view. We were really happy in the end.",
+        "AL": "Oh, that reminds me of something that happened a couple of years ago. My family and I went on a summer trip to Busan, and we had booked a hotel right in front of Haeundae Beach. We were so excited, you know, because it was our first family trip in a long time. But when we walked into our room, it was like a sauna. The air conditioner was completely broken, and it was over 33 degrees outside. At first, I tried to stay calm, so I called the front desk and explained the problem. They sent a technician, but after about thirty minutes, he told us he couldn't fix it until the next day. Honestly, I was pretty frustrated at that point. So I went down to the lobby and politely asked if they could move us. Luckily, the manager apologized and gave us a room on a higher floor with an amazing ocean view, plus free breakfast. Looking back, it turned out to be the best part of the trip. I learned that staying calm really pays off."
+      }
+    },
+    {
+      "id": "q034",
+      "type": "roleplay",
+      "topic": "휴대폰/기술",
+      "level": "IM",
+      "q": "I'd like you to act out a situation. You want to buy a new cell phone. Go to a phone store and ask the clerk three or four questions about the phone you want to buy.",
+      "tips": [
+        "원하는 조건(카메라, 배터리, 가격)을 먼저 말하고 질문하세요.",
+        "Which one would you recommend...? 같은 추천 요청 표현이 유용합니다."
+      ],
+      "sample": {
+        "IM": "Hi, I'm looking for a new phone. My old phone is too slow. Which phone do you recommend? I take a lot of pictures, so the camera is important to me. How long does the battery last? And how much is this model? Do you have any discounts this month? Also, can I pay in installments? Thank you, I'll think about it.",
+        "AL": "Hi, how's it going? So, I'm here because my phone is getting really old. The battery dies in like half a day, and it's super slow, so I think it's finally time for an upgrade. Could you recommend a couple of models? Just so you know, I take a ton of photos and videos, especially when I travel, so the camera quality is the most important thing for me. Um, what's the main difference between this model and that one, besides the price? And how long does the battery usually last with normal use? Oh, another thing, I'm kind of on a budget, so are there any promotions or discounts going on right now, like if I trade in my old phone? And finally, if I buy it today, can you help me transfer all my data, like my contacts and photos? Great, that's really helpful. Thanks so much for explaining everything so clearly. I think I'm leaning toward the first one."
+      }
+    },
+    {
+      "id": "q035",
+      "type": "roleplay",
+      "topic": "휴대폰/기술",
+      "level": "IH",
+      "q": "I'm sorry, but there's a problem. You bought a new phone, but after a few days you found that it doesn't work properly. Call the store, explain the problem, and suggest two or three alternatives to resolve it.",
+      "tips": [
+        "언제 샀는지, 어떤 문제가 있는지 구체적으로 말하세요(화면 깜빡임, 충전 불가 등).",
+        "교환/환불/수리 등 대안을 제시하고 선호하는 것을 밝히세요."
+      ],
+      "sample": {
+        "IM": "Hello, I bought a phone at your store last Monday. But there is a problem. The screen sometimes turns black, and it doesn't charge well. I'm very disappointed because it is a new phone. Can I exchange it for a new one? If you don't have the same model, I want a refund. Or you can fix it quickly. Please call me back. Thank you.",
+        "AL": "Hi, this is Jiyoung. I bought a phone at your store last Monday, the latest model in silver. Unfortunately, I'm calling because there's a pretty serious problem with it. For the past two days, the screen has been flickering and sometimes it just goes completely black, even when the battery is full. Also, it takes forever to charge, like four hours. Honestly, I'm really disappointed, because I paid quite a lot for it and I've only had it for a week. So here's what I'm thinking. Ideally, I'd like to exchange it for a brand-new one of the same model, since it's obviously a defect. If that model is out of stock, I'd be open to switching to a similar model, as long as you cover any price difference. And if neither of those works, I'd just like a full refund. I'd really appreciate it if you could get back to me by tomorrow, because I really need my phone for work. My number is 010-1234-5678. Thanks."
+      }
+    },
+    {
+      "id": "q036",
+      "type": "roleplay",
+      "topic": "휴대폰/기술",
+      "level": "AL",
+      "q": "That's the end of the situation. Have you ever had a problem with a product you bought, like a phone or another device? What was the problem and how did you solve it? Tell me everything from the beginning to the end.",
+      "tips": [
+        "구매 경위 → 문제 발견 → 대처 과정 → 결과·교훈 순서로.",
+        "I was so frustrated / It turned out that... 같은 감정·반전 표현을 넣으세요."
+      ],
+      "sample": {
+        "IM": "Last year, I bought wireless earphones online. When I got them, the left one didn't work. I was upset. I contacted the seller and sent them pictures and a video. They said sorry and sent me new earphones. It took one week. After that, I always check products right after I get them.",
+        "AL": "Yeah, actually I had a pretty annoying experience last year. I bought a pair of wireless earbuds online during a big sale, and I was so excited because they were almost 40 percent off. But when the package arrived and I tried them on, only the right one worked. The left one just wouldn't connect, no matter what I did. At first, I thought it was my fault, so I reset them, watched a bunch of YouTube videos, and even tried them with my laptop. Nothing worked. So I contacted the seller and, to be honest, they were really slow to respond. It took like three days to get an answer. I was so frustrated that I almost gave up and left a bad review. But eventually, I sent them a video showing the problem, and they agreed to send me a replacement. It turned out that the whole batch had a defect. Ever since then, I always record a video when I unbox anything expensive, just in case."
+      }
+    },
+    {
+      "id": "q037",
+      "type": "roleplay",
+      "topic": "쇼핑",
+      "level": "IM",
+      "q": "Let me give you a situation to act out. You want to see a movie with a friend this weekend. Call the theater and ask three or four questions to get information about the movie and buying tickets.",
+      "tips": [
+        "영화 제목, 상영 시간, 가격, 좌석 등을 질문하세요.",
+        "What time does... start? / Are there any seats left...? 표현을 활용하세요."
+      ],
+      "sample": {
+        "IM": "Hi, I want to see a movie with my friend this Saturday. What movies are playing now? What time does the new action movie start? How much are the tickets? Do you have a student discount? And are there good seats in the middle? Thank you very much.",
+        "AL": "Hi, good afternoon. I'm planning to see a movie with a friend of mine this Saturday, and I just wanted to check a few things before booking. First of all, is the new Marvel movie still playing? I heard it's been really popular. Oh good. What times is it showing on Saturday evening? We'd prefer something after six, because my friend works until five. And how much are the tickets for adults? Is there any discount if I use a membership card or a certain credit card? Also, um, are there still seats available in the middle rows? I really don't like sitting too close to the screen, because it gives me a headache. Oh, and one last question, is there a combo deal for popcorn and drinks? Perfect. Thank you so much for all the information. I'll book online right away."
+      }
+    },
+    {
+      "id": "q038",
+      "type": "roleplay",
+      "topic": "쇼핑",
+      "level": "IH",
+      "q": "I'm sorry, but there is a problem I need you to resolve. When you get to the theater, you realize that the tickets you bought were for the wrong day. Explain the situation to the staff and give two or three alternatives.",
+      "tips": [
+        "실수를 인정하고 상황을 설명하세요(I must have made a mistake).",
+        "다른 시간대로 변경, 다음 날로 교환, 환불 등 대안 제시."
+      ],
+      "sample": {
+        "IM": "Excuse me, I have a problem. I bought two tickets for this movie, but I just found that the tickets are for yesterday. I made a mistake. Can I change them to the 7 o'clock show today? If that is full, can I change them to tomorrow? Or can I get a refund? Please help me. Thank you.",
+        "AL": "Excuse me, I'm sorry to bother you, but I've got a bit of a problem. My friend and I came to see the 7 o'clock show tonight, but I just checked the tickets and, oh my gosh, they're for yesterday. I must have clicked the wrong date when I booked online. I'm so embarrassed. Anyway, is there any way you could help us out? First, would it be possible to switch our tickets to tonight's 7 o'clock show? We don't mind sitting anywhere, even in the front row. If that show is sold out, maybe we could change them to a later time tonight, like the 9:30 show. Or, if none of that works, could we exchange them for tickets for the same movie tomorrow? I'd be happy to pay a small fee for the change. Oh, there are two seats left tonight? You're a lifesaver. Thank you so much."
+      }
+    },
+    {
+      "id": "q039",
+      "type": "roleplay",
+      "topic": "쇼핑",
+      "level": "AL",
+      "q": "That's the end of the situation. Have you ever had an unexpected problem when you made plans to go out, such as going to a movie or a concert? Tell me what happened and how you handled it in detail.",
+      "tips": [
+        "계획 → 예상치 못한 문제 → 대처 → 결과 구조.",
+        "시간 흐름 접속사(at first, then, eventually)를 쓰세요."
+      ],
+      "sample": {
+        "IM": "Last year, I bought concert tickets for my favorite singer. On the day of the concert, there was heavy traffic, so I was late. I missed the first three songs. I was sad, but the rest of the concert was great. Now I always leave home early.",
+        "AL": "Oh, I remember one time like that pretty clearly. Last spring, I got tickets to my favorite singer's concert, which was super hard because they sold out in like two minutes. I was so pumped. On the day of the concert, I left home about an hour and a half early, thinking that would be more than enough. But there was a huge accident on the highway, and the traffic was literally not moving. At first, I just sat there, checking the time every minute and getting more and more anxious. Then I decided to get out of the taxi and take the subway instead, even though it meant transferring twice. I was running through the stations like crazy. Eventually, I made it, but I had missed the first three songs. Honestly, I was pretty upset at first, but the rest of the show was so amazing that I forgot about it. Since then, I always take the subway to big events."
+      }
+    },
+    {
+      "id": "q040",
+      "type": "roleplay",
+      "topic": "약속",
+      "level": "IM",
+      "q": "I'd like you to act out a situation. You and your friend are planning to meet this weekend. Call your friend and ask three or four questions to make plans.",
+      "tips": [
+        "시간, 장소, 할 일, 다른 참석자 등을 물어보세요.",
+        "What do you feel like doing? / How about...? 표현 활용."
+      ],
+      "sample": {
+        "IM": "Hey, it's me. Are you free this Saturday? I want to meet you. What time is good for you? Where do you want to meet? How about Gangnam Station? What do you want to do? We can watch a movie or eat dinner. Can I bring my sister too? Okay, call me back.",
+        "AL": "Hey, Sora, it's me. How have you been? It feels like forever since we last hung out. So, I was wondering if you're free this weekend, maybe Saturday afternoon? I really want to catch up. What time works best for you? I'm pretty flexible, so just let me know. And where do you feel like meeting? I was thinking somewhere around Hongdae, since it's kind of in the middle for both of us. Is that okay with you? Oh, and what do you feel like doing? We could try that new brunch place I told you about, or we could just walk around and do some shopping. Also, would you mind if I brought my cousin along? She just moved to Seoul and doesn't know many people yet. Alright, text me back when you get a chance. Can't wait to see you!"
+      }
+    },
+    {
+      "id": "q041",
+      "type": "roleplay",
+      "topic": "약속",
+      "level": "IH",
+      "q": "I'm sorry, but there is a problem. Something urgent has come up and you can't meet your friend as planned. Leave a voicemail message for your friend explaining the situation and suggest two or three alternatives.",
+      "tips": [
+        "음성메시지 형식: 이름 → 사과 → 이유 → 대안 2~3개 → 회신 요청.",
+        "I'm afraid I can't make it... / Would it be okay if...? 활용."
+      ],
+      "sample": {
+        "IM": "Hi Sora, it's Minji. I'm so sorry, but I can't meet you on Saturday. My grandmother is sick, so I have to go to my hometown. Can we meet next Saturday instead? Or we can meet on Sunday evening after I come back. Or we can have a video call. Please call me back. Sorry again.",
+        "AL": "Hi Sora, it's Minji. I'm really sorry to do this, but I'm afraid I can't make it on Saturday. I just got a call from my mom, and my grandmother is in the hospital, so I need to go down to my hometown tomorrow morning. Don't worry, it's nothing too serious, but I want to be there with her. I feel really bad, because I know you were looking forward to that brunch place. So here are a few ideas. Would it be okay if we pushed it back to next Saturday, same time, same place? If you're busy next weekend, we could meet on Sunday evening instead, since I'll probably be back by then, and we could grab a quick dinner. Or, if neither works, how about a weekday after work? I'll even treat you to make up for it. Just let me know what works best for you. Call or text me whenever. Sorry again, and talk to you soon."
+      }
+    },
+    {
+      "id": "q042",
+      "type": "roleplay",
+      "topic": "약속",
+      "level": "AL",
+      "q": "That's the end of the situation. Have you ever had to cancel or change an important appointment or plan? What happened, and how did the other person react? Tell me about it in detail.",
+      "tips": [
+        "약속의 중요성 → 취소 사유 → 상대 반응 → 결과·교훈.",
+        "미안함, 안도감 등 감정을 생생하게 표현하세요."
+      ],
+      "sample": {
+        "IM": "Last month, I had a job interview. But on that day, I had a high fever. I called the company and explained my situation. I was worried, but they were kind. They changed the interview to the next week. I was very thankful, and I passed the interview.",
+        "AL": "Yeah, actually, something like that happened just a few months ago, and it was really stressful. I had a final job interview with a company I'd wanted to work for for years. The night before, I suddenly came down with a terrible fever, like over 39 degrees. I couldn't even get out of bed, let alone give a professional interview. I was torn, because I didn't want to look irresponsible, but I knew I couldn't perform well. So, first thing in the morning, I called the HR manager, apologized, and honestly explained my situation. I even offered to send a doctor's note. To my surprise, she was incredibly understanding. She said health comes first and rescheduled the interview for the following week. I was so relieved I almost cried. In the end, I passed the interview and got the job. Looking back, I learned that being honest and communicating early is always the best way to handle these situations."
+      }
+    },
+    {
+      "id": "q043",
+      "type": "roleplay",
+      "topic": "은행",
+      "level": "IM",
+      "q": "I'd like to give you a situation. You want to open a new bank account. Go to the bank and ask the teller three or four questions about opening an account.",
+      "tips": [
+        "필요한 서류, 수수료, 이자율, 카드 발급 등을 질문하세요.",
+        "What do I need to...? / Is there a fee for...? 패턴."
+      ],
+      "sample": {
+        "IM": "Hello, I want to open a new bank account. What documents do I need? I have my ID card. Is there a monthly fee? What is the interest rate for a savings account? And can I get a debit card today? Thank you for your help.",
+        "AL": "Hi, good morning. I'd like to open a new account today. I just started a new job, and my company asked me to open an account at this bank for my salary. So, first of all, what documents do I need to bring? I have my ID card and my employment certificate with me right now. Is that enough? Also, I'm curious about the different types of accounts you offer. Is there a savings account with a higher interest rate for young workers? I'm trying to save up for a car. Um, and are there any monthly maintenance fees or ATM fees I should know about? Lastly, can I get a debit card issued on the spot, or do I have to wait for it to be mailed? And can I set up mobile banking today as well? Great, thank you for explaining everything so kindly. Let's go ahead and get started."
+      }
+    },
+    {
+      "id": "q044",
+      "type": "roleplay",
+      "topic": "은행",
+      "level": "IH",
+      "q": "I'm sorry, but there's a problem. You find out that there is a transaction on your bank account that you did not make. Call the bank, explain the situation, and suggest two or three ways to solve the problem.",
+      "tips": [
+        "거래 날짜·금액을 구체적으로 말해 신뢰감을 주세요.",
+        "카드 정지, 조사 요청, 환불 등 대안을 제시하세요."
+      ],
+      "sample": {
+        "IM": "Hello, I'm calling about my bank account. I checked my account this morning, and there is a payment of 500,000 won. But I didn't buy anything. I think someone used my card. Please stop my card right now. Can you check this payment? And can I get my money back? Please help me.",
+        "AL": "Hello, my name is Hyunwoo Park, and I'm calling because I noticed something really strange on my account this morning. There's a payment of 500,000 won from an online electronics store, made yesterday at around 2 a.m. But I definitely didn't make that purchase. I was sleeping at that time, and my card has been in my wallet the whole time. So I'm guessing someone stole my card information somehow. Honestly, I'm pretty worried. First of all, could you freeze my card immediately so no more charges can go through? Second, I'd like you to open an investigation into this transaction and contact the store if possible. And finally, could you tell me how long it'll take to get a refund? If it's going to take a while, maybe you could give me a temporary credit. Also, please issue me a new card with a different number. Thank you so much for your quick help."
+      }
+    },
+    {
+      "id": "q045",
+      "type": "roleplay",
+      "topic": "은행",
+      "level": "AL",
+      "q": "That's the end of the situation. Tell me about a memorable experience you had at a bank or with money, such as losing a card or having trouble with a payment. What happened and how was it resolved?",
+      "tips": [
+        "과거 경험을 구체적으로: 언제, 무엇을 잃었는지, 어떻게 해결했는지.",
+        "Fortunately / It turned out that 으로 반전 강조."
+      ],
+      "sample": {
+        "IM": "When I was in college, I lost my wallet on the bus. My bank card and ID card were in it. I called the bank and stopped my card. The next day, I went to the bank and got a new card. A few days later, someone found my wallet and sent it to the police station.",
+        "AL": "Oh, I definitely have one. When I was a college student, I was on my way home after a long day, and I fell asleep on the bus. When I got off, I realized my wallet was gone. My bank card, my ID, some cash, everything was in it. I totally panicked. The first thing I did was call the bank's 24-hour hotline and report my card as lost, because I was terrified someone would use it. Then I checked my banking app, and fortunately, nothing had been charged. The next morning, I went to the branch, and the teller helped me get a new card in about twenty minutes. She was really kind and even gave me tips on setting up payment alerts. And here's the funny part. A few days later, I got a call from the police. It turned out that a bus driver had found my wallet and turned it in. Since then, I always turn on notifications for every transaction."
+      }
+    },
+    {
+      "id": "q046",
+      "type": "issue",
+      "topic": "휴대폰/기술",
+      "level": "AL",
+      "q": "Technology has changed a lot over the years. Think about how technology, such as cell phones, has changed compared to when you were younger. What are the biggest changes, and how have these changes affected the way people live and communicate?",
+      "tips": [
+        "과거 vs 현재 비교 구조: used to / these days.",
+        "긍정적 영향과 부정적 영향을 모두 언급해 균형 잡힌 의견을 보여주세요.",
+        "구체적 예시(스마트폰 결제, 영상통화)로 뒷받침하세요."
+      ],
+      "sample": {
+        "IM": "When I was young, phones were very simple. We only used them to call and send text messages. Now smartphones can do everything. We can watch videos, shop, and pay with our phones. It is very convenient. But people use their phones too much, and they don't talk face to face much.",
+        "AL": "Wow, technology has changed so dramatically, it's kind of hard to believe sometimes. When I was in elementary school, cell phones were really basic. We used them to make calls and send short text messages, and that was about it. I remember counting characters because texts had a limit. But these days, smartphones are basically mini computers. We use them for everything, from banking and shopping to watching movies and even paying for the subway. Personally, I think the biggest change is in how we communicate. People used to call each other or meet up, but now we mostly chat through messaging apps or social media. On the plus side, it's super easy to stay in touch with friends overseas through video calls. But on the downside, I feel like people are becoming more isolated. You often see families at restaurants all staring at their own phones without talking. So overall, technology has made life far more convenient, but I think we need to be careful not to lose real human connections."
+      }
+    },
+    {
+      "id": "q047",
+      "type": "issue",
+      "topic": "재활용",
+      "level": "AL",
+      "q": "Many people say recycling is important, but there are still a lot of problems. What are some issues or concerns related to recycling in your country? Why do these problems happen, and what do you think should be done about them?",
+      "tips": [
+        "문제점 → 원인 → 해결책 구조로 답변하세요.",
+        "일회용품 증가, 잘못된 분리배출 등 구체적 이슈를 언급하세요.",
+        "I strongly believe... / One way to solve this is... 같은 의견 표현."
+      ],
+      "sample": {
+        "IM": "In Korea, people recycle a lot, but there are still problems. Many people don't separate trash correctly. For example, they put dirty food containers in the recycling bin. Also, people use too many plastic cups and delivery containers. I think the government should teach people more and companies should use less plastic.",
+        "AL": "Well, Korea actually has a pretty strict recycling system compared to many countries, but honestly, there are still quite a few problems. The biggest issue, I think, is that a lot of people don't separate their trash properly. For instance, people often throw plastic containers into the recycling bin without washing them, so they still have food or sauce inside. Then the whole batch gets contaminated and ends up in a landfill anyway. Another big concern is the explosion of delivery food. Ever since the pandemic, people order food all the time, and each order comes with tons of plastic containers and disposable utensils. It's kind of shocking when you see the piles of trash in apartment complexes on recycling day. So what should we do? I strongly believe companies need to take more responsibility by using less packaging or reusable containers. Also, the government could offer incentives, like deposit refunds. And as individuals, we just need to be a bit more mindful about what we use."
+      }
+    },
+    {
+      "id": "q048",
+      "type": "issue",
+      "topic": "날씨",
+      "level": "AL",
+      "q": "Many people are worried about climate change these days. How has the weather in your country changed compared to the past? What problems has this caused, and what are people doing about it?",
+      "tips": [
+        "예전 날씨와 지금 날씨를 구체적으로 비교하세요(봄·가을이 짧아짐, 폭염).",
+        "사회적 영향(농작물, 전기요금, 건강)과 대응 노력을 언급하세요."
+      ],
+      "sample": {
+        "IM": "Korea used to have four clear seasons. But now spring and fall are very short. Summers are much hotter and longer, and we have heavy rain. Winters are not as cold as before. Because of this, farmers have problems and people use more air conditioners. Many people try to save energy and use less plastic.",
+        "AL": "Yeah, climate change is definitely something you can feel in Korea these days. When I was a kid, Korea was famous for having four distinct seasons, and each one lasted about three months. But now, spring and fall feel like they last only a couple of weeks. Summers have become incredibly hot and humid, and they seem to start in May and drag on until late September. On top of that, we get these sudden, extreme rainstorms that cause flooding in cities, which almost never happened before. This has caused a lot of problems. Farmers struggle because crops like apples are harder to grow, so fruit prices have gone way up. Elderly people suffer from heatstroke, and electricity bills skyrocket because everyone runs the air conditioner all day. As for solutions, the government is pushing renewable energy and electric cars, and many people are trying to reduce plastic use. But honestly, I think we need much bigger changes, and fast."
+      }
+    },
+    {
+      "id": "q049",
+      "type": "issue",
+      "topic": "명절",
+      "level": "AL",
+      "q": "Holidays in many countries have changed over time. How have the ways people celebrate holidays in your country changed compared to the past? Why do you think these changes have happened?",
+      "tips": [
+        "과거 명절 풍경(차례, 대가족 모임) vs 요즘(여행, 간소화) 비교.",
+        "변화의 원인: 핵가족화, 맞벌이, 가치관 변화 등을 설명하세요."
+      ],
+      "sample": {
+        "IM": "In the past, Korean families gathered at their grandparents' house on Chuseok and Seollal. They made a lot of food and did ancestral rites. These days, many people travel abroad during holidays. Some families order food instead of cooking. I think people are busier and want to rest.",
+        "AL": "Holidays in Korea have changed a lot, even within my lifetime. When I was little, Chuseok and Seollal were huge family events. All my relatives would gather at my grandparents' house in the countryside, and the women in the family would spend days cooking tons of traditional food for the ancestral rites. The traffic was insane, too. It sometimes took eight hours to get there. But these days, things are really different. Many families have simplified the rituals or skipped them entirely, and a lot of people actually use the long holiday to travel abroad. It's also common to just buy prepared holiday food instead of making it all from scratch. I think there are a few reasons for this. Families are much smaller now, and since both parents usually work, people want to rest during their days off. Also, people have become more aware that the holiday workload was really unfair to women. Personally, I think it's a positive change, as long as families still make time for each other."
+      }
+    },
+    {
+      "id": "q050",
+      "type": "issue",
+      "topic": "건강",
+      "level": "AL",
+      "q": "People's interest in health has grown a lot recently. What are some health trends that are popular in your country these days? How are they different from the past, and do you think there are any concerns about these trends?",
+      "tips": [
+        "요즘 트렌드(홈트, 러닝크루, 저당 식품, 헬스 앱)를 예로 드세요.",
+        "장점과 함께 우려(과도한 다이어트, 보충제 남용)도 언급하세요."
+      ],
+      "sample": {
+        "IM": "These days, many Koreans care about their health. Running clubs are very popular, and many people work out at the gym. People also eat healthy food like salads and sugar-free drinks. In the past, people didn't exercise much. But some people go on extreme diets, and that is not healthy.",
+        "AL": "Oh, health is a really hot topic in Korea right now. A few years ago, most people only thought about their health once they got sick, but now it's almost like a lifestyle. One big trend is running crews. You see groups of young people running along the Han River every evening, and they post their routes and times on social media. Another trend is what people call 'healthy pleasure,' where you enjoy food but in a healthier way, like zero-sugar drinks and protein snacks. Also, a lot of people use smartwatches to track their sleep, steps, and heart rate. Compared to the past, people are definitely more proactive about staying healthy, which is great. But I do have some concerns. For one, some people get obsessed with their appearance and go on extreme diets or take too many supplements without consulting a doctor. And social media puts a lot of pressure on people to have a perfect body. So I think balance is key."
+      }
+    },
+    {
+      "id": "q051",
+      "type": "issue",
+      "topic": "쇼핑",
+      "level": "AL",
+      "q": "Shopping habits have changed a lot because of the internet. How has the way people shop changed in your country? What are the positive and negative effects of these changes on people and on businesses?",
+      "tips": [
+        "오프라인 → 온라인/새벽배송/라이브커머스로의 변화를 설명하세요.",
+        "소비자·소상공인 양쪽 시각에서 영향을 말하세요."
+      ],
+      "sample": {
+        "IM": "Before, people went to markets and stores to buy things. Now, most people shop online with their phones. We can get things the next morning. It's very convenient. But small shops are losing customers, and there is a lot of packaging waste.",
+        "AL": "Shopping in Korea has completely transformed over the last ten years or so. When I was younger, my mom used to go to the traditional market or a big supermarket every weekend, and we'd carry home heavy bags of groceries. But now, almost everything is done online. You can order groceries at 11 p.m. and they'll be at your door by 7 the next morning. That's called 'dawn delivery,' and it's become super popular. There's also live commerce, where influencers sell products in real time and you can buy them instantly. On the positive side, it saves a ton of time and you can easily compare prices. But there are definitely downsides. Small local shops and traditional markets are struggling because they just can't compete with giant online platforms. Delivery workers are often overworked, too. And as I mentioned, the amount of packaging waste is enormous. Also, honestly, it's way too easy to spend money impulsively now. So it's a mixed bag, I'd say."
+      }
+    },
+    {
+      "id": "q052",
+      "type": "issue",
+      "topic": "패션",
+      "level": "AL",
+      "q": "Fashion trends change quickly these days. Talk about how fashion has changed in your country. Some people say fast fashion causes social and environmental problems. What do you think about this issue?",
+      "tips": [
+        "패션 트렌드 변화(유행 주기, SNS 영향)를 설명하세요.",
+        "패스트 패션의 문제(환경, 노동)와 대안(중고 거래, 업사이클링)을 제시하세요."
+      ],
+      "sample": {
+        "IM": "In the past, fashion trends changed slowly. Now they change very fast because of social media. Many people buy cheap clothes and throw them away quickly. This is bad for the environment. I think we should buy fewer clothes and use second-hand shops.",
+        "AL": "Fashion in Korea moves incredibly fast, probably faster than almost anywhere else. In the past, trends lasted for a few years, but now, thanks to social media and K-pop idols, something can become popular and disappear within just a few months. And with fast fashion brands, you can buy a trendy T-shirt for less than the price of lunch. That sounds great for consumers, but there's a serious downside. People tend to wear these cheap clothes a few times and then throw them away, which creates a massive amount of textile waste. I read that the fashion industry is one of the biggest polluters in the world, and a lot of clothes are made by workers in poor conditions. Personally, I've started to feel kind of guilty about it. So these days I try to buy fewer but better-quality clothes, and I use second-hand apps to sell or buy used items. I think if more people did that, and if brands were more transparent, it would make a real difference."
+      }
+    },
+    {
+      "id": "q053",
+      "type": "describe",
+      "topic": "직장/업무",
+      "level": "IM",
+      "q": "You indicated in the survey that you work. Tell me about your company and your job. What do you do there, and what is your workplace like?",
+      "tips": [
+        "회사 규모·업종 → 본인 직무 → 사무실 분위기 순으로 묘사",
+        "I work as a ~ / I'm in charge of ~ 패턴 활용"
+      ],
+      "sample": {
+        "IM": "I work at an IT company in Seoul as a software developer. My company has about two hundred employees. I'm in charge of building web services and fixing bugs. Our office is very modern and bright. There is a nice lounge where we can drink free coffee and take a break. My coworkers are friendly, so I like working there.",
+        "AL": "Sure, I'd be happy to tell you about my job. I've been working at a mid-sized IT company in Gangnam for about four years now, and I'm a software developer on the mobile service team. Basically, I'm in charge of developing new features and collaborating with designers and product managers to make sure everything runs smoothly. As for the workplace itself, it's a really modern, open-plan office with huge windows that let in tons of natural light. My favorite part is actually the café lounge on the tenth floor, where we can grab free espresso and chat during breaks. The atmosphere is pretty laid-back compared to traditional Korean companies—we wear casual clothes and call each other by English nicknames. Overall, even though the deadlines can get hectic, I feel lucky to work in such a supportive environment."
+      }
+    },
+    {
+      "id": "q054",
+      "type": "routine",
+      "topic": "직장/업무",
+      "level": "IM",
+      "q": "Tell me about your typical day at work. What do you usually do from the time you arrive until you leave the office?",
+      "tips": [
+        "출근 → 오전 루틴 → 점심 → 오후 업무 → 퇴근 시간순 전개",
+        "First / After lunch / Before I head home 연결어 활용"
+      ],
+      "sample": {
+        "IM": "I usually arrive at my office around nine in the morning. First, I check my emails and make a to-do list for the day. At ten, my team has a short meeting to share our progress. Around noon, I have lunch with my coworkers at a nearby restaurant. In the afternoon, I focus on coding and attending meetings. I usually finish work around six-thirty and take the subway home.",
+        "AL": "My typical workday follows a pretty steady rhythm. I usually get to the office right around nine, grab a cup of iced americano from the pantry, and spend the first thirty minutes checking emails and sorting my tasks by priority. At ten sharp, we have a quick fifteen-minute stand-up meeting where everyone shares what they're working on and whether they're blocked by anything. After that, I put on my headphones and try to get my most focused work done before lunch. Noon is honestly the highlight of the day—my colleagues and I walk out to try different restaurants around the building and vent a little about work. In the afternoon, things get busier with cross-team meetings, code reviews, and unexpected requests. Before I wrap up around six-thirty, I always update my schedule for the next day so I don't feel overwhelmed the next morning."
+      }
+    },
+    {
+      "id": "q055",
+      "type": "past",
+      "topic": "직장/업무",
+      "level": "IH",
+      "q": "Tell me about a memorable project or difficult task you worked on recently. What was the challenge, how did you handle it, and what was the result?",
+      "tips": [
+        "상황(마감·문제) → 해결 과정(협업·우선순위 조정) → 결과·느낀점(보람)",
+        "과거 시제 일관성 유지"
+      ],
+      "sample": {
+        "IM": "Last month, my team had to launch a new mobile app update before a strict deadline. Two days before the launch, we found a big bug in the payment screen. Everyone was very nervous. I stayed late with two coworkers to find the cause and fix it. Finally, we solved the problem the next afternoon, and the launch went well. I was tired, but I felt very proud.",
+        "AL": "One project that really sticks in my mind happened just last quarter. We were launching a major update to our mobile app, and the deadline was non-negotiable because the marketing campaign was already booked. Everything seemed on track until two days before the release, when we discovered a critical glitch in the checkout flow. Honestly, we all panicked for a minute because delaying the launch wasn't really feasible. Instead of blaming anyone, my supervisor helped us re-allocate the tasks, and I stayed late with two senior developers to trace the issue step by step. We ended up finding a clean workaround around midnight and spent the entire next morning running tests. In the end, we launched right on schedule with zero customer complaints, which was a huge relief. It was exhausting, for sure, but going through that crunch together actually made our team a lot closer."
+      }
+    },
+    {
+      "id": "q056",
+      "type": "past",
+      "topic": "직장/업무",
+      "level": "AL",
+      "q": "Have you ever had a disagreement or miscommunication with a coworker or supervisor? Describe what happened and how you resolved it.",
+      "tips": [
+        "갈등 배경(의견 차이) → 경청·조율 과정(compromise) → 긍정적 마무리",
+        "상대를 비난하기보다 해결과 배움에 초점"
+      ],
+      "sample": {
+        "IM": "Yes, last year I had a disagreement with a designer on my team. She wanted to add many fancy animations to our app, but I thought it would slow down the app and take too much time. At first, we were both frustrated. Then we sat down, looked at the schedule together, and decided to keep only the two most important animations. Both of us were happy with the result.",
+        "AL": "Oh, definitely—when you collaborate closely with people from different backgrounds, miscommunication happens sooner or later. A few months ago, I had a pretty tense disagreement with a designer on my team. She had created a gorgeous layout with lots of complex animations, while I was worried that building all of it would blow past our deadline and slow down older phones. At first, we were just messaging each other on Slack, and the tone got a bit defensive on both sides. Realizing that texting was only making things worse, I suggested grabbing coffee and talking face to face. Once we actually listened to each other's concerns, it was much easier to reach a compromise. We agreed to implement her core visual idea for the main screen right away and save the heavier animations for the next update. That experience taught me that a ten-minute honest conversation can save days of unnecessary friction."
+      }
+    },
+    {
+      "id": "q057",
+      "type": "roleplay",
+      "topic": "직장/업무",
+      "level": "IH",
+      "q": "I'd like to give you a situation and ask you to act it out. You are organizing a business trip and a client meeting in another city. Call the business hotel to ask three or four questions about their conference room, equipment, and group booking options.",
+      "tips": [
+        "인사·목적 설명 → 회의실 크기/장비(프로젝터·와이파이)/단체 할인/취소 규정 등 질문 3~4개 → 마무리",
+        "Could you clarify ~? / Do you accommodate ~? 활용"
+      ],
+      "sample": {
+        "IM": "Hi, I'm calling from Seoul because my company is planning a business trip next month. We need a conference room for about fifteen people and ten guest rooms. First, is a conference room available on May 15th? Second, does the room come with a projector and fast Wi-Fi? Also, do you offer a group discount if we book ten rooms together? Lastly, what is your cancellation policy? Thank you so much for the information.",
+        "AL": "Hello, good afternoon. My name is Minsu, and I'm calling on behalf of my company in Seoul. We're planning a two-day business trip next month and are looking to host a client meeting at your hotel. I was wondering if I could ask a few quick questions. First off, do you have a conference room available on May 15th that can comfortably accommodate around fifteen people? Great. Could you also clarify what kind of equipment is included—specifically, do you provide a high-resolution projector, microphones, and reliable Wi-Fi for video calls? On top of that, since we'll need about ten single rooms for our staff, do you offer any corporate or group discounts? And one last thing, just in case our client's schedule shifts on short notice, how flexible is your cancellation or rescheduling policy? Awesome, that's super helpful. I'll share these details with my supervisor and get back to you by tomorrow afternoon. Thanks so much!"
+      }
+    },
+    {
+      "id": "q058",
+      "type": "roleplay",
+      "topic": "직장/업무",
+      "level": "AL",
+      "q": "I'm sorry, there is a problem you need to resolve. You promised to deliver an important report to your client tomorrow morning, but your coworker who has key data is suddenly sick and out of office. Call your client, explain the situation, and offer two or three alternatives.",
+      "tips": [
+        "정중한 사과 → 상황 설명(변명 아닌 사실 전달) → 대안 2~3개(1차 초안 먼저 전달, 오후 마감 연장, 화상 브리핑 등) → 마무리"
+      ],
+      "sample": {
+        "IM": "Hello Mr. Kim, this is Minsu. I'm really sorry to call you on short notice, but we have an unexpected problem with tomorrow's report. My coworker who handles the sales data suddenly got sick today, so we can't finish the final numbers by tomorrow morning. I have two options. First, I can send you the draft without the sales section tonight so you can review it. Second, I can send the complete report by 4 p.m. tomorrow. Would that work for you? I apologize again for the inconvenience.",
+        "AL": "Hello Mr. Kim, this is Minsu from the analytics team. Thank you for taking my call, and first of all, I sincerely apologize for reaching out on such short notice. I'm calling about the quarterly report we promised to deliver tomorrow morning. Unfortunately, the colleague who manages the raw sales data came down with a sudden high fever today and had to take emergency sick leave, which means we won't be able to verify the final figures by 9 a.m. That being said, I want to make sure your meeting still goes smoothly, so I've prepared a couple of alternatives. First, I can send over the complete draft of all the other sections by tonight so your team can review the main insights ahead of time. Then, I'll jump in with another teammate first thing tomorrow and deliver the finalized numbers by 2 p.m. Alternatively, if you need the key takeaways for your morning briefing, I'd be happy to hop on a quick ten-minute call at 8:30 to walk you through our preliminary estimates. Please let me know which option works best for you, and again, I'm truly sorry for the inconvenience."
+      }
+    },
+    {
+      "id": "q059",
+      "type": "issue",
+      "topic": "직장/업무",
+      "level": "AL",
+      "q": "Remote work and hybrid work have become much more common in recent years. What are the advantages and disadvantages of working from home? Which work style do you think is better in the long run?",
+      "tips": [
+        "장점(통근 절약·집중력·유연성) vs 단점(소통 지연·고립감·일/휴식 경계 모호)",
+        "절충안(하이브리드 근무) 제시하면 AL 논리력 극대화"
+      ],
+      "sample": {
+        "IM": "Working from home has both good and bad sides. The biggest advantage is that people don't have to commute, so they save a lot of time and energy. They can also focus better in a quiet space. However, communication with coworkers is slower, and it's easy to feel lonely. Personally, I think a hybrid system—working at the office two or three days a week—is the best.",
+        "AL": "Remote work has completely reshaped how people think about their jobs over the past few years, and honestly, I can see strong arguments on both sides. On the plus side, skipping a crowded one-hour commute is a massive game-changer. People get extra sleep, save money on lunch and transportation, and often feel way more productive because they aren't constantly interrupted by office chatter. However, there are real drawbacks too. Spontaneous brainstorming is much harder over video calls, and new employees in particular can feel isolated or struggle to pick up the company culture. On top of that, when your living room doubles as your office, it's surprisingly hard to switch off at the end of the day. That's why I strongly believe a hybrid model is the most sustainable option in the long run. Coming into the office two or three days a week for collaboration and working remotely on focus-heavy days gives both companies and employees the best of both worlds."
+      }
+    },
+    {
+      "id": "q060",
+      "type": "issue",
+      "topic": "직장/업무",
+      "level": "AL",
+      "q": "Work-life balance and burnout have become major topics among workers today. Why do you think so many people experience burnout, and what can both individuals and companies do to address this issue?",
+      "tips": [
+        "원인(야근·상시 연결·경쟁) → 개인 차원 해결책(운동·취미·경계 설정) + 기업 차원 해결책(유연근무·업무량 관리)"
+      ],
+      "sample": {
+        "IM": "Many office workers suffer from burnout because they work too much overtime and always check work messages on their phones even on weekends. To solve this, individuals should set clear boundaries, get enough sleep, and have hobbies outside work. Companies should also respect employees' personal time and offer flexible working hours.",
+        "AL": "Burnout has become such a widespread issue lately, and I think a big reason is the 'always-on' culture created by smartphones and messaging apps. Even after people leave the office, they're still checking work chats or worrying about emails late at night, so their brains never actually get a chance to recharge. Add high living costs and fierce competition on top of that, and it's easy to see why people feel completely drained. Addressing this really takes effort from both sides. On an individual level, we need to set firmer boundaries—like muting work notifications after hours and protecting time for exercise, sleep, or hobbies that have nothing to do with productivity. At the same time, companies have an even bigger responsibility. Encouraging people to take their paid leave without feeling guilty, setting realistic deadlines, and offering flexible hours can make a huge difference. After all, well-rested employees are far more creative and efficient in the long run."
+      }
+    },
+    {
+      "id": "q061",
+      "type": "roleplay",
+      "topic": "해외여행",
+      "level": "IM",
+      "q": "I'd like to give you a situation and ask you to act it out. You want to book a guided city tour during your upcoming trip abroad. Call the travel agency and ask three or four questions about the tour schedule, price, and what is included.",
+      "tips": [
+        "인사 → 여행 일정 설명 → 투어 시간·가격·포함 내역(식사/입장료)·모임 장소 질문 3~4개 → 감사 인사"
+      ],
+      "sample": {
+        "IM": "Hi, I'm calling because I'm visiting your city next week and I'm interested in your one-day city tour. First, how long does the tour take, and what time does it start? Second, how much is it per person? Also, are museum tickets and lunch included in the price? Finally, where is the meeting point? Thank you so much for your help.",
+        "AL": "Hi there! I'm calling because I'll be visiting your city next weekend, and I saw your one-day heritage walking tour on your website—it looks fantastic. Could I ask a few quick questions before I book? First, what time does the tour kick off in the morning, and roughly how long does it last? Also, how much is the fee per person, and does that include museum admission tickets and lunch, or do we pay for those separately? Oh, and I'm curious about the group size—how many people usually join one tour? Lastly, where exactly is the meeting point, and is it easy to get there by subway? That sounds super convenient. Thanks so much for walking me through the details—I'll go ahead and book it online right now!"
+      }
+    },
+    {
+      "id": "q062",
+      "type": "roleplay",
+      "topic": "해외여행",
+      "level": "IH",
+      "q": "I'm sorry, there is a problem you need to resolve. You just arrived at your destination airport abroad, and your checked luggage did not come out on the baggage carousel. Go to the airline counter, explain the situation, and ask for two or three solutions.",
+      "tips": [
+        "상황 설명(항공편·수하물 미도착) → 가방 특징 묘사 → 해결 요청 2~3가지(위치 추적, 호텔 배송, 생필품 지원비)"
+      ],
+      "sample": {
+        "IM": "Excuse me, I just arrived on flight KE123 from Seoul, and my suitcase didn't come out. It's a large black hard-shell suitcase with a red ribbon on the handle. Here is my baggage tag. Could you please check where my bag is right now? Also, when you find it, can you deliver it to my hotel? Since all my clothes and toiletries are inside, can the airline provide an emergency kit or cover basic expenses? Thank you.",
+        "AL": "Excuse me, hi—I'm really hoping you can help me out. I just landed on flight KE123 from Seoul, and I waited at the baggage carousel until it stopped, but my checked suitcase never came out. Here's my boarding pass and baggage claim tag. It's a large dark-navy hard-shell suitcase with a bright yellow strap around it. First, could you track where it might be right now—did it miss the transfer or stay back in Seoul? Second, once it arrives, would you be able to deliver it directly to my hotel downtown? I'm staying at the Grand Central Hotel. And finally, since all of my clothes, chargers, and toiletries are in that bag, does the airline offer an overnight amenity kit or reimburse basic necessities until it gets here? I'd really appreciate anything you can do to help sort this out quickly."
+      }
+    },
+    {
+      "id": "q063",
+      "type": "roleplay",
+      "topic": "해외여행",
+      "level": "AL",
+      "q": "That's the end of the roleplay. Now tell me about a time when something unexpected went wrong during a trip. What happened, how did you feel, and how did you handle it?",
+      "tips": [
+        "13번 유형: 롤플레이와 연결된 실제/만능 과거 경험",
+        "배경 → 돌발 사건 → 당황한 감정 → 대처 및 교훈"
+      ],
+      "sample": {
+        "IM": "Two years ago, I went to Osaka with my friend. On the last day, we took the wrong train to the airport and realized it twenty minutes later. I was so nervous because we might miss our flight. We got off right away, asked a station staff member for help, and took an express train instead. We ran to the gate and barely made it. After that, I always double-check train routes.",
+        "AL": "Oh, speaking of travel mishaps, a really stressful one actually happened to me a couple of years ago in Japan. My friend and I were heading back to Kansai Airport on our last day, and because we were exhausted from shopping, we hopped onto a train without checking the express sign carefully. About twenty minutes in, I noticed the train was stopping at every tiny local station and heading in a slightly different direction. My heart literally sank because boarding was going to close in less than an hour and a half! Instead of panicking, we jumped off at the next transfer stop, ran up to a station attendant, and showed him our flight time. He was super helpful and pointed us straight to the airport rapid train departing three minutes later. We ended up sprinting through security and made it to the gate right as they called final boarding. It was honestly terrifying in the moment, though we laugh about it now—and ever since then, I always leave at least an extra hour of buffer time on travel days."
+      }
+    },
+    {
+      "id": "q064",
+      "type": "roleplay",
+      "topic": "음식/식당",
+      "level": "IM",
+      "q": "I'd like to give you a situation and ask you to act it out. You want to celebrate your friend's birthday at a popular restaurant. Call the restaurant and ask three or four questions about reservations, seating, and special requests.",
+      "tips": [
+        "생일 파티 목적 설명 → 인원·시간 예약 가능 여부 / 조용한 좌석 / 외부 케이크 반입 / 주차 질문"
+      ],
+      "sample": {
+        "IM": "Hi, I'd like to make a reservation for my friend's birthday dinner this Saturday at 7 p.m. We'll be a group of six. Do you have a table available? If possible, could we get a quiet corner table? Also, is it okay if we bring our own birthday cake? And do you have parking for customers? Thank you so much.",
+        "AL": "Hi there! I'm calling because I'm planning a small birthday dinner for a close friend this Saturday evening, and your restaurant is her absolute favorite. I was hoping to check a few things before reserving. First, do you have availability for a party of six around 7 p.m.? Awesome. Since it's a birthday celebration, would it be possible to request a slightly quieter table or a private booth? Also, I'm planning to pick up a custom cake from a bakery nearby—is it okay if we bring our own cake, and would there be any cake-cutting fee? Oh, and one last thing, two of my friends are driving, so do you offer free parking or valet service? Perfect, thank you so much! Let's go ahead and book the table under the name Minsu."
+      }
+    },
+    {
+      "id": "q065",
+      "type": "roleplay",
+      "topic": "음식/식당",
+      "level": "IH",
+      "q": "I'm sorry, there is a problem you need to resolve. You are dining at a restaurant, and the waiter brought you the wrong dish—and it has an ingredient you are allergic to. Explain the situation politely and ask for two or three solutions.",
+      "tips": [
+        "정중하게 부르기 → 주문 오류 및 알레르기 설명 → 대안 요청(원래 메뉴로 교체, 시간 확인, 음료/할인 등)"
+      ],
+      "sample": {
+        "IM": "Excuse me, I think there's been a mix-up with my order. I ordered the grilled chicken pasta, but this looks like seafood pasta. I'm actually allergic to shrimp, so I can't eat this. Could you please replace it with the chicken pasta I ordered? Also, how long will the new dish take? If it takes a while, could you bring some extra bread while I wait? Thank you for understanding.",
+        "AL": "Excuse me—sorry to bother you, but I think there might have been a small mix-up with my order. I asked for the grilled chicken cream pasta, but it looks like I got the shrimp tomato pasta instead. Normally I wouldn't make a fuss, but I actually have a pretty serious shellfish allergy, so I can't touch this dish at all. Would you mind taking this back and bringing out the chicken pasta I originally ordered? Also, since my friend already has her food, could you check with the kitchen how long it'll take to prepare? If it's going to be more than ten minutes, maybe we could get a small side salad or some garlic bread to share in the meantime? Thanks so much for handling this so promptly—I really appreciate it."
+      }
+    },
+    {
+      "id": "q066",
+      "type": "roleplay",
+      "topic": "음식/식당",
+      "level": "AL",
+      "q": "Now tell me about a memorable experience you had at a restaurant—either a really great one or a disappointing one. Where did you go, what happened, and why do you still remember it?",
+      "tips": [
+        "식당 소개 → 특별한 사건(서비스·맛·실수 대처) → 인상 깊었던 이유·감정"
+      ],
+      "sample": {
+        "IM": "Last winter, I went to a small Italian restaurant in Hongdae with my parents for their anniversary. The food was amazing, especially the truffle pasta. When the owner heard it was my parents' anniversary, he surprised us with a free tiramisu dessert and wrote a nice message on the plate. My parents were so touched, and we still talk about that night.",
+        "AL": "One restaurant experience I'll never forget happened last winter when I took my parents out to celebrate their wedding anniversary at a tiny, hidden Italian bistro in Yeonnam-dong. To be honest, the place was so small—maybe six tables total—that I was a little worried at first. Right after we sat down, though, the warm lighting and the smell of fresh garlic and basil completely won us over. Every single dish was phenomenal, especially their homemade truffle gnocchi. What really made the night unforgettable, however, was the chef's thoughtfulness. When he overheard us toasting to my parents' thirtieth anniversary, he came out himself at the end of the meal with a complimentary plate of tiramisu with 'Happy Anniversary' written in cocoa powder and two candles on top. My mom actually teared up a little bit! In a city where restaurants can feel rushed and impersonal, that genuine warmth made us regulars for life."
+      }
+    },
+    {
+      "id": "q067",
+      "type": "describe",
+      "topic": "해외여행",
+      "level": "IM",
+      "q": "You indicated that you like traveling internationally. What is your favorite country or city you have visited abroad? Describe the place and explain why you liked it so much.",
+      "tips": [
+        "도시 이름·위치 → 분위기·볼거리·음식 → 좋아한 이유"
+      ],
+      "sample": {
+        "IM": "My favorite city abroad is Kyoto in Japan. It's famous for its traditional temples, wooden houses, and peaceful streets. When I visited in autumn, the red maple leaves were breathtaking. The food was also delicious, especially the ramen and matcha desserts. I loved Kyoto because it felt calm and relaxing compared to busy Seoul.",
+        "AL": "Out of all the places I've traveled to overseas, Kyoto in Japan definitely holds a special place in my heart. What makes Kyoto so magical is how effortlessly it blends centuries-old tradition with modern convenience. You can be walking down a lively shopping street one minute, and then turn a corner into a quiet, cobblestone alley lined with traditional wooden teahouses and red lanterns. I visited in late November, so the temples were surrounded by vibrant red and gold autumn foliage—it was honestly picturesque. On top of the scenery, the food scene was incredible; I still dream about the cozy little ramen shop I stumbled upon on a rainy night. Compared to the fast-paced, hectic energy of Seoul, Kyoto felt like stepping into a slower, more serene world, and I came back feeling completely rejuvenated."
+      }
+    },
+    {
+      "id": "q068",
+      "type": "routine",
+      "topic": "해외여행",
+      "level": "IH",
+      "q": "How do you usually prepare for an overseas trip? Tell me step by step what you do before you leave.",
+      "tips": [
+        "항공·숙소 예약 → 일정·맛집 리서치 → 환전·유심/로밍·짐 싸기 순서로 설명"
+      ],
+      "sample": {
+        "IM": "When I plan an overseas trip, the first thing I do is book my flight and hotel about two months in advance. Next, I search blogs and YouTube to make a list of tourist attractions and good restaurants. A week before the trip, I exchange money, buy an eSIM for my phone, and buy travel insurance. Finally, the night before departure, I pack my clothes and double-check my passport.",
+        "AL": "I'm actually a pretty organized traveler, so preparing for an overseas trip is half the fun for me. Usually, I start two or three months ahead by locking in my flights and booking a centrally located hotel—ideally within walking distance of a train station. Once the big stuff is settled, I spend a few evenings watching travel vlogs and pinning cafés, local specialties, and hidden gems on Google Maps so I have a flexible itinerary rather than a rigid schedule. About a week before takeoff, I handle the practical essentials: setting up an eSIM, loading a travel-friendly debit card so I don't have to carry tons of cash, and purchasing travel insurance. Then, the night before, I pack light—leaving room for souvenirs—and check my passport at least three times before going to bed!"
+      }
+    },
+    {
+      "id": "q069",
+      "type": "past",
+      "topic": "해외여행",
+      "level": "AL",
+      "q": "Tell me about your first trip abroad or the most memorable overseas trip you have ever taken. Where did you go, who did you go with, and what made it so special?",
+      "tips": [
+        "언제·어디·누구와 → 인상 깊었던 에피소드 → 시야가 넓어진 감정·결론"
+      ],
+      "sample": {
+        "IM": "My most memorable overseas trip was going to Prague with my best friend right after graduating from college. We had saved money from part-time jobs for a year. Seeing the old castle and walking across Charles Bridge at sunset felt like being in a fairy tale. It was my first time in Europe, so everything felt new and exciting. It's a memory I will cherish forever.",
+        "AL": "Hands down, the most unforgettable overseas trip of my life was my first time visiting Europe—specifically Prague—right after I graduated from university. My best friend and I had been working part-time jobs and saving up for over a year to make it happen, so just stepping off the plane felt surreal. Everything looked straight out of a storybook: the red-tiled roofs, the Gothic towers, and street musicians playing classical music on every square. One moment I still remember vividly was watching the sunset from Charles Bridge while the city lights slowly flickered on along the river. We were exhausted from walking twenty thousand steps a day, and we even got slightly lost looking for a local goulash restaurant, yet we couldn't stop smiling. That trip was truly eye-opening—it broadened my horizons and gave me the confidence that I could navigate anywhere in the world on my own."
+      }
+    },
+    {
+      "id": "q070",
+      "type": "describe",
+      "topic": "휴대폰/기술",
+      "level": "IM",
+      "q": "Tell me about the smartphone or electronic device you use most often. What does it look like, what features do you like, and what do you use it for?",
+      "tips": [
+        "기기 종류·외관 → 자주 쓰는 기능·앱 → 좋아하는 이유"
+      ],
+      "sample": {
+        "IM": "The device I use the most is my smartphone. It's a sleek black phone with a large screen and three cameras on the back. I use it for almost everything—checking emails, listening to music, watching YouTube, and paying at stores. My favorite feature is the camera because it takes super clear photos even at night. Honestly, I can't imagine my daily life without it.",
+        "AL": "Without a doubt, the electronic device I rely on the most is my smartphone—it's basically glued to my hand from the moment I wake up. I upgraded to a newer model about a year ago; it has a sleek matte-gray finish, a crisp edge-to-edge display, and a surprisingly light frame. What I love most about it is the camera quality and battery life. Even in dim restaurant lighting, it captures super sharp, natural-looking photos, and the battery easily lasts a full busy day without me hunting for a charger. Beyond calling and texting, it handles my entire daily routine—mobile banking, subway transit cards, podcast streaming, and even studying English on my commute. It's kind of wild how one tiny gadget has become completely indispensable."
+      }
+    },
+    {
+      "id": "q071",
+      "type": "routine",
+      "topic": "휴대폰/기술",
+      "level": "IH",
+      "q": "How do you use technology or apps in your daily life? Walk me through a typical day and explain which apps you use the most.",
+      "tips": [
+        "아침(알람·날씨) → 출근(지도·음악·뉴스) → 낮(메신저·결제) → 밤(유튜브·학습) 시간순"
+      ],
+      "sample": {
+        "IM": "Technology is part of my whole day. In the morning, I wake up to my phone alarm and check the weather app. On my way to work, I use a map app to check bus times and listen to music on a streaming app. During the day, I use KakaoTalk to message friends and mobile banking apps to split lunch bills. At night, I relax by watching YouTube or studying English with an app.",
+        "AL": "If I trace a normal day from start to finish, I probably touch at least a dozen apps without even thinking about it. The second I wake up, I turn off my phone alarm and check a weather and fine-dust app to decide what to wear. During my commute, I check real-time subway arrivals on Naver Map while streaming podcasts or English listening tracks through my wireless earbuds. At work, I rely on cloud calendars, Slack, and note-taking apps to keep track of deadlines, and at lunch, my coworkers and I always split the bill instantly using Toss. Then in the evening, I order groceries with a delivery app and unwind with a few YouTube videos before putting my phone on 'Do Not Disturb' mode. It's honestly seamless—sometimes a little too seamless, because it's easy to lose track of screen time!"
+      }
+    },
+    {
+      "id": "q072",
+      "type": "compare",
+      "topic": "휴대폰/기술",
+      "level": "AL",
+      "q": "Compare how people used technology in the past with how they use it today. What are the biggest changes, and do you think those changes are mostly positive or negative?",
+      "tips": [
+        "과거(유선전화·PC·오프라인) vs 현재(스마트폰·클라우드·실시간 연결) → 양면성 평가 및 개인 의견"
+      ],
+      "sample": {
+        "IM": "In the past, people used desktop computers at home and flip phones just for calling and texting. If you wanted information, you had to sit at a desk and search. Today, smartphones let us do banking, shopping, and video calls anywhere in seconds. It's much more convenient, though people spend too much time looking at screens. Overall, I think it's positive if we use it wisely.",
+        "AL": "The contrast between how we used technology fifteen years ago and how we use it today is night and day. Back when I was in middle school, going online meant sitting at a clunky desktop computer in the living room, and cell phones were basically just for calling and sending short texts. If you got lost, you had to ask a stranger for directions or read a paper map. Today, everything is instantaneous and mobile—we bank, shop, stream movies, and collaborate with people across the globe from a device in our pocket. Obviously, the convenience and efficiency are tremendous. That being said, there's a definite downside: we're constantly bombarded with notifications, misinformation spreads like wildfire, and people often stare at their screens instead of talking to the person right across the table. Still, I'd say the shift is mostly positive as long as we stay mindful and set healthy digital boundaries."
+      }
+    },
+    {
+      "id": "q073",
+      "type": "routine",
+      "topic": "건강",
+      "level": "IM",
+      "q": "What do you usually do to stay healthy? Tell me about your daily habits regarding exercise, diet, and sleep.",
+      "tips": [
+        "운동 습관 + 식단 + 수면 3가지 축으로 나누어 설명",
+        "try to ~ / make sure to ~ 표현 활용"
+      ],
+      "sample": {
+        "IM": "To stay healthy, I try to exercise at least three times a week. Usually, I jog in the park near my house or stretch at home. For my diet, I try not to skip breakfast and I eat more vegetables instead of late-night snacks. I also make sure to drink plenty of water and sleep at least seven hours a night. These small habits help me feel energetic.",
+        "AL": "I used to take my health for granted in my twenties, but lately I've become much more intentional about my daily habits. First, on the exercise front, I aim to work out at least three or four times a week—mostly brisk walking along the river and some light weight training at the gym to offset sitting at a desk all day. Diet-wise, I'm not on a strict diet, but I make a conscious effort to cut back on sugary drinks and late-night delivery food, and I cook simple, balanced meals with plenty of protein and veggies on weekdays. Most importantly, I've realized that sleep is non-negotiable for me. I try to put my phone away thirty minutes before bed so I can get a solid seven hours. Whenever I stick to those basics, both my energy and my mood stay way more stable."
+      }
+    },
+    {
+      "id": "q074",
+      "type": "past",
+      "topic": "건강",
+      "level": "IH",
+      "q": "Tell me about a time when you were sick or injured, or when you decided to make a big change to improve your health. What happened, and what did you learn from it?",
+      "tips": [
+        "계기(아팠던 경험·건강검진) → 극복/변화 과정 → 현재 달라진 점"
+      ],
+      "sample": {
+        "IM": "Last winter, I caught a really bad flu because I was overworked and didn't sleep enough. I had a high fever and had to stay in bed for four days. I couldn't even eat properly. After recovering, I realized that health is more important than anything else. Since then, I stopped staying up late and started taking vitamins and walking every day.",
+        "AL": "A couple of years ago, I had a real wake-up call regarding my health. I was going through a super hectic stretch at work—pulling overtime almost every night, living off iced coffee and convenience store meals, and barely getting five hours of sleep. Not surprisingly, my body finally gave out, and I came down with a nasty flu that knocked me out for nearly a week. I had a raging fever, terrible body aches, and could barely get out of bed to make soup. Lying there feeling completely helpless made me realize that no deadline is worth wrecking my health over. Once I recovered, I made a serious lifestyle shift: I joined a neighborhood gym, started meal-prepping on Sundays, and committed to going to bed before midnight. Looking back, getting sick was miserable, but it was the push I needed to finally prioritize myself."
+      }
+    },
+    {
+      "id": "q075",
+      "type": "describe",
+      "topic": "날씨",
+      "level": "IM",
+      "q": "Tell me about the weather and seasons in your country. Which season do you like the most, and what do you usually do during that season?",
+      "tips": [
+        "사계절 특징 간략 소개 → 가장 좋아하는 계절과 이유 → 그때 하는 활동"
+      ],
+      "sample": {
+        "IM": "Korea has four distinct seasons: spring, summer, fall, and winter. Summers are hot and humid, and winters can be freezing cold. My favorite season is definitely fall. The sky is clear blue, the breeze is cool, and the colorful autumn leaves are gorgeous. During fall, I love going to parks for picnics, drinking warm coffee outdoors, and taking weekend trips to the mountains.",
+        "AL": "Korea is blessed with four very distinct seasons, though lately summer and winter seem to be getting a bit more extreme. Summers are sweltering and humid, especially during the monsoon season, while January winds can be downright bone-chilling. That's why my absolute favorite season is autumn. From late September to early November, the humidity vanishes, the sky turns a crisp, deep blue, and the temperature is just right for a light trench coat. Every street and mountain lights up with vibrant red and yellow foliage. During fall, I try to spend as much time outdoors as possible—going for long walks along the Han River, hiking on weekends, and sitting on outdoor café terraces before winter hits. My only complaint is that autumn always feels way too short!"
+      }
+    },
+    {
+      "id": "q076",
+      "type": "past",
+      "topic": "날씨",
+      "level": "IH",
+      "q": "Tell me about a memorable experience you had because of unexpected or extreme weather. What happened, and how did you handle it?",
+      "tips": [
+        "예상치 못한 날씨(갑작스러운 폭우/폭설/태풍) → 겪은 어려움 → 대처 방법 및 기억에 남은 이유"
+      ],
+      "sample": {
+        "IM": "Last summer, I went to the park with my friends on a sunny Saturday afternoon. Suddenly, dark clouds appeared and it started pouring heavily. None of us had umbrellas! We ran to a nearby convenience store, bought clear plastic umbrellas, and ended up going to a cozy café instead. Even though our shoes got completely wet, we laughed so much that it became a fun memory.",
+        "AL": "One crazy weather experience that immediately comes to mind happened last August. It was a gorgeous, bright morning, so my friend and I decided to go on a picnic by the Han River without even checking the forecast. Out of nowhere, around three in the afternoon, the sky turned pitch black and a torrential downpour hit us within seconds. It wasn't just normal rain—the wind was blowing sideways, and people were sprinting everywhere trying to pack up their mats. We got completely drenched from head to toe before we even reached the subway station! Rather than letting it ruin our day, we stopped at a nearby convenience store, bought dry socks and oversized T-shirts, and ducked into a warm soup restaurant for hot kimchi stew. Honestly, sitting there shivering and laughing over steaming bowls of stew turned a total disaster into one of my funniest memories of the summer."
+      }
+    },
+    {
+      "id": "q077",
+      "type": "routine",
+      "topic": "재활용",
+      "level": "IM",
+      "q": "Tell me about how people recycle in your neighborhood or apartment complex. What kinds of items do you separate, and what is your routine for taking out the trash?",
+      "tips": [
+        "분리수거 품목(플라스틱·종이·캔·유리·음식물) → 헹구기/라벨 제거 → 지정 요일 배출 루틴"
+      ],
+      "sample": {
+        "IM": "Recycling is strictly enforced in Korea. In my apartment complex, we separate trash into plastics, paper, glass, cans, vinyl, and food waste. Before throwing away plastic bottles, I rinse them out and peel off the labels. We have a designated recycling day every Wednesday, so I gather everything on my balcony during the week and take it downstairs on Wednesday evening.",
+        "AL": "Korea actually has one of the strictest and most organized recycling systems I've ever seen, and my apartment complex is no exception. At home, I keep separate bins on my balcony for paper, plastics, cans, glass, and vinyl, plus a small container for food waste. Whenever I finish a drink or a delivery container, I make sure to rinse off any sauce or residue and peel off the plastic labels, because if things are dirty, they can't be properly recycled. In our complex, there's a designated recycling area that opens every Tuesday evening through Wednesday morning. So every Tuesday night after dinner, I haul all my sorted bags downstairs and drop each item into the right bin. It definitely takes a bit of extra effort at first, especially flattening cardboard boxes, but once it becomes part of your weekly routine, it feels super natural and rewarding."
+      }
+    },
+    {
+      "id": "q078",
+      "type": "past",
+      "topic": "재활용",
+      "level": "IH",
+      "q": "Tell me about a time when you had a problem with recycling or throwing away something large, or a time when you realized the importance of recycling.",
+      "tips": [
+        "대형 폐기물(가구·가전) 스티커 배출 경험 또는 배달 쓰레기 보고 느낀 점 → 해결 과정·변화"
+      ],
+      "sample": {
+        "IM": "Last year, I bought a new desk and had to throw away my old broken chair. I didn't know I couldn't just leave it at the recycling area. The apartment guard told me I needed to buy a waste sticker online and attach it to the chair. I paid about three dollars on the district website, printed the sticker, and put it outside. Now I know how large waste disposal works.",
+        "AL": "I actually had a pretty memorable experience when I moved into my current apartment and needed to get rid of an old bookshelf and a broken microwave. Being a bit clueless at the time, I just carried them down to the regular recycling area, thinking the collection truck would take them. Luckily, the building security guard spotted me and kindly explained that bulky items require a special disposal sticker from the district office, and that small electronics can actually be picked up for free if you schedule a government recycling service. I felt a little embarrassed, so I hurried back upstairs, registered online through the district website, paid a small fee for the bookshelf sticker, and booked a free e-waste pickup for the microwave. Not only did I learn the right system, but seeing how many appliances get properly dismantled and reused made me way more eco-conscious."
+      }
+    },
+    {
+      "id": "q079",
+      "type": "describe",
+      "topic": "명절",
+      "level": "IM",
+      "q": "Tell me about one of the biggest traditional holidays in your country. When is it, what do people usually do, and what kinds of food do they eat?",
+      "tips": [
+        "추석 또는 설날 선택 → 시기·의미 → 전통 활동(차례·세배·성묘) → 대표 음식(송편·전/떡국)"
+      ],
+      "sample": {
+        "IM": "One of the biggest holidays in Korea is Chuseok, which is like Korean Thanksgiving. It usually falls in September or October. People travel to their hometowns to visit their parents and relatives. Families gather to pay respects to their ancestors, share stories, and catch up. We eat traditional foods like songpyeon, which are half-moon rice cakes, along with savory pancakes and braised short ribs.",
+        "AL": "The biggest and most heartwarming traditional holiday in Korea is definitely Chuseok, which people often describe as Korean Thanksgiving. It follows the lunar calendar, so it usually falls in September or early October during the harvest season. Even though highway traffic gets notoriously hectic, millions of people travel back to their hometowns to reunite with extended family. Historically, families hold a morning ancestral rite called charye and visit family graves, though many households have simplified those rituals nowadays. Of course, the highlight for me is the food—freshly steamed songpyeon rice cakes stuffed with sweet sesame or red bean paste, crispy savory pancakes called jeon, and rich galbijjim. Beyond the traditions, what I love most is simply slowing down, catching up with cousins I haven't seen all year, and enjoying the crisp autumn air together."
+      }
+    },
+    {
+      "id": "q080",
+      "type": "past",
+      "topic": "명절",
+      "level": "IH",
+      "q": "Tell me about a memorable holiday you spent with your family or friends recently. What did you do, and why was it special?",
+      "tips": [
+        "최근 명절(추석/설) → 평소와 달랐던 점(가족 여행, 직접 요리 등) → 따뜻했던 감정"
+      ],
+      "sample": {
+        "IM": "Last Chuseok was really memorable because instead of staying in the kitchen all day, my family decided to rent a pension near the beach in Gangneung. We cooked barbecue together, walked along the ocean, and played board games at night. My mom looked so relaxed because she didn't have to cook huge traditional meals. It was the happiest holiday we've had in years.",
+        "AL": "The most memorable holiday I've had recently was actually last Lunar New Year. For as long as I can remember, my mom would spend two full days exhausted in the kitchen preparing mountains of traditional dishes. Last year, my sister and I finally convinced our parents to shake things up—we ordered a few traditional side dishes from a catering shop and booked a cozy house near the coast in Gangneung for the whole family. On New Year's morning, we still had a simple bowl of homemade rice cake soup together, and then we spent the rest of the afternoon strolling along the sunlit beach, grabbing artisanal coffee, and playing board games late into the night. Seeing my mom genuinely relaxed and laughing instead of stressing over dishes made the whole trip feel so meaningful. Honestly, I think we just started a brand-new family tradition."
+      }
+    },
+    {
+      "id": "q081",
+      "type": "issue",
+      "topic": "휴대폰/기술",
+      "level": "AL",
+      "q": "Artificial intelligence and smart technologies are rapidly changing how we work and live. What changes have you noticed in your daily life or workplace, and what concerns do you have about the future of AI?",
+      "tips": [
+        "긍정적 변화(번역·요약·업무 자동화) + 우려(일자리·허위정보·과도한 의존) → 균형 잡힌 결론"
+      ],
+      "sample": {
+        "IM": "AI tools have changed my daily life a lot. At work, people use AI to summarize long documents, write emails faster, and translate English. It saves a lot of time. However, I worry that some jobs might disappear and that fake news or deepfakes could cause serious problems. I think we need clear rules so AI helps humans safely.",
+        "AL": "It's honestly mind-blowing how fast AI has moved from science fiction into our everyday routines. In my workplace alone, AI tools have completely streamlined repetitive tasks—people use them to summarize lengthy meeting notes, draft English emails, and even debug code in seconds. Outside of work, I even use AI apps to practice speaking English and plan travel itineraries. That said, I do have a couple of serious concerns. First, there's the obvious anxiety about job displacement and whether people will have enough time to adapt. Second, I'm really worried about misinformation and deepfakes—it's getting harder and harder to tell what's real online, which could erode trust in society. Ultimately, I don't think we can or should stop technological progress, but we definitely need thoughtful regulations and digital literacy education so that AI remains a tool that empowers people rather than replacing human judgment."
+      }
+    },
+    {
+      "id": "q082",
+      "type": "issue",
+      "topic": "국내여행",
+      "level": "AL",
+      "q": "You have told me a lot about your hobbies and travel experiences. Now, I'd like you to ask me three or four questions about my own travel habits or favorite places to visit.",
+      "tips": [
+        "15번 면접관에게 질문하기 유형!",
+        "자연스러운 도입(I'd love to hear about you!) → 질문 3~4개(선호 장소·여행 스타일·기억에 남는 곳·추천) → 자연스러운 마무리"
+      ],
+      "sample": {
+        "IM": "Oh, that sounds fun! I'd love to ask you a few questions about travel. First, do you prefer traveling within your country or going abroad? Second, what is the most memorable place you have ever visited, and why did you like it? Third, when you travel, do you like to plan everything in detail or be spontaneous? Lastly, is there a country you really want to visit in the future? Thank you!",
+        "AL": "Oh, I love this part—I've been talking about myself the whole time, so I'd actually love to hear about your travel experiences! First off, when you get some time off, are you more of a city explorer who loves museums and cafés, or do you prefer escaping into nature like beaches and mountains? Second, out of all the places you've been to, is there one destination that completely exceeded your expectations—maybe a hidden gem you'd recommend to someone like me? Also, I'm kind of curious about your travel style: do you map out a tight itinerary in advance, or do you prefer keeping things spontaneous and just seeing where the day takes you? And one last question—if you could hop on a plane tomorrow with no budget limit, where would you go first? I'd be really excited to hear your answers!"
+      }
+    }
+  ]
+}

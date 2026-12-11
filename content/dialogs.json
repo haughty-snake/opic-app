@@ -1,0 +1,1704 @@
+{
+  "items": [
+    {
+      "id": "d01",
+      "title": "카페에서 주문",
+      "level": "IL",
+      "lines": [
+        {
+          "who": "A",
+          "en": "Hi, what can I get for you?",
+          "ko": "안녕하세요, 뭘 드릴까요?"
+        },
+        {
+          "who": "B",
+          "en": "Can I have an iced americano, please?",
+          "ko": "아이스 아메리카노 하나 주시겠어요?"
+        },
+        {
+          "who": "A",
+          "en": "Sure. What size would you like?",
+          "ko": "네. 사이즈는요?"
+        },
+        {
+          "who": "B",
+          "en": "A large one, please.",
+          "ko": "큰 걸로 주세요."
+        },
+        {
+          "who": "A",
+          "en": "For here or to go?",
+          "ko": "드시고 가세요, 가져가세요?"
+        },
+        {
+          "who": "B",
+          "en": "To go, please.",
+          "ko": "가져갈게요."
+        },
+        {
+          "who": "A",
+          "en": "Anything else?",
+          "ko": "다른 건요?"
+        },
+        {
+          "who": "B",
+          "en": "One blueberry muffin, too.",
+          "ko": "블루베리 머핀도 하나요."
+        },
+        {
+          "who": "A",
+          "en": "That's seven dollars.",
+          "ko": "7달러입니다."
+        },
+        {
+          "who": "B",
+          "en": "Here you are. Thanks!",
+          "ko": "여기요. 감사합니다!"
+        }
+      ]
+    },
+    {
+      "id": "d02",
+      "title": "영화표 구매",
+      "level": "IL",
+      "lines": [
+        {
+          "who": "A",
+          "en": "Hello, which movie would you like to see?",
+          "ko": "안녕하세요, 어떤 영화 보시겠어요?"
+        },
+        {
+          "who": "B",
+          "en": "Two tickets for the new action movie, please.",
+          "ko": "새 액션 영화 두 장 주세요."
+        },
+        {
+          "who": "A",
+          "en": "What time? We have 6 and 8:30.",
+          "ko": "몇 시요? 6시와 8시 30분이 있어요."
+        },
+        {
+          "who": "B",
+          "en": "The 8:30 show, please.",
+          "ko": "8시 30분 걸로요."
+        },
+        {
+          "who": "A",
+          "en": "Where would you like to sit?",
+          "ko": "어디 앉으시겠어요?"
+        },
+        {
+          "who": "B",
+          "en": "In the middle, if possible.",
+          "ko": "가능하면 가운데요."
+        },
+        {
+          "who": "A",
+          "en": "Okay. That's twenty dollars.",
+          "ko": "네. 20달러입니다."
+        },
+        {
+          "who": "B",
+          "en": "Can I pay by card?",
+          "ko": "카드로 결제돼요?"
+        },
+        {
+          "who": "A",
+          "en": "Of course. Enjoy the movie!",
+          "ko": "물론이죠. 즐거운 관람 되세요!"
+        },
+        {
+          "who": "B",
+          "en": "Thank you!",
+          "ko": "감사합니다!"
+        }
+      ]
+    },
+    {
+      "id": "d03",
+      "title": "식당 예약",
+      "level": "IL",
+      "lines": [
+        {
+          "who": "A",
+          "en": "Good evening, Bella Restaurant.",
+          "ko": "안녕하세요, 벨라 레스토랑입니다."
+        },
+        {
+          "who": "B",
+          "en": "Hi, I'd like to make a reservation.",
+          "ko": "안녕하세요, 예약하고 싶어요."
+        },
+        {
+          "who": "A",
+          "en": "For when?",
+          "ko": "언제로요?"
+        },
+        {
+          "who": "B",
+          "en": "This Saturday at seven.",
+          "ko": "이번 토요일 7시요."
+        },
+        {
+          "who": "A",
+          "en": "How many people?",
+          "ko": "몇 분이세요?"
+        },
+        {
+          "who": "B",
+          "en": "Four people.",
+          "ko": "네 명이요."
+        },
+        {
+          "who": "A",
+          "en": "May I have your name?",
+          "ko": "성함이 어떻게 되세요?"
+        },
+        {
+          "who": "B",
+          "en": "It's Kim. K-I-M.",
+          "ko": "김이에요. K-I-M."
+        },
+        {
+          "who": "A",
+          "en": "Great, you're all set.",
+          "ko": "좋아요, 예약됐습니다."
+        },
+        {
+          "who": "B",
+          "en": "Thanks. See you on Saturday.",
+          "ko": "감사합니다. 토요일에 봬요."
+        }
+      ]
+    },
+    {
+      "id": "d04",
+      "title": "물건 빌리기",
+      "level": "IL",
+      "lines": [
+        {
+          "who": "A",
+          "en": "Hey, what's up?",
+          "ko": "야, 무슨 일이야?"
+        },
+        {
+          "who": "B",
+          "en": "Can I borrow your umbrella?",
+          "ko": "우산 좀 빌려도 돼?"
+        },
+        {
+          "who": "A",
+          "en": "Sure. Is it raining?",
+          "ko": "그럼. 비 와?"
+        },
+        {
+          "who": "B",
+          "en": "Yes, it just started.",
+          "ko": "응, 방금 오기 시작했어."
+        },
+        {
+          "who": "A",
+          "en": "Here. When will you return it?",
+          "ko": "여기. 언제 돌려줄 거야?"
+        },
+        {
+          "who": "B",
+          "en": "I'll bring it back tomorrow.",
+          "ko": "내일 가져올게."
+        },
+        {
+          "who": "A",
+          "en": "No rush.",
+          "ko": "천천히 해."
+        },
+        {
+          "who": "B",
+          "en": "Thanks a lot. I owe you one.",
+          "ko": "정말 고마워. 신세 졌어."
+        }
+      ]
+    },
+    {
+      "id": "d05",
+      "title": "호텔 체크인",
+      "level": "IM",
+      "lines": [
+        {
+          "who": "A",
+          "en": "Welcome. How can I help you?",
+          "ko": "어서 오세요. 무엇을 도와드릴까요?"
+        },
+        {
+          "who": "B",
+          "en": "Hi, I have a reservation under the name Lee.",
+          "ko": "안녕하세요, 이 씨 이름으로 예약했어요."
+        },
+        {
+          "who": "A",
+          "en": "Yes, a double room for three nights.",
+          "ko": "네, 더블룸 3박이네요."
+        },
+        {
+          "who": "B",
+          "en": "That's right. Is breakfast included?",
+          "ko": "맞아요. 조식 포함인가요?"
+        },
+        {
+          "who": "A",
+          "en": "Yes, from 7 to 10 on the second floor.",
+          "ko": "네, 2층에서 7시부터 10시까지요."
+        },
+        {
+          "who": "B",
+          "en": "Great. Could I get a room with a view?",
+          "ko": "좋네요. 전망 좋은 방 가능할까요?"
+        },
+        {
+          "who": "A",
+          "en": "Let me check... Yes, room 1205 faces the ocean.",
+          "ko": "확인해 볼게요... 네, 1205호가 바다 쪽이에요."
+        },
+        {
+          "who": "B",
+          "en": "Perfect. What's the Wi-Fi password?",
+          "ko": "완벽해요. 와이파이 비밀번호는요?"
+        },
+        {
+          "who": "A",
+          "en": "It's on your key card holder.",
+          "ko": "카드키 홀더에 있어요."
+        },
+        {
+          "who": "B",
+          "en": "Thank you so much.",
+          "ko": "정말 감사합니다."
+        }
+      ]
+    },
+    {
+      "id": "d06",
+      "title": "휴대폰 구매",
+      "level": "IM",
+      "lines": [
+        {
+          "who": "A",
+          "en": "Hi, are you looking for a new phone?",
+          "ko": "안녕하세요, 새 폰 찾으세요?"
+        },
+        {
+          "who": "B",
+          "en": "Yes. My phone is really old and slow.",
+          "ko": "네. 제 폰이 너무 오래되고 느려요."
+        },
+        {
+          "who": "A",
+          "en": "What features matter most to you?",
+          "ko": "어떤 기능이 제일 중요하세요?"
+        },
+        {
+          "who": "B",
+          "en": "A good camera and long battery life.",
+          "ko": "좋은 카메라랑 긴 배터리요."
+        },
+        {
+          "who": "A",
+          "en": "This model is very popular for that.",
+          "ko": "이 모델이 그 점에서 인기 많아요."
+        },
+        {
+          "who": "B",
+          "en": "How much is it?",
+          "ko": "얼마예요?"
+        },
+        {
+          "who": "A",
+          "en": "It's 800 dollars, but there's a discount this week.",
+          "ko": "800달러인데 이번 주 할인이 있어요."
+        },
+        {
+          "who": "B",
+          "en": "Can I trade in my old phone?",
+          "ko": "제 옛날 폰 보상 판매 되나요?"
+        },
+        {
+          "who": "A",
+          "en": "Yes, that would save you about 100 dollars.",
+          "ko": "네, 100달러 정도 아끼실 수 있어요."
+        },
+        {
+          "who": "B",
+          "en": "Sounds good. I'll take it.",
+          "ko": "좋네요. 이걸로 할게요."
+        }
+      ]
+    },
+    {
+      "id": "d07",
+      "title": "은행 계좌 개설",
+      "level": "IM",
+      "lines": [
+        {
+          "who": "A",
+          "en": "Good morning. What can I do for you?",
+          "ko": "안녕하세요. 무엇을 도와드릴까요?"
+        },
+        {
+          "who": "B",
+          "en": "I'd like to open a savings account.",
+          "ko": "적금 계좌를 만들고 싶어요."
+        },
+        {
+          "who": "A",
+          "en": "Do you have an ID with you?",
+          "ko": "신분증 있으세요?"
+        },
+        {
+          "who": "B",
+          "en": "Yes, here's my passport.",
+          "ko": "네, 여기 여권이요."
+        },
+        {
+          "who": "A",
+          "en": "Thank you. Please fill out this form.",
+          "ko": "감사합니다. 이 양식 작성해 주세요."
+        },
+        {
+          "who": "B",
+          "en": "What's the interest rate?",
+          "ko": "이자율이 어떻게 되나요?"
+        },
+        {
+          "who": "A",
+          "en": "It's 3 percent a year.",
+          "ko": "연 3퍼센트예요."
+        },
+        {
+          "who": "B",
+          "en": "Is there a minimum balance?",
+          "ko": "최소 잔액이 있나요?"
+        },
+        {
+          "who": "A",
+          "en": "Yes, 100 dollars.",
+          "ko": "네, 100달러요."
+        },
+        {
+          "who": "B",
+          "en": "Okay. Can I also get a debit card?",
+          "ko": "알겠어요. 체크카드도 받을 수 있나요?"
+        },
+        {
+          "who": "A",
+          "en": "Sure, it'll arrive in a week.",
+          "ko": "그럼요, 일주일 후 도착해요."
+        },
+        {
+          "who": "B",
+          "en": "Great, thanks.",
+          "ko": "좋아요, 감사합니다."
+        }
+      ]
+    },
+    {
+      "id": "d08",
+      "title": "헬스장 등록",
+      "level": "IM",
+      "lines": [
+        {
+          "who": "A",
+          "en": "Hi, welcome to FitZone.",
+          "ko": "안녕하세요, 핏존입니다."
+        },
+        {
+          "who": "B",
+          "en": "Hi, I'm interested in a membership.",
+          "ko": "안녕하세요, 회원권에 관심 있어요."
+        },
+        {
+          "who": "A",
+          "en": "We have monthly and yearly plans.",
+          "ko": "월간, 연간 플랜이 있어요."
+        },
+        {
+          "who": "B",
+          "en": "How much is the monthly plan?",
+          "ko": "월간은 얼마예요?"
+        },
+        {
+          "who": "A",
+          "en": "Fifty dollars, including group classes.",
+          "ko": "50달러이고 그룹 수업 포함이에요."
+        },
+        {
+          "who": "B",
+          "en": "What kinds of classes do you have?",
+          "ko": "어떤 수업이 있어요?"
+        },
+        {
+          "who": "A",
+          "en": "Yoga, spinning, and pilates.",
+          "ko": "요가, 스피닝, 필라테스요."
+        },
+        {
+          "who": "B",
+          "en": "What are your opening hours?",
+          "ko": "운영 시간은요?"
+        },
+        {
+          "who": "A",
+          "en": "6 a.m. to 11 p.m. every day.",
+          "ko": "매일 오전 6시부터 밤 11시까지요."
+        },
+        {
+          "who": "B",
+          "en": "Can I try it for a day first?",
+          "ko": "먼저 하루 체험해 봐도 될까요?"
+        },
+        {
+          "who": "A",
+          "en": "Of course, the first day is free.",
+          "ko": "물론이죠, 첫날은 무료예요."
+        },
+        {
+          "who": "B",
+          "en": "Great, I'll start today.",
+          "ko": "좋아요, 오늘 시작할게요."
+        }
+      ]
+    },
+    {
+      "id": "d09",
+      "title": "친구에게 휴가 묻기",
+      "level": "IM",
+      "lines": [
+        {
+          "who": "A",
+          "en": "Hey, long time no see!",
+          "ko": "야, 오랜만이야!"
+        },
+        {
+          "who": "B",
+          "en": "I heard you went on vacation. Where did you go?",
+          "ko": "휴가 갔다며. 어디 갔었어?"
+        },
+        {
+          "who": "A",
+          "en": "I went to Jeju Island.",
+          "ko": "제주도 갔어."
+        },
+        {
+          "who": "B",
+          "en": "Nice! How long were you there?",
+          "ko": "좋다! 얼마나 있었어?"
+        },
+        {
+          "who": "A",
+          "en": "Five days.",
+          "ko": "5일."
+        },
+        {
+          "who": "B",
+          "en": "What was the best part?",
+          "ko": "뭐가 제일 좋았어?"
+        },
+        {
+          "who": "A",
+          "en": "Hiking Hallasan. The view was amazing.",
+          "ko": "한라산 등산. 경치가 끝내줬어."
+        },
+        {
+          "who": "B",
+          "en": "How was the weather?",
+          "ko": "날씨는 어땠어?"
+        },
+        {
+          "who": "A",
+          "en": "Mostly sunny, luckily.",
+          "ko": "다행히 대체로 맑았어."
+        },
+        {
+          "who": "B",
+          "en": "I'm jealous. I should go there too.",
+          "ko": "부럽다. 나도 가봐야겠어."
+        }
+      ]
+    },
+    {
+      "id": "d10",
+      "title": "장소 추천하기",
+      "level": "IM",
+      "lines": [
+        {
+          "who": "A",
+          "en": "I'm visiting Seoul next month. Any recommendations?",
+          "ko": "다음 달 서울 가. 추천할 데 있어?"
+        },
+        {
+          "who": "B",
+          "en": "You should definitely visit Bukchon Hanok Village.",
+          "ko": "북촌 한옥마을은 꼭 가봐."
+        },
+        {
+          "who": "A",
+          "en": "What's special about it?",
+          "ko": "뭐가 특별해?"
+        },
+        {
+          "who": "B",
+          "en": "It has traditional houses, and it's really peaceful.",
+          "ko": "전통 가옥이 있고 정말 조용해."
+        },
+        {
+          "who": "A",
+          "en": "How do I get there?",
+          "ko": "어떻게 가?"
+        },
+        {
+          "who": "B",
+          "en": "Take subway line 3 to Anguk Station.",
+          "ko": "지하철 3호선 타고 안국역에서 내려."
+        },
+        {
+          "who": "A",
+          "en": "Any good food nearby?",
+          "ko": "근처에 맛집 있어?"
+        },
+        {
+          "who": "B",
+          "en": "Try the dumpling place near Insadong. It's famous.",
+          "ko": "인사동 근처 만두집 가봐. 유명해."
+        },
+        {
+          "who": "A",
+          "en": "When is the best time to go?",
+          "ko": "언제 가는 게 제일 좋아?"
+        },
+        {
+          "who": "B",
+          "en": "Go early in the morning to avoid the crowds.",
+          "ko": "사람 피하려면 아침 일찍 가."
+        }
+      ]
+    },
+    {
+      "id": "d11",
+      "title": "병원 진료",
+      "level": "IM",
+      "lines": [
+        {
+          "who": "A",
+          "en": "What seems to be the problem?",
+          "ko": "어디가 불편하세요?"
+        },
+        {
+          "who": "B",
+          "en": "I've had a sore throat and a fever since yesterday.",
+          "ko": "어제부터 목이 아프고 열이 나요."
+        },
+        {
+          "who": "A",
+          "en": "Do you have a cough too?",
+          "ko": "기침도 하세요?"
+        },
+        {
+          "who": "B",
+          "en": "Yes, especially at night.",
+          "ko": "네, 특히 밤에요."
+        },
+        {
+          "who": "A",
+          "en": "Let me take a look. Open your mouth, please.",
+          "ko": "한번 볼게요. 입 벌려 주세요."
+        },
+        {
+          "who": "B",
+          "en": "Is it serious?",
+          "ko": "심각한가요?"
+        },
+        {
+          "who": "A",
+          "en": "It's just a cold. I'll prescribe some medicine.",
+          "ko": "그냥 감기예요. 약 처방해 드릴게요."
+        },
+        {
+          "who": "B",
+          "en": "How often should I take it?",
+          "ko": "얼마나 자주 먹어야 하나요?"
+        },
+        {
+          "who": "A",
+          "en": "Three times a day after meals.",
+          "ko": "하루 세 번 식후에요."
+        },
+        {
+          "who": "B",
+          "en": "Okay. Should I stay home from work?",
+          "ko": "알겠어요. 출근하지 말아야 할까요?"
+        },
+        {
+          "who": "A",
+          "en": "Rest for a day or two if you can.",
+          "ko": "가능하면 하루 이틀 쉬세요."
+        },
+        {
+          "who": "B",
+          "en": "Thank you, doctor.",
+          "ko": "감사합니다, 선생님."
+        }
+      ]
+    },
+    {
+      "id": "d12",
+      "title": "약속 변경",
+      "level": "IM",
+      "lines": [
+        {
+          "who": "A",
+          "en": "Hello, Dr. Park's dental clinic.",
+          "ko": "안녕하세요, 박 치과입니다."
+        },
+        {
+          "who": "B",
+          "en": "Hi, I have an appointment tomorrow at 3, but I need to reschedule.",
+          "ko": "안녕하세요, 내일 3시 예약인데 변경해야 해요."
+        },
+        {
+          "who": "A",
+          "en": "No problem. May I have your name?",
+          "ko": "괜찮아요. 성함이요?"
+        },
+        {
+          "who": "B",
+          "en": "Minji Choi.",
+          "ko": "최민지요."
+        },
+        {
+          "who": "A",
+          "en": "When would work for you?",
+          "ko": "언제가 괜찮으세요?"
+        },
+        {
+          "who": "B",
+          "en": "Is Friday afternoon available?",
+          "ko": "금요일 오후 가능해요?"
+        },
+        {
+          "who": "A",
+          "en": "We have 2 p.m. or 4:30.",
+          "ko": "2시나 4시 30분 있어요."
+        },
+        {
+          "who": "B",
+          "en": "4:30 would be perfect. Something came up at work.",
+          "ko": "4시 30분이 좋겠어요. 회사에 일이 생겨서요."
+        },
+        {
+          "who": "A",
+          "en": "All right, you're booked for Friday at 4:30.",
+          "ko": "네, 금요일 4시 30분으로 예약됐어요."
+        },
+        {
+          "who": "B",
+          "en": "Thanks for understanding.",
+          "ko": "이해해 주셔서 감사해요."
+        }
+      ]
+    },
+    {
+      "id": "d13",
+      "title": "여행사 상담",
+      "level": "IH",
+      "lines": [
+        {
+          "who": "A",
+          "en": "Welcome to Sky Travel. How can I help?",
+          "ko": "스카이 여행사입니다. 무엇을 도와드릴까요?"
+        },
+        {
+          "who": "B",
+          "en": "I'm planning a trip to Europe this summer and I'd like some advice.",
+          "ko": "올여름 유럽 여행을 계획 중인데 조언을 듣고 싶어요."
+        },
+        {
+          "who": "A",
+          "en": "Which countries are you thinking of?",
+          "ko": "어느 나라를 생각하세요?"
+        },
+        {
+          "who": "B",
+          "en": "Italy and France, ideally for about ten days.",
+          "ko": "이탈리아와 프랑스요, 열흘 정도면 좋겠어요."
+        },
+        {
+          "who": "A",
+          "en": "We have a package that covers Rome, Florence, and Paris.",
+          "ko": "로마, 피렌체, 파리를 도는 패키지가 있어요."
+        },
+        {
+          "who": "B",
+          "en": "Does it include flights and hotels?",
+          "ko": "항공과 호텔 포함인가요?"
+        },
+        {
+          "who": "A",
+          "en": "Yes, plus train tickets between cities.",
+          "ko": "네, 도시 간 기차표도요."
+        },
+        {
+          "who": "B",
+          "en": "I'd prefer some free time rather than a fully guided tour.",
+          "ko": "완전 가이드 투어보단 자유 시간이 있었으면 해요."
+        },
+        {
+          "who": "A",
+          "en": "Then our semi-package would suit you. Half the days are free.",
+          "ko": "그럼 세미 패키지가 맞겠네요. 절반이 자유 일정이에요."
+        },
+        {
+          "who": "B",
+          "en": "That sounds ideal. What's the total cost?",
+          "ko": "딱이네요. 총 비용은요?"
+        },
+        {
+          "who": "A",
+          "en": "About 2,500 dollars per person.",
+          "ko": "1인당 약 2,500달러예요."
+        },
+        {
+          "who": "B",
+          "en": "Let me talk it over with my friend and get back to you.",
+          "ko": "친구랑 상의하고 다시 연락드릴게요."
+        }
+      ]
+    },
+    {
+      "id": "d14",
+      "title": "환불 및 반품",
+      "level": "IH",
+      "lines": [
+        {
+          "who": "A",
+          "en": "Hi, how can I help you today?",
+          "ko": "안녕하세요, 무엇을 도와드릴까요?"
+        },
+        {
+          "who": "B",
+          "en": "I bought this jacket last week, but I'd like to return it.",
+          "ko": "지난주 이 재킷을 샀는데 반품하고 싶어요."
+        },
+        {
+          "who": "A",
+          "en": "Is there a problem with it?",
+          "ko": "문제가 있나요?"
+        },
+        {
+          "who": "B",
+          "en": "The zipper broke after I wore it just once.",
+          "ko": "한 번 입었는데 지퍼가 고장 났어요."
+        },
+        {
+          "who": "A",
+          "en": "I'm sorry about that. Do you have the receipt?",
+          "ko": "죄송합니다. 영수증 있으세요?"
+        },
+        {
+          "who": "B",
+          "en": "Yes, here it is. I paid with my credit card.",
+          "ko": "네, 여기요. 신용카드로 결제했어요."
+        },
+        {
+          "who": "A",
+          "en": "Would you like an exchange or a refund?",
+          "ko": "교환하시겠어요, 환불하시겠어요?"
+        },
+        {
+          "who": "B",
+          "en": "Honestly, I'd rather get a refund, since I'm worried about the quality.",
+          "ko": "솔직히 품질이 걱정돼서 환불이 낫겠어요."
+        },
+        {
+          "who": "A",
+          "en": "Understood. The money will be back on your card in 3 to 5 days.",
+          "ko": "알겠습니다. 3~5일 내 카드로 환불돼요."
+        },
+        {
+          "who": "B",
+          "en": "Great. I appreciate your help.",
+          "ko": "좋아요. 도와주셔서 감사해요."
+        }
+      ]
+    },
+    {
+      "id": "d15",
+      "title": "호텔 불만 제기",
+      "level": "IH",
+      "lines": [
+        {
+          "who": "A",
+          "en": "Front desk, how may I help you?",
+          "ko": "프런트입니다, 무엇을 도와드릴까요?"
+        },
+        {
+          "who": "B",
+          "en": "Hi, I'm in room 805. The air conditioner isn't working at all.",
+          "ko": "805호인데요. 에어컨이 전혀 작동하지 않아요."
+        },
+        {
+          "who": "A",
+          "en": "I'm very sorry. I'll send someone up right away.",
+          "ko": "정말 죄송합니다. 바로 사람을 보낼게요."
+        },
+        {
+          "who": "B",
+          "en": "Thanks. Also, the room next door is extremely noisy.",
+          "ko": "감사해요. 그리고 옆방이 너무 시끄러워요."
+        },
+        {
+          "who": "A",
+          "en": "I apologize for the inconvenience. Would you like to change rooms?",
+          "ko": "불편을 드려 죄송합니다. 방을 바꿔 드릴까요?"
+        },
+        {
+          "who": "B",
+          "en": "Yes, that would be better. I have an early meeting tomorrow.",
+          "ko": "네, 그게 낫겠어요. 내일 아침 일찍 회의가 있어요."
+        },
+        {
+          "who": "A",
+          "en": "We have a quiet room on the 12th floor available.",
+          "ko": "12층에 조용한 방이 있어요."
+        },
+        {
+          "who": "B",
+          "en": "Perfect. Could someone help me with my luggage?",
+          "ko": "좋아요. 짐 옮기는 거 도와주실 수 있나요?"
+        },
+        {
+          "who": "A",
+          "en": "Of course. And breakfast tomorrow is on us.",
+          "ko": "물론이죠. 내일 조식은 무료로 드릴게요."
+        },
+        {
+          "who": "B",
+          "en": "That's very kind of you. Thank you for handling this so quickly.",
+          "ko": "친절하시네요. 빨리 처리해 주셔서 감사해요."
+        }
+      ]
+    },
+    {
+      "id": "d16",
+      "title": "아파트 구하기",
+      "level": "IH",
+      "lines": [
+        {
+          "who": "A",
+          "en": "Hi, you called about the apartment listing?",
+          "ko": "안녕하세요, 아파트 매물 때문에 전화하셨죠?"
+        },
+        {
+          "who": "B",
+          "en": "Yes. I'm looking for a one-bedroom near the subway.",
+          "ko": "네. 지하철 근처 원룸을 찾고 있어요."
+        },
+        {
+          "who": "A",
+          "en": "This one is a five-minute walk from the station.",
+          "ko": "이 집은 역에서 걸어서 5분이에요."
+        },
+        {
+          "who": "B",
+          "en": "What's the monthly rent, and is a deposit required?",
+          "ko": "월세는 얼마고 보증금이 필요한가요?"
+        },
+        {
+          "who": "A",
+          "en": "1,200 a month with a two-month deposit.",
+          "ko": "월 1,200에 보증금 두 달치예요."
+        },
+        {
+          "who": "B",
+          "en": "Are utilities included in the rent?",
+          "ko": "공과금이 포함인가요?"
+        },
+        {
+          "who": "A",
+          "en": "Water is, but electricity and gas are separate.",
+          "ko": "수도는 포함, 전기와 가스는 별도예요."
+        },
+        {
+          "who": "B",
+          "en": "Is it okay to have a small pet?",
+          "ko": "작은 반려동물 키워도 되나요?"
+        },
+        {
+          "who": "A",
+          "en": "Cats are fine, but no dogs, unfortunately.",
+          "ko": "고양이는 되지만 아쉽게도 개는 안 돼요."
+        },
+        {
+          "who": "B",
+          "en": "I have a cat, so that works. Could I see it this weekend?",
+          "ko": "고양이라 괜찮아요. 이번 주말에 볼 수 있을까요?"
+        },
+        {
+          "who": "A",
+          "en": "Sure, how about Saturday at 11?",
+          "ko": "네, 토요일 11시 어때요?"
+        },
+        {
+          "who": "B",
+          "en": "Saturday at 11 works for me. See you then.",
+          "ko": "토요일 11시 좋아요. 그때 봬요."
+        }
+      ]
+    },
+    {
+      "id": "d17",
+      "title": "수하물 분실",
+      "level": "IH",
+      "lines": [
+        {
+          "who": "A",
+          "en": "Lost and found. How can I help?",
+          "ko": "분실물 센터입니다. 무엇을 도와드릴까요?"
+        },
+        {
+          "who": "B",
+          "en": "My suitcase didn't come out at baggage claim.",
+          "ko": "수하물 찾는 곳에서 제 캐리어가 안 나왔어요."
+        },
+        {
+          "who": "A",
+          "en": "Which flight were you on?",
+          "ko": "어느 항공편이셨어요?"
+        },
+        {
+          "who": "B",
+          "en": "KE 901 from Incheon. It landed an hour ago.",
+          "ko": "인천발 KE901이요. 한 시간 전에 도착했어요."
+        },
+        {
+          "who": "A",
+          "en": "Could you describe your bag?",
+          "ko": "가방을 묘사해 주시겠어요?"
+        },
+        {
+          "who": "B",
+          "en": "It's a medium-sized navy suitcase with a yellow ribbon on the handle.",
+          "ko": "손잡이에 노란 리본이 달린 중간 크기 남색 캐리어예요."
+        },
+        {
+          "who": "A",
+          "en": "It looks like it was sent to another airport by mistake.",
+          "ko": "실수로 다른 공항으로 보내진 것 같네요."
+        },
+        {
+          "who": "B",
+          "en": "Oh no. All my clothes and my medication are in there.",
+          "ko": "이런. 옷이랑 약이 다 거기 있어요."
+        },
+        {
+          "who": "A",
+          "en": "We'll deliver it to your hotel within 24 hours.",
+          "ko": "24시간 안에 호텔로 배달해 드릴게요."
+        },
+        {
+          "who": "B",
+          "en": "Will I be compensated for essentials I need to buy in the meantime?",
+          "ko": "그동안 사야 할 필수품은 보상받을 수 있나요?"
+        },
+        {
+          "who": "A",
+          "en": "Yes, just keep your receipts.",
+          "ko": "네, 영수증만 보관하세요."
+        },
+        {
+          "who": "B",
+          "en": "Okay, here's my hotel address and phone number.",
+          "ko": "알겠어요, 호텔 주소와 전화번호 여기 있어요."
+        }
+      ]
+    },
+    {
+      "id": "d18",
+      "title": "가구 배송 파손",
+      "level": "IH",
+      "lines": [
+        {
+          "who": "A",
+          "en": "Customer service, this is Mark speaking.",
+          "ko": "고객 센터 마크입니다."
+        },
+        {
+          "who": "B",
+          "en": "Hi, my table was delivered today, but one of the legs is broken.",
+          "ko": "오늘 테이블이 배송됐는데 다리 하나가 부러져 있어요."
+        },
+        {
+          "who": "A",
+          "en": "I'm so sorry to hear that. Can I have your order number?",
+          "ko": "정말 죄송합니다. 주문 번호 알려주시겠어요?"
+        },
+        {
+          "who": "B",
+          "en": "It's 58219. I also noticed a big scratch on the top.",
+          "ko": "58219요. 윗면에 큰 긁힘도 있더라고요."
+        },
+        {
+          "who": "A",
+          "en": "Could you send us some photos of the damage?",
+          "ko": "파손 사진을 보내주시겠어요?"
+        },
+        {
+          "who": "B",
+          "en": "I already took some. I'll email them right after this call.",
+          "ko": "이미 찍어 뒀어요. 통화 끝나고 바로 이메일 보낼게요."
+        },
+        {
+          "who": "A",
+          "en": "Thank you. We can send a replacement or issue a full refund.",
+          "ko": "감사합니다. 교체품을 보내거나 전액 환불해 드릴 수 있어요."
+        },
+        {
+          "who": "B",
+          "en": "I'd like a replacement, but I need it before my family visits next weekend.",
+          "ko": "교체를 원하는데 다음 주말 가족 방문 전에 필요해요."
+        },
+        {
+          "who": "A",
+          "en": "We can deliver it by Thursday and pick up the damaged one at the same time.",
+          "ko": "목요일까지 배송하고 파손품은 동시에 회수해 드릴게요."
+        },
+        {
+          "who": "B",
+          "en": "That works. Please make sure it's inspected before shipping this time.",
+          "ko": "좋아요. 이번엔 배송 전에 꼭 검수해 주세요."
+        }
+      ]
+    },
+    {
+      "id": "d19",
+      "title": "인터넷 장애 신고",
+      "level": "IH",
+      "lines": [
+        {
+          "who": "A",
+          "en": "Thank you for calling NetOne support.",
+          "ko": "넷원 고객지원에 전화 주셔서 감사합니다."
+        },
+        {
+          "who": "B",
+          "en": "Hi, my internet has been down since this morning.",
+          "ko": "안녕하세요, 아침부터 인터넷이 끊겼어요."
+        },
+        {
+          "who": "A",
+          "en": "Have you tried restarting your router?",
+          "ko": "공유기 재부팅해 보셨어요?"
+        },
+        {
+          "who": "B",
+          "en": "Yes, twice, but the light keeps blinking red.",
+          "ko": "네, 두 번 했는데 계속 빨간불이 깜빡여요."
+        },
+        {
+          "who": "A",
+          "en": "There may be an outage in your area. Let me check.",
+          "ko": "지역 장애일 수 있어요. 확인해 볼게요."
+        },
+        {
+          "who": "B",
+          "en": "I work from home, so this is really urgent.",
+          "ko": "재택근무라 정말 급해요."
+        },
+        {
+          "who": "A",
+          "en": "There's a line problem in your building. A technician can come this afternoon.",
+          "ko": "건물 회선 문제네요. 오늘 오후 기사님이 방문 가능해요."
+        },
+        {
+          "who": "B",
+          "en": "What time exactly? I have a video call at 2.",
+          "ko": "정확히 몇 시요? 2시에 화상회의가 있어요."
+        },
+        {
+          "who": "A",
+          "en": "Between 3 and 5.",
+          "ko": "3시에서 5시 사이요."
+        },
+        {
+          "who": "B",
+          "en": "Okay. Will I get a discount for the days without service?",
+          "ko": "알겠어요. 서비스 안 된 날은 할인되나요?"
+        },
+        {
+          "who": "A",
+          "en": "Yes, it'll be credited on your next bill.",
+          "ko": "네, 다음 청구서에 반영돼요."
+        },
+        {
+          "who": "B",
+          "en": "Thanks. I'll be waiting for the technician.",
+          "ko": "감사해요. 기사님 기다릴게요."
+        }
+      ]
+    },
+    {
+      "id": "d20",
+      "title": "친구 대신 콘서트표 문제 해결",
+      "level": "IH",
+      "lines": [
+        {
+          "who": "A",
+          "en": "Hey, did you get the concert tickets?",
+          "ko": "야, 콘서트 표 구했어?"
+        },
+        {
+          "who": "B",
+          "en": "Actually, I have bad news. They sold out within minutes.",
+          "ko": "사실 안 좋은 소식이 있어. 몇 분 만에 매진됐어."
+        },
+        {
+          "who": "A",
+          "en": "Seriously? I was really looking forward to it.",
+          "ko": "진짜? 정말 기대했는데."
+        },
+        {
+          "who": "B",
+          "en": "I know. I'm so sorry. I should've logged in earlier.",
+          "ko": "알아. 정말 미안해. 더 일찍 접속했어야 했는데."
+        },
+        {
+          "who": "A",
+          "en": "So what do we do now?",
+          "ko": "그럼 이제 어떡해?"
+        },
+        {
+          "who": "B",
+          "en": "I found two options. We could buy resale tickets, but they're twice the price.",
+          "ko": "두 가지 방법이 있어. 리셀 표를 살 수 있는데 두 배 가격이야."
+        },
+        {
+          "who": "A",
+          "en": "That's way too expensive. What's the other option?",
+          "ko": "너무 비싸. 다른 건?"
+        },
+        {
+          "who": "B",
+          "en": "They added a second show next month. Tickets open Friday.",
+          "ko": "다음 달 추가 공연이 생겼어. 금요일에 예매 열려."
+        },
+        {
+          "who": "A",
+          "en": "Let's try that, then.",
+          "ko": "그럼 그거 해보자."
+        },
+        {
+          "who": "B",
+          "en": "Okay, I'll set an alarm and make sure we get seats this time.",
+          "ko": "좋아, 알람 맞춰서 이번엔 꼭 자리 잡을게."
+        }
+      ]
+    },
+    {
+      "id": "d21",
+      "title": "동료와 업무 일정 조율",
+      "level": "AL",
+      "lines": [
+        {
+          "who": "A",
+          "en": "We need to finish the report by Friday, but I'm swamped.",
+          "ko": "금요일까지 보고서 끝내야 하는데 너무 바빠."
+        },
+        {
+          "who": "B",
+          "en": "Why don't we split it up? I could handle the data analysis.",
+          "ko": "나눠서 하면 어때? 내가 데이터 분석을 맡을게."
+        },
+        {
+          "who": "A",
+          "en": "That would help a lot. Can you finish it by Wednesday?",
+          "ko": "정말 도움 되겠다. 수요일까지 가능해?"
+        },
+        {
+          "who": "B",
+          "en": "Realistically, Thursday morning would be safer, given my other deadlines.",
+          "ko": "다른 마감 생각하면 현실적으로 목요일 오전이 안전해."
+        },
+        {
+          "who": "A",
+          "en": "Then I'd only have one day to write the conclusion.",
+          "ko": "그럼 결론 쓸 시간이 하루뿐인데."
+        },
+        {
+          "who": "B",
+          "en": "What if I send you preliminary results on Wednesday so you can start drafting?",
+          "ko": "수요일에 예비 결과를 보내줄 테니 초안을 시작하면 어때?"
+        },
+        {
+          "who": "A",
+          "en": "That's a great compromise.",
+          "ko": "좋은 절충안이네."
+        },
+        {
+          "who": "B",
+          "en": "And let's schedule a quick check-in Thursday afternoon to align everything.",
+          "ko": "목요일 오후에 짧게 점검 회의해서 맞춰 보자."
+        },
+        {
+          "who": "A",
+          "en": "Deal. I'll send a calendar invite.",
+          "ko": "좋아. 일정 초대 보낼게."
+        },
+        {
+          "who": "B",
+          "en": "Perfect. If anything changes, just give me a heads-up.",
+          "ko": "완벽해. 변동 있으면 미리 알려줘."
+        }
+      ]
+    },
+    {
+      "id": "d22",
+      "title": "기술 트렌드 토론",
+      "level": "AL",
+      "lines": [
+        {
+          "who": "A",
+          "en": "What do you think is the most significant tech trend right now?",
+          "ko": "요즘 가장 중요한 기술 트렌드가 뭐라고 생각해?"
+        },
+        {
+          "who": "B",
+          "en": "Without a doubt, AI. It's reshaping how people work, learn, and even socialize.",
+          "ko": "단연 AI야. 사람들이 일하고 배우고 교류하는 방식까지 바꾸고 있어."
+        },
+        {
+          "who": "A",
+          "en": "Do you see that as a positive change?",
+          "ko": "그게 긍정적인 변화라고 봐?"
+        },
+        {
+          "who": "B",
+          "en": "Mostly, yes. It automates tedious tasks, so people can focus on creative work.",
+          "ko": "대체로 그래. 지루한 일을 자동화해서 창의적인 일에 집중할 수 있게 해."
+        },
+        {
+          "who": "A",
+          "en": "But a lot of people are worried about losing their jobs.",
+          "ko": "하지만 많은 사람들이 일자리를 잃을까 걱정하잖아."
+        },
+        {
+          "who": "B",
+          "en": "That's a legitimate concern. Historically, though, new technology has created more jobs than it eliminated.",
+          "ko": "타당한 걱정이야. 그래도 역사적으로 신기술은 없앤 것보다 더 많은 일자리를 만들었어."
+        },
+        {
+          "who": "A",
+          "en": "What about privacy issues?",
+          "ko": "개인정보 문제는?"
+        },
+        {
+          "who": "B",
+          "en": "That's where I think regulation has to catch up. Companies shouldn't collect data without clear consent.",
+          "ko": "그 부분은 규제가 따라잡아야 한다고 봐. 기업이 명확한 동의 없이 데이터를 수집하면 안 돼."
+        },
+        {
+          "who": "A",
+          "en": "How has technology changed your own daily life?",
+          "ko": "기술이 네 일상을 어떻게 바꿨어?"
+        },
+        {
+          "who": "B",
+          "en": "Compared to five years ago, I rely on my phone for almost everything, from banking to studying English.",
+          "ko": "5년 전에 비해 은행 업무부터 영어 공부까지 거의 모든 걸 폰에 의존해."
+        },
+        {
+          "who": "A",
+          "en": "Is that a good thing?",
+          "ko": "그게 좋은 거야?"
+        },
+        {
+          "who": "B",
+          "en": "It's convenient, but I try to set limits so I don't become too dependent on it.",
+          "ko": "편리하지만 너무 의존하지 않도록 제한을 두려고 해."
+        }
+      ]
+    },
+    {
+      "id": "d23",
+      "title": "재활용 정책 토론",
+      "level": "AL",
+      "lines": [
+        {
+          "who": "A",
+          "en": "Do you think recycling actually makes a difference?",
+          "ko": "재활용이 실제로 효과가 있다고 생각해?"
+        },
+        {
+          "who": "B",
+          "en": "It does, but only if it's done properly. A lot of recyclables end up contaminated.",
+          "ko": "효과는 있지만 제대로 해야만 해. 많은 재활용품이 오염돼 버려져."
+        },
+        {
+          "who": "A",
+          "en": "In Korea, the rules are pretty strict, aren't they?",
+          "ko": "한국은 규칙이 꽤 엄격하지 않아?"
+        },
+        {
+          "who": "B",
+          "en": "Yes, we separate plastics, cans, paper, and food waste, and people are fined if they don't.",
+          "ko": "응, 플라스틱, 캔, 종이, 음식물을 분리하고 안 하면 벌금을 내."
+        },
+        {
+          "who": "A",
+          "en": "Isn't that a burden on households?",
+          "ko": "가정에 부담이 되지 않아?"
+        },
+        {
+          "who": "B",
+          "en": "It was at first, but it's become second nature for most people.",
+          "ko": "처음엔 그랬지만 대부분에게 습관이 됐어."
+        },
+        {
+          "who": "A",
+          "en": "Some argue the responsibility should be on companies, not individuals.",
+          "ko": "책임이 개인이 아니라 기업에 있어야 한다는 주장도 있어."
+        },
+        {
+          "who": "B",
+          "en": "I agree to some extent. If manufacturers reduced packaging, there'd be far less to recycle in the first place.",
+          "ko": "어느 정도 동의해. 제조사가 포장을 줄이면 애초에 재활용할 게 훨씬 줄 거야."
+        },
+        {
+          "who": "A",
+          "en": "So what's the ideal solution?",
+          "ko": "그럼 이상적인 해결책은?"
+        },
+        {
+          "who": "B",
+          "en": "A combination: stricter regulations for businesses, plus education so individuals understand why it matters.",
+          "ko": "조합이야. 기업에는 더 엄격한 규제, 개인에게는 중요성을 이해시키는 교육."
+        }
+      ]
+    },
+    {
+      "id": "d24",
+      "title": "과거 문제 해결 경험 공유",
+      "level": "AL",
+      "lines": [
+        {
+          "who": "A",
+          "en": "Have you ever had a really frustrating experience while traveling?",
+          "ko": "여행 중 정말 답답했던 경험 있어?"
+        },
+        {
+          "who": "B",
+          "en": "Oh, definitely. Last year my connecting flight in Frankfurt was cancelled at midnight.",
+          "ko": "물론이지. 작년에 프랑크푸르트 환승편이 자정에 취소됐어."
+        },
+        {
+          "who": "A",
+          "en": "That sounds awful. What did you do?",
+          "ko": "끔찍하다. 어떻게 했어?"
+        },
+        {
+          "who": "B",
+          "en": "At first I panicked, but then I lined up at the service desk and asked about alternatives.",
+          "ko": "처음엔 당황했는데 서비스 데스크에 줄 서서 대안을 물어봤어."
+        },
+        {
+          "who": "A",
+          "en": "Did they help you?",
+          "ko": "도와줬어?"
+        },
+        {
+          "who": "B",
+          "en": "Eventually. They rebooked me on a morning flight and gave me a hotel voucher.",
+          "ko": "결국엔. 아침 비행기로 바꿔주고 호텔 바우처를 줬어."
+        },
+        {
+          "who": "A",
+          "en": "So it worked out in the end.",
+          "ko": "결국 잘 풀렸네."
+        },
+        {
+          "who": "B",
+          "en": "It did, but I missed the first day of a conference, which was a shame.",
+          "ko": "응, 그런데 학회 첫날을 놓쳐서 아쉬웠어."
+        },
+        {
+          "who": "A",
+          "en": "What did you learn from it?",
+          "ko": "그 경험에서 뭘 배웠어?"
+        },
+        {
+          "who": "B",
+          "en": "Now I always leave a buffer day before important events, and I stay calm because panicking doesn't solve anything.",
+          "ko": "이제 중요한 일정 전엔 항상 여유일을 두고, 당황해도 해결되는 게 없으니 침착하려 해."
+        }
+      ]
+    },
+    {
+      "id": "d25",
+      "title": "재택근무 찬반 토론",
+      "level": "AL",
+      "lines": [
+        {
+          "who": "A",
+          "en": "Many companies are calling employees back to the office. What's your take?",
+          "ko": "많은 회사가 직원들을 사무실로 복귀시키고 있어. 네 생각은?"
+        },
+        {
+          "who": "B",
+          "en": "I think a hybrid model strikes the best balance between flexibility and collaboration.",
+          "ko": "하이브리드 모델이 유연성과 협업 사이에서 가장 균형이 좋다고 봐."
+        },
+        {
+          "who": "A",
+          "en": "Why not fully remote?",
+          "ko": "왜 완전 재택은 아니야?"
+        },
+        {
+          "who": "B",
+          "en": "Working from home saves commuting time, but it can be isolating, and brainstorming online isn't quite the same.",
+          "ko": "재택은 출퇴근 시간을 아끼지만 고립될 수 있고 온라인 브레인스토밍은 좀 달라."
+        },
+        {
+          "who": "A",
+          "en": "Managers often say productivity drops at home.",
+          "ko": "관리자들은 집에서 생산성이 떨어진다고 해."
+        },
+        {
+          "who": "B",
+          "en": "The research is mixed. Productivity depends more on clear goals than on location.",
+          "ko": "연구 결과는 엇갈려. 생산성은 장소보다 명확한 목표에 더 달려 있어."
+        },
+        {
+          "who": "A",
+          "en": "What about younger employees who need mentoring?",
+          "ko": "멘토링이 필요한 신입은?"
+        },
+        {
+          "who": "B",
+          "en": "That's a fair point. Newcomers benefit a lot from learning by watching experienced colleagues in person.",
+          "ko": "좋은 지적이야. 신입은 선배를 직접 보며 배우는 데서 많은 걸 얻어."
+        },
+        {
+          "who": "A",
+          "en": "So how would you design the ideal policy?",
+          "ko": "그럼 이상적인 정책을 어떻게 짤 거야?"
+        },
+        {
+          "who": "B",
+          "en": "Two or three office days for teamwork, the rest remote, and evaluate people on results rather than hours.",
+          "ko": "팀워크를 위해 주 2~3일 출근, 나머지는 재택, 그리고 근무 시간이 아닌 성과로 평가하는 거야."
+        }
+      ]
+    },
+    {
+      "id": "d26",
+      "title": "길 묻기와 방향 안내 (중·고등 기초)",
+      "level": "NH",
+      "lines": [
+        {
+          "who": "A",
+          "en": "Hi! Do you look a bit lost? Can I help you?",
+          "ko": "안녕하세요! 길을 좀 잃으신 것 같은데 도와드릴까요?"
+        },
+        {
+          "who": "B",
+          "en": "Yes, please. Could you tell me how to get to the central library?",
+          "ko": "네, 부탁합니다. 중앙 도서관 가는 길 좀 알려주시겠어요?"
+        },
+        {
+          "who": "A",
+          "en": "Sure! Go straight two blocks and turn left at the crosswalk.",
+          "ko": "물론이죠! 두 블록 직진해서 횡단보도에서 좌회전하세요."
+        },
+        {
+          "who": "B",
+          "en": "Got it. How long does it take on foot?",
+          "ko": "알겠습니다. 걸어서 얼마나 걸릴까요?"
+        },
+        {
+          "who": "A",
+          "en": "It takes about five minutes. You'll see it right next to the post office.",
+          "ko": "5분 정도 걸려요. 우체국 바로 옆에 보일 거예요."
+        },
+        {
+          "who": "B",
+          "en": "Thank you so much for your help!",
+          "ko": "도와주셔서 정말 감사합니다!"
+        }
+      ]
+    },
+    {
+      "id": "d27",
+      "title": "약국에서 감기약 사기 (중·고등 기초)",
+      "level": "IL",
+      "lines": [
+        {
+          "who": "A",
+          "en": "Hello, welcome to the pharmacy. What brings you in today?",
+          "ko": "안녕하세요, 약국에 오신 걸 환영합니다. 어디가 불편하신가요?"
+        },
+        {
+          "who": "B",
+          "en": "Hi, I think I caught a cold. I have a sore throat and a runny nose.",
+          "ko": "안녕하세요, 감기에 걸린 것 같아요. 목이 아프고 콧물이 나요."
+        },
+        {
+          "who": "A",
+          "en": "Do you have a fever or any allergies to medicine?",
+          "ko": "열이 나거나 약 알레르기가 있으신가요?"
+        },
+        {
+          "who": "B",
+          "en": "No fever, and no allergies. Could you recommend something mild?",
+          "ko": "열은 없고 알레르기도 없어요. 순한 약으로 추천해 주실 수 있나요?"
+        },
+        {
+          "who": "A",
+          "en": "This cold medicine works well. Take two pills after meals, three times a day.",
+          "ko": "이 감기약이 잘 들어요. 하루 세 번 식후에 두 알씩 드세요."
+        },
+        {
+          "who": "B",
+          "en": "Okay, will it make me drowsy?",
+          "ko": "네, 먹으면 졸린가요?"
+        },
+        {
+          "who": "A",
+          "en": "Not at all, this is the non-drowsy formula.",
+          "ko": "전혀요, 졸리지 않는 성분입니다."
+        },
+        {
+          "who": "B",
+          "en": "Great, I'll take it. Thank you!",
+          "ko": "좋네요, 이걸로 살게요. 감사합니다!"
+        }
+      ]
+    },
+    {
+      "id": "d28",
+      "title": "식당에서 메뉴 추천받고 주문하기 (중·고등 기초)",
+      "level": "NH",
+      "lines": [
+        {
+          "who": "A",
+          "en": "Welcome! Are you ready to order, or do you need a few more minutes?",
+          "ko": "어서 오세요! 주문하시겠어요, 아니면 몇 분 더 필요하신가요?"
+        },
+        {
+          "who": "B",
+          "en": "It's my first time here. What do you recommend?",
+          "ko": "여기 처음 왔어요. 어떤 메뉴를 추천하시나요?"
+        },
+        {
+          "who": "A",
+          "en": "Our tomato pasta and grilled chicken salad are the most popular.",
+          "ko": "저희 토마토 파스타랑 그릴드 치킨 샐러드가 가장 인기 있어요."
+        },
+        {
+          "who": "B",
+          "en": "That sounds delicious. I'd like the tomato pasta and a glass of iced tea, please.",
+          "ko": "맛있겠네요. 토마토 파스타 하나랑 아이스티 한 잔 주세요."
+        },
+        {
+          "who": "A",
+          "en": "Would you like it mild or spicy?",
+          "ko": "순한 맛으로 드릴까요, 매운 맛으로 드릴까요?"
+        },
+        {
+          "who": "B",
+          "en": "Mild, please. Oh, and could I get some extra napkins?",
+          "ko": "순한 맛으로 주세요. 아, 냅킨도 조금 더 주실 수 있나요?"
+        },
+        {
+          "who": "A",
+          "en": "Of course! I'll bring your drink and napkins right away.",
+          "ko": "물론이죠! 음료와 냅킨 먼저 바로 가져다드릴게요."
+        },
+        {
+          "who": "B",
+          "en": "Thanks a lot!",
+          "ko": "정말 감사합니다!"
+        }
+      ]
+    },
+    {
+      "id": "d29",
+      "title": "날씨 이야기와 안부 인사 (중·고등 기초)",
+      "level": "NH",
+      "lines": [
+        {
+          "who": "A",
+          "en": "Hey! Long time no see. How have you been?",
+          "ko": "야! 오랜만이다. 그동안 어떻게 지냈어?"
+        },
+        {
+          "who": "B",
+          "en": "I've been pretty good, just busy with work. How about you?",
+          "ko": "잘 지냈어, 그냥 일하느라 바빴지. 너는 어때?"
+        },
+        {
+          "who": "A",
+          "en": "Same here. By the way, the weather is so chilly today, right?",
+          "ko": "나도 비슷해. 그나저나 오늘 날씨 엄청 쌀쌀하지 않아?"
+        },
+        {
+          "who": "B",
+          "en": "Yeah, it suddenly got cold this week. I had to take out my warm jacket.",
+          "ko": "응, 이번 주에 갑자기 추워졌어. 따뜻한 재킷을 꺼내 입어야 했어."
+        },
+        {
+          "who": "A",
+          "en": "I heard it's supposed to rain this afternoon too.",
+          "ko": "오늘 오후에 비도 올 예정이래."
+        },
+        {
+          "who": "B",
+          "en": "Oh really? Good thing I brought my umbrella! Let's grab coffee soon.",
+          "ko": "아 진짜? 우산 챙겨오길 잘했네! 조만간 커피 한잔하자."
+        }
+      ]
+    },
+    {
+      "id": "d30",
+      "title": "친구와 주말 약속 잡기 (중·고등 기초)",
+      "level": "IL",
+      "lines": [
+        {
+          "who": "A",
+          "en": "Hey, are you free this Saturday afternoon?",
+          "ko": "야, 이번 주 토요일 오후에 시간 돼?"
+        },
+        {
+          "who": "B",
+          "en": "Let me check my schedule. Yeah, I don't have any plans after two.",
+          "ko": "일정 좀 볼게. 응, 2시 이후에는 아무 계획 없어."
+        },
+        {
+          "who": "A",
+          "en": "Awesome! Why don't we go see that new action movie together?",
+          "ko": "완전 좋다! 우리 새로 나온 액션 영화 같이 보러 가는 게 어때?"
+        },
+        {
+          "who": "B",
+          "en": "Sounds great! Where should we meet?",
+          "ko": "좋아! 어디서 만날까?"
+        },
+        {
+          "who": "A",
+          "en": "How about Exit 3 of Gangnam Station at 2:30?",
+          "ko": "2시 30분에 강남역 3번 출구 어때?"
+        },
+        {
+          "who": "B",
+          "en": "Perfect. Let's grab dinner after the movie too. See you Saturday!",
+          "ko": "완벽해. 영화 보고 저녁도 같이 먹자. 토요일에 봐!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,8 @@
 import { describe, it, expect, beforeEach } from 'vitest';
-import { review, newCard, isDue, buildQueue } from '../src/lib/srs.js';
-import { compare, analyze, estimateLevel } from '../src/lib/text.js';
+import fs from 'node:fs';
+import path from 'node:path';
+import { review, newCard, isDue, isLearned, buildQueue } from '../src/lib/srs.js';
+import { compare, analyze, estimateLevel, normalize } from '../src/lib/text.js';
 
 // Mock localStorage for node test environment
 const mem = new Map();
@@ -11,7 +13,7 @@ globalThis.localStorage = {
   clear: () => mem.clear(),
 };
 
-const { getState, addXP, streak, exportJSON, importJSON, resetAll, today } = await import('../src/lib/store.js');
+const { getState, addXP, streak, exportJSON, importJSON, resetAll, migrate, today, SCHEMA_VERSION } = await import('../src/lib/store.js');
 
 describe('SM-2 SRS', () => {
   it('advances interval on Good and resets on Again', () => {
@@ -31,6 +33,14 @@ describe('SM-2 SRS', () => {
     expect(c.interval).toBe(0);
   });
 
+  it('marks card learned once interval >= 21 days', () => {
+    const now = 1_700_000_000_000;
+    let c = newCard();
+    for (let i = 0; i < 4; i++) c = review(c, 3, now);
+    expect(c.interval).toBeGreaterThanOrEqual(21);
+    expect(isLearned(c)).toBe(true);
+  });
+
   it('prioritizes due cards before new cards in buildQueue', () => {
     const now = 1_700_000_000_000;
     const items = [{ id: 'a' }, { id: 'b' }, { id: 'c' }];
@@ -41,8 +51,13 @@ describe('SM-2 SRS', () => {
 });
 
 describe('Text comparison & speaking metrics', () => {
-  it('computes exact match as 100 and partial match accurately', () => {
+  it('normalizes punctuation and curly apostrophes', () => {
+    expect(normalize("I'm into ‘jazz’, aren't you?!")).toBe("i'm into 'jazz' aren't you");
+  });
+
+  it('computes exact match as 100, empty as 0, and partial match accurately', () => {
     expect(compare('I commute to work by subway.', 'I commute to work by subway').score).toBe(100);
+    expect(compare('Hello world', '').score).toBe(0);
     const r = compare('I usually go to the park on weekends', 'I usually go to park weekends');
     expect(r.score).toBe(75);
     expect(r.marks.filter((m) => !m.ok).map((m) => m.w)).toEqual(['the', 'on']);
@@ -60,7 +75,7 @@ describe('Text comparison & speaking metrics', () => {
   });
 });
 
-describe('Store persistence & Export/Import', () => {
+describe('Store persistence, migration & Export/Import', () => {
   beforeEach(() => resetAll());
 
   it('tracks XP, streak, and round-trips export/import', () => {
@@ -76,7 +91,52 @@ describe('Store persistence & Export/Import', () => {
     expect(getState().activity[today()]).toBe(30);
   });
 
+  it('migrates partial state safely without losing defaults', () => {
+    const m = migrate({ profile: { level: 'IM2' } });
+    expect(m.version).toBe(SCHEMA_VERSION);
+    expect(m.profile.level).toBe('IM2');
+    expect(m.profile.target).toBe('AL');
+    expect(m.settings.rate).toBe(0.95);
+  });
+
   it('rejects invalid backup JSON', () => {
     expect(() => importJSON('{"hello":"world"}')).toThrow();
+  });
+});
+
+describe('Content JSON integrity', () => {
+  const readJson = (name) => JSON.parse(fs.readFileSync(path.resolve('content', name), 'utf8'));
+
+  it('validates all 9 content files have expected schemas and minimum counts', () => {
+    const curriculum = readJson('curriculum.json');
+    expect(curriculum.levels.length).toBe(7);
+    expect(curriculum.levels.every((l) => l.id && Array.isArray(l.checklist) && l.checklist.length > 0)).toBe(true);
+
+    const vocab = readJson('vocab.json');
+    expect(vocab.items.length).toBeGreaterThanOrEqual(250);
+    expect(vocab.items.every((v) => v.id && v.en && v.ko && v.ex && v.level)).toBe(true);
+
+    const idioms = readJson('idioms.json');
+    expect(idioms.items.length).toBeGreaterThanOrEqual(120);
+
+    const patterns = readJson('patterns.json');
+    expect(patterns.items.length).toBeGreaterThanOrEqual(100);
+
+    const grammar = readJson('grammar.json');
+    expect(grammar.items.length).toBeGreaterThanOrEqual(30);
+    expect(grammar.items.every((g) => g.id && g.title && g.drills?.length >= 4)).toBe(true);
+
+    const listening = readJson('listening.json');
+    expect(listening.items.length).toBeGreaterThanOrEqual(120);
+
+    const questions = readJson('opic_questions.json');
+    expect(questions.items.length).toBeGreaterThanOrEqual(80);
+    expect(questions.items.every((q) => q.id && q.q && q.sample?.IM && q.sample?.AL)).toBe(true);
+
+    const templates = readJson('templates.json');
+    expect(templates.items.length).toBeGreaterThanOrEqual(7);
+
+    const dialogs = readJson('dialogs.json');
+    expect(dialogs.items.length).toBeGreaterThanOrEqual(25);
   });
 });

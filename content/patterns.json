@@ -1,0 +1,2675 @@
+{
+  "items": [
+    {
+      "id": "p001",
+      "pattern": "I'm into ~",
+      "ko": "~에 빠져 있다",
+      "level": "IL",
+      "use": "취미 소개",
+      "examples": [
+        {
+          "en": "I'm into hiking these days.",
+          "ko": "요즘 등산에 빠져 있어요."
+        },
+        {
+          "en": "I'm really into Korean dramas.",
+          "ko": "한국 드라마에 푹 빠져 있어요."
+        },
+        {
+          "en": "My sister is into baking.",
+          "ko": "언니는 베이킹에 빠져 있어요."
+        }
+      ]
+    },
+    {
+      "id": "p002",
+      "pattern": "I usually ~",
+      "ko": "나는 보통 ~한다",
+      "level": "IL",
+      "use": "루틴",
+      "examples": [
+        {
+          "en": "I usually get up at seven.",
+          "ko": "저는 보통 7시에 일어나요."
+        },
+        {
+          "en": "I usually take the subway to work.",
+          "ko": "보통 지하철로 출근해요."
+        },
+        {
+          "en": "I usually eat lunch with coworkers.",
+          "ko": "보통 동료들과 점심을 먹어요."
+        }
+      ]
+    },
+    {
+      "id": "p003",
+      "pattern": "I like to ~ in my free time",
+      "ko": "여가 시간에 ~하는 걸 좋아한다",
+      "level": "IL",
+      "use": "취미 소개",
+      "examples": [
+        {
+          "en": "I like to read in my free time.",
+          "ko": "여가 시간에 책 읽는 걸 좋아해요."
+        },
+        {
+          "en": "I like to watch movies in my free time.",
+          "ko": "여가에 영화 보는 걸 좋아해요."
+        },
+        {
+          "en": "I like to walk my dog in my free time.",
+          "ko": "시간 날 때 개 산책시키는 걸 좋아해요."
+        }
+      ]
+    },
+    {
+      "id": "p004",
+      "pattern": "There is / There are ~",
+      "ko": "~이 있다",
+      "level": "IL",
+      "use": "묘사",
+      "examples": [
+        {
+          "en": "There is a big park near my house.",
+          "ko": "집 근처에 큰 공원이 있어요."
+        },
+        {
+          "en": "There are three rooms in my apartment.",
+          "ko": "우리 집엔 방이 세 개 있어요."
+        },
+        {
+          "en": "There are lots of cafes downtown.",
+          "ko": "시내에 카페가 많아요."
+        }
+      ]
+    },
+    {
+      "id": "p005",
+      "pattern": "It's located ~",
+      "ko": "~에 위치해 있다",
+      "level": "IL",
+      "use": "묘사",
+      "examples": [
+        {
+          "en": "It's located in the center of Seoul.",
+          "ko": "서울 중심에 있어요."
+        },
+        {
+          "en": "It's located next to a subway station.",
+          "ko": "지하철역 옆에 있어요."
+        },
+        {
+          "en": "It's located on the tenth floor.",
+          "ko": "10층에 있어요."
+        }
+      ]
+    },
+    {
+      "id": "p006",
+      "pattern": "I live in ~ with ~",
+      "ko": "~와 ~에 산다",
+      "level": "IL",
+      "use": "자기소개",
+      "examples": [
+        {
+          "en": "I live in Busan with my parents.",
+          "ko": "부모님과 부산에 살아요."
+        },
+        {
+          "en": "I live in an apartment with my roommate.",
+          "ko": "룸메이트와 아파트에 살아요."
+        },
+        {
+          "en": "I live in a small town with my wife.",
+          "ko": "아내와 작은 마을에 살아요."
+        }
+      ]
+    },
+    {
+      "id": "p007",
+      "pattern": "I work as ~",
+      "ko": "~로 일한다",
+      "level": "IL",
+      "use": "자기소개",
+      "examples": [
+        {
+          "en": "I work as a nurse.",
+          "ko": "간호사로 일해요."
+        },
+        {
+          "en": "I work as a designer at a startup.",
+          "ko": "스타트업에서 디자이너로 일해요."
+        },
+        {
+          "en": "I've worked as a teacher for five years.",
+          "ko": "5년째 교사로 일하고 있어요."
+        }
+      ]
+    },
+    {
+      "id": "p008",
+      "pattern": "My favorite ~ is ~",
+      "ko": "내가 가장 좋아하는 ~는 ~이다",
+      "level": "IL",
+      "use": "선호",
+      "examples": [
+        {
+          "en": "My favorite food is kimchi stew.",
+          "ko": "제일 좋아하는 음식은 김치찌개예요."
+        },
+        {
+          "en": "My favorite season is fall.",
+          "ko": "가장 좋아하는 계절은 가을이에요."
+        },
+        {
+          "en": "My favorite singer is IU.",
+          "ko": "가장 좋아하는 가수는 아이유예요."
+        }
+      ]
+    },
+    {
+      "id": "p009",
+      "pattern": "I go to ~ once a week",
+      "ko": "일주일에 한 번 ~에 간다",
+      "level": "IL",
+      "use": "빈도",
+      "examples": [
+        {
+          "en": "I go to the gym once a week.",
+          "ko": "일주일에 한 번 헬스장에 가요."
+        },
+        {
+          "en": "I go to the market twice a week.",
+          "ko": "일주일에 두 번 시장에 가요."
+        },
+        {
+          "en": "I go to church every Sunday.",
+          "ko": "매주 일요일 교회에 가요."
+        }
+      ]
+    },
+    {
+      "id": "p010",
+      "pattern": "It takes about ~ to ~",
+      "ko": "~하는 데 약 ~ 걸린다",
+      "level": "IL",
+      "use": "시간/거리",
+      "examples": [
+        {
+          "en": "It takes about 30 minutes to get there.",
+          "ko": "거기 가는 데 30분쯤 걸려요."
+        },
+        {
+          "en": "It takes about an hour to cook it.",
+          "ko": "요리하는 데 한 시간쯤 걸려요."
+        },
+        {
+          "en": "It takes about ten minutes to walk to work.",
+          "ko": "회사까지 걸어서 10분 걸려요."
+        }
+      ]
+    },
+    {
+      "id": "p011",
+      "pattern": "I feel ~ when ~",
+      "ko": "~할 때 ~하게 느낀다",
+      "level": "IL",
+      "use": "감정",
+      "examples": [
+        {
+          "en": "I feel relaxed when I listen to music.",
+          "ko": "음악을 들을 때 편안해요."
+        },
+        {
+          "en": "I feel happy when I see my friends.",
+          "ko": "친구들을 보면 행복해요."
+        },
+        {
+          "en": "I feel tired when I work late.",
+          "ko": "늦게까지 일하면 피곤해요."
+        }
+      ]
+    },
+    {
+      "id": "p012",
+      "pattern": "I want to ~ someday",
+      "ko": "언젠가 ~하고 싶다",
+      "level": "IL",
+      "use": "희망",
+      "examples": [
+        {
+          "en": "I want to visit Europe someday.",
+          "ko": "언젠가 유럽에 가보고 싶어요."
+        },
+        {
+          "en": "I want to learn to surf someday.",
+          "ko": "언젠가 서핑을 배우고 싶어요."
+        },
+        {
+          "en": "I want to have my own cafe someday.",
+          "ko": "언젠가 내 카페를 갖고 싶어요."
+        }
+      ]
+    },
+    {
+      "id": "p013",
+      "pattern": "First, ~ Then, ~ Finally, ~",
+      "ko": "먼저 ~, 그다음 ~, 마지막으로 ~",
+      "level": "IL",
+      "use": "순서 설명",
+      "examples": [
+        {
+          "en": "First, I wash my face. Then, I eat breakfast. Finally, I leave home.",
+          "ko": "먼저 세수하고, 아침 먹고, 집을 나서요."
+        },
+        {
+          "en": "First, I check the list. Then, I pick items. Finally, I pay.",
+          "ko": "먼저 목록 확인, 물건 고르고, 계산해요."
+        },
+        {
+          "en": "First, I stretch. Then, I run. Finally, I cool down.",
+          "ko": "먼저 스트레칭, 달리고, 마무리 운동해요."
+        }
+      ]
+    },
+    {
+      "id": "p014",
+      "pattern": "I used to ~",
+      "ko": "예전에 ~하곤 했다",
+      "level": "IL",
+      "use": "과거 습관",
+      "examples": [
+        {
+          "en": "I used to play soccer every day.",
+          "ko": "예전엔 매일 축구를 했어요."
+        },
+        {
+          "en": "I used to live in Daegu.",
+          "ko": "예전에 대구에 살았어요."
+        },
+        {
+          "en": "I used to hate vegetables.",
+          "ko": "예전엔 채소를 싫어했어요."
+        }
+      ]
+    },
+    {
+      "id": "p015",
+      "pattern": "Last ~, I went to ~",
+      "ko": "지난 ~에 ~에 갔다",
+      "level": "IL",
+      "use": "과거 경험",
+      "examples": [
+        {
+          "en": "Last summer, I went to Jeju.",
+          "ko": "지난 여름에 제주에 갔어요."
+        },
+        {
+          "en": "Last weekend, I went to a concert.",
+          "ko": "지난 주말에 콘서트에 갔어요."
+        },
+        {
+          "en": "Last year, I went to Japan with my family.",
+          "ko": "작년에 가족과 일본에 갔어요."
+        }
+      ]
+    },
+    {
+      "id": "p016",
+      "pattern": "It was really ~",
+      "ko": "정말 ~했다",
+      "level": "IL",
+      "use": "과거 감정",
+      "examples": [
+        {
+          "en": "It was really fun.",
+          "ko": "정말 재밌었어요."
+        },
+        {
+          "en": "It was really crowded.",
+          "ko": "정말 붐볐어요."
+        },
+        {
+          "en": "It was really delicious.",
+          "ko": "정말 맛있었어요."
+        }
+      ]
+    },
+    {
+      "id": "p017",
+      "pattern": "I'm good at ~",
+      "ko": "~를 잘한다",
+      "level": "IL",
+      "use": "자기소개",
+      "examples": [
+        {
+          "en": "I'm good at cooking.",
+          "ko": "요리를 잘해요."
+        },
+        {
+          "en": "I'm good at remembering names.",
+          "ko": "이름을 잘 기억해요."
+        },
+        {
+          "en": "I'm not good at singing.",
+          "ko": "노래는 잘 못해요."
+        }
+      ]
+    },
+    {
+      "id": "p018",
+      "pattern": "I don't like ~ because ~",
+      "ko": "~때문에 ~를 싫어한다",
+      "level": "IL",
+      "use": "이유",
+      "examples": [
+        {
+          "en": "I don't like winter because it's too cold.",
+          "ko": "너무 추워서 겨울이 싫어요."
+        },
+        {
+          "en": "I don't like crowds because they make me tired.",
+          "ko": "피곤해서 사람 많은 곳이 싫어요."
+        },
+        {
+          "en": "I don't like spicy food because my stomach hurts.",
+          "ko": "배가 아파서 매운 음식이 싫어요."
+        }
+      ]
+    },
+    {
+      "id": "p019",
+      "pattern": "Well, let me think...",
+      "ko": "음, 생각해 볼게요...",
+      "level": "IL",
+      "use": "필러",
+      "examples": [
+        {
+          "en": "Well, let me think... my favorite place is the library.",
+          "ko": "음, 생각해보면... 제일 좋아하는 곳은 도서관이에요."
+        },
+        {
+          "en": "Well, let me think... it was about three years ago.",
+          "ko": "음, 생각해보니... 3년 전쯤이었어요."
+        },
+        {
+          "en": "Well, let me think... I'd say Italian food.",
+          "ko": "음... 이탈리아 음식이라고 할게요."
+        }
+      ]
+    },
+    {
+      "id": "p020",
+      "pattern": "That's a good question.",
+      "ko": "좋은 질문이네요.",
+      "level": "IL",
+      "use": "필러",
+      "examples": [
+        {
+          "en": "That's a good question. I've never thought about it.",
+          "ko": "좋은 질문이네요. 생각해본 적이 없어요."
+        },
+        {
+          "en": "That's a good question. Let me see.",
+          "ko": "좋은 질문이에요. 어디 보자."
+        },
+        {
+          "en": "That's a good question. Honestly, I'm not sure.",
+          "ko": "좋은 질문이에요. 솔직히 잘 모르겠어요."
+        }
+      ]
+    },
+    {
+      "id": "p021",
+      "pattern": "You know,",
+      "ko": "있잖아요, 그러니까",
+      "level": "IL",
+      "use": "필러",
+      "examples": [
+        {
+          "en": "You know, I'm not a morning person.",
+          "ko": "있잖아요, 저는 아침형 인간이 아니에요."
+        },
+        {
+          "en": "It was, you know, kind of weird.",
+          "ko": "그게, 좀 이상했어요."
+        },
+        {
+          "en": "You know, Seoul is very busy.",
+          "ko": "아시다시피 서울은 정말 바빠요."
+        }
+      ]
+    },
+    {
+      "id": "p022",
+      "pattern": "I mean,",
+      "ko": "내 말은",
+      "level": "IL",
+      "use": "필러/정정",
+      "examples": [
+        {
+          "en": "I like it. I mean, I love it.",
+          "ko": "좋아해요. 아니, 정말 사랑해요."
+        },
+        {
+          "en": "It's far. I mean, it's about an hour away.",
+          "ko": "멀어요. 그러니까 한 시간 거리예요."
+        },
+        {
+          "en": "I was nervous. I mean, really nervous.",
+          "ko": "긴장했어요. 정말 많이요."
+        }
+      ]
+    },
+    {
+      "id": "p023",
+      "pattern": "Could you tell me ~?",
+      "ko": "~를 알려주시겠어요?",
+      "level": "IL",
+      "use": "롤플레이 질문",
+      "examples": [
+        {
+          "en": "Could you tell me your opening hours?",
+          "ko": "영업 시간을 알려주시겠어요?"
+        },
+        {
+          "en": "Could you tell me how much it costs?",
+          "ko": "가격이 얼마인지 알려주시겠어요?"
+        },
+        {
+          "en": "Could you tell me where the station is?",
+          "ko": "역이 어디인지 알려주시겠어요?"
+        }
+      ]
+    },
+    {
+      "id": "p024",
+      "pattern": "Is there any ~?",
+      "ko": "~가 있나요?",
+      "level": "IL",
+      "use": "롤플레이 질문",
+      "examples": [
+        {
+          "en": "Is there any parking near here?",
+          "ko": "근처에 주차장이 있나요?"
+        },
+        {
+          "en": "Is there any discount for students?",
+          "ko": "학생 할인이 있나요?"
+        },
+        {
+          "en": "Is there any room available tonight?",
+          "ko": "오늘 밤 빈 방 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "p025",
+      "pattern": "How often do you ~?",
+      "ko": "얼마나 자주 ~하세요?",
+      "level": "IL",
+      "use": "롤플레이 질문",
+      "examples": [
+        {
+          "en": "How often do you go swimming?",
+          "ko": "수영 얼마나 자주 가세요?"
+        },
+        {
+          "en": "How often does the bus come?",
+          "ko": "버스가 얼마나 자주 와요?"
+        },
+        {
+          "en": "How often do you clean the room?",
+          "ko": "방 청소는 얼마나 자주 하세요?"
+        }
+      ]
+    },
+    {
+      "id": "p026",
+      "pattern": "Thank you for ~",
+      "ko": "~해줘서 고마워요",
+      "level": "IL",
+      "use": "마무리",
+      "examples": [
+        {
+          "en": "Thank you for your help.",
+          "ko": "도와주셔서 감사해요."
+        },
+        {
+          "en": "Thank you for listening.",
+          "ko": "들어주셔서 감사합니다."
+        },
+        {
+          "en": "Thank you for understanding.",
+          "ko": "이해해 주셔서 감사해요."
+        }
+      ]
+    },
+    {
+      "id": "p027",
+      "pattern": "That's about it.",
+      "ko": "그게 다예요.",
+      "level": "IL",
+      "use": "마무리",
+      "examples": [
+        {
+          "en": "That's about it for my routine.",
+          "ko": "제 루틴은 그게 다예요."
+        },
+        {
+          "en": "So, that's about it.",
+          "ko": "자, 그게 다예요."
+        },
+        {
+          "en": "That's about it, thanks.",
+          "ko": "그 정도예요, 감사합니다."
+        }
+      ]
+    },
+    {
+      "id": "p028",
+      "pattern": "I'm hooked on ~",
+      "ko": "~에 푹 빠졌다",
+      "level": "IM",
+      "use": "취미 소개",
+      "examples": [
+        {
+          "en": "I'm hooked on this new game.",
+          "ko": "이 새 게임에 푹 빠졌어요."
+        },
+        {
+          "en": "I'm hooked on true crime podcasts.",
+          "ko": "범죄 팟캐스트에 빠졌어요."
+        },
+        {
+          "en": "My kids are hooked on cartoons.",
+          "ko": "아이들이 만화에 빠졌어요."
+        }
+      ]
+    },
+    {
+      "id": "p029",
+      "pattern": "I make it a rule to ~",
+      "ko": "~하는 것을 원칙으로 한다",
+      "level": "IM",
+      "use": "루틴",
+      "examples": [
+        {
+          "en": "I make it a rule to exercise every morning.",
+          "ko": "매일 아침 운동하는 게 원칙이에요."
+        },
+        {
+          "en": "I make it a rule to read before bed.",
+          "ko": "자기 전 독서를 원칙으로 해요."
+        },
+        {
+          "en": "I make it a rule not to eat late.",
+          "ko": "늦게 먹지 않는 게 원칙이에요."
+        }
+      ]
+    },
+    {
+      "id": "p030",
+      "pattern": "Whenever I ~, I ~",
+      "ko": "~할 때마다 ~한다",
+      "level": "IM",
+      "use": "습관",
+      "examples": [
+        {
+          "en": "Whenever I'm stressed, I go for a walk.",
+          "ko": "스트레스 받을 때마다 산책해요."
+        },
+        {
+          "en": "Whenever I visit Busan, I eat seafood.",
+          "ko": "부산 갈 때마다 해산물 먹어요."
+        },
+        {
+          "en": "Whenever it rains, I stay home.",
+          "ko": "비 올 때마다 집에 있어요."
+        }
+      ]
+    },
+    {
+      "id": "p031",
+      "pattern": "What I like most about ~ is ~",
+      "ko": "~에서 가장 좋은 점은 ~이다",
+      "level": "IM",
+      "use": "묘사/이유",
+      "examples": [
+        {
+          "en": "What I like most about my room is the view.",
+          "ko": "내 방에서 제일 좋은 건 전망이에요."
+        },
+        {
+          "en": "What I like most about him is his humor.",
+          "ko": "그의 가장 좋은 점은 유머예요."
+        },
+        {
+          "en": "What I like most about the park is the quiet.",
+          "ko": "공원의 제일 좋은 점은 조용함이에요."
+        }
+      ]
+    },
+    {
+      "id": "p032",
+      "pattern": "The first thing you notice is ~",
+      "ko": "가장 먼저 눈에 띄는 것은 ~",
+      "level": "IM",
+      "use": "묘사",
+      "examples": [
+        {
+          "en": "The first thing you notice is the huge window.",
+          "ko": "가장 먼저 큰 창문이 눈에 띄어요."
+        },
+        {
+          "en": "The first thing you notice is the smell of coffee.",
+          "ko": "커피 향이 먼저 느껴져요."
+        },
+        {
+          "en": "The first thing you notice is how clean it is.",
+          "ko": "얼마나 깨끗한지가 먼저 보여요."
+        }
+      ]
+    },
+    {
+      "id": "p033",
+      "pattern": "It's surrounded by ~",
+      "ko": "~로 둘러싸여 있다",
+      "level": "IM",
+      "use": "묘사",
+      "examples": [
+        {
+          "en": "It's surrounded by mountains.",
+          "ko": "산으로 둘러싸여 있어요."
+        },
+        {
+          "en": "My house is surrounded by tall buildings.",
+          "ko": "집이 높은 건물들로 둘러싸여 있어요."
+        },
+        {
+          "en": "The lake is surrounded by trees.",
+          "ko": "호수가 나무로 둘러싸여 있어요."
+        }
+      ]
+    },
+    {
+      "id": "p034",
+      "pattern": "It's the kind of place where ~",
+      "ko": "~하는 그런 곳이다",
+      "level": "IM",
+      "use": "묘사",
+      "examples": [
+        {
+          "en": "It's the kind of place where you can relax.",
+          "ko": "쉴 수 있는 그런 곳이에요."
+        },
+        {
+          "en": "It's the kind of place where locals hang out.",
+          "ko": "현지인들이 어울리는 곳이에요."
+        },
+        {
+          "en": "It's the kind of place where time slows down.",
+          "ko": "시간이 느리게 가는 곳이에요."
+        }
+      ]
+    },
+    {
+      "id": "p035",
+      "pattern": "I tend to ~",
+      "ko": "~하는 경향이 있다",
+      "level": "IM",
+      "use": "습관",
+      "examples": [
+        {
+          "en": "I tend to stay up late on weekends.",
+          "ko": "주말엔 늦게 자는 편이에요."
+        },
+        {
+          "en": "I tend to buy too much.",
+          "ko": "너무 많이 사는 편이에요."
+        },
+        {
+          "en": "I tend to get nervous in interviews.",
+          "ko": "면접에서 긴장하는 편이에요."
+        }
+      ]
+    },
+    {
+      "id": "p036",
+      "pattern": "It all started when ~",
+      "ko": "모든 건 ~했을 때 시작됐다",
+      "level": "IM",
+      "use": "스토리텔링",
+      "examples": [
+        {
+          "en": "It all started when my friend invited me to a yoga class.",
+          "ko": "친구가 요가 수업에 초대하면서 시작됐어요."
+        },
+        {
+          "en": "It all started when I lost my phone.",
+          "ko": "휴대폰을 잃어버리면서 시작됐어요."
+        },
+        {
+          "en": "It all started when I moved to Seoul.",
+          "ko": "서울로 이사하면서 시작됐어요."
+        }
+      ]
+    },
+    {
+      "id": "p037",
+      "pattern": "All of a sudden, ~",
+      "ko": "갑자기 ~",
+      "level": "IM",
+      "use": "스토리텔링",
+      "examples": [
+        {
+          "en": "All of a sudden, the lights went out.",
+          "ko": "갑자기 불이 꺼졌어요."
+        },
+        {
+          "en": "All of a sudden, it started to rain.",
+          "ko": "갑자기 비가 오기 시작했어요."
+        },
+        {
+          "en": "All of a sudden, someone called my name.",
+          "ko": "갑자기 누가 내 이름을 불렀어요."
+        }
+      ]
+    },
+    {
+      "id": "p038",
+      "pattern": "Long story short, ~",
+      "ko": "간단히 말하면 ~",
+      "level": "IM",
+      "use": "스토리텔링",
+      "examples": [
+        {
+          "en": "Long story short, we missed the flight.",
+          "ko": "간단히 말해 비행기를 놓쳤어요."
+        },
+        {
+          "en": "Long story short, I got the job.",
+          "ko": "요약하면 취직했어요."
+        },
+        {
+          "en": "Long story short, it was a disaster.",
+          "ko": "짧게 말해 엉망이었어요."
+        }
+      ]
+    },
+    {
+      "id": "p039",
+      "pattern": "In the end, ~",
+      "ko": "결국 ~",
+      "level": "IM",
+      "use": "스토리텔링",
+      "examples": [
+        {
+          "en": "In the end, everything worked out.",
+          "ko": "결국 다 잘 됐어요."
+        },
+        {
+          "en": "In the end, we went home early.",
+          "ko": "결국 일찍 집에 갔어요."
+        },
+        {
+          "en": "In the end, I bought the blue one.",
+          "ko": "결국 파란 걸 샀어요."
+        }
+      ]
+    },
+    {
+      "id": "p040",
+      "pattern": "I'll never forget ~",
+      "ko": "~를 절대 잊지 못할 것이다",
+      "level": "IM",
+      "use": "과거 경험",
+      "examples": [
+        {
+          "en": "I'll never forget my first trip abroad.",
+          "ko": "첫 해외여행을 절대 못 잊을 거예요."
+        },
+        {
+          "en": "I'll never forget the look on her face.",
+          "ko": "그녀의 표정을 잊지 못해요."
+        },
+        {
+          "en": "I'll never forget that day.",
+          "ko": "그날을 절대 못 잊어요."
+        }
+      ]
+    },
+    {
+      "id": "p041",
+      "pattern": "I was about to ~ when ~",
+      "ko": "~하려던 참에 ~했다",
+      "level": "IM",
+      "use": "스토리텔링",
+      "examples": [
+        {
+          "en": "I was about to leave when the phone rang.",
+          "ko": "나가려던 참에 전화가 울렸어요."
+        },
+        {
+          "en": "I was about to sleep when I heard a noise.",
+          "ko": "자려는데 소리가 들렸어요."
+        },
+        {
+          "en": "I was about to pay when I lost my card.",
+          "ko": "계산하려는데 카드가 없었어요."
+        }
+      ]
+    },
+    {
+      "id": "p042",
+      "pattern": "Luckily, ~ / Unfortunately, ~",
+      "ko": "다행히 ~ / 불행히 ~",
+      "level": "IM",
+      "use": "스토리텔링",
+      "examples": [
+        {
+          "en": "Luckily, nobody got hurt.",
+          "ko": "다행히 아무도 안 다쳤어요."
+        },
+        {
+          "en": "Unfortunately, the shop was closed.",
+          "ko": "안타깝게도 가게가 닫혀 있었어요."
+        },
+        {
+          "en": "Luckily, I had an umbrella.",
+          "ko": "다행히 우산이 있었어요."
+        }
+      ]
+    },
+    {
+      "id": "p043",
+      "pattern": "Compared to ~, ~",
+      "ko": "~에 비해 ~",
+      "level": "IM",
+      "use": "비교",
+      "examples": [
+        {
+          "en": "Compared to Seoul, my hometown is quiet.",
+          "ko": "서울에 비해 고향은 조용해요."
+        },
+        {
+          "en": "Compared to last year, prices went up.",
+          "ko": "작년에 비해 가격이 올랐어요."
+        },
+        {
+          "en": "Compared to buses, the subway is faster.",
+          "ko": "버스보다 지하철이 빨라요."
+        }
+      ]
+    },
+    {
+      "id": "p044",
+      "pattern": "~ is much more ~ than ~",
+      "ko": "~가 ~보다 훨씬 더 ~하다",
+      "level": "IM",
+      "use": "비교",
+      "examples": [
+        {
+          "en": "Living alone is much more comfortable than I thought.",
+          "ko": "혼자 사는 게 생각보다 훨씬 편해요."
+        },
+        {
+          "en": "This phone is much more expensive than mine.",
+          "ko": "이 폰이 내 것보다 훨씬 비싸요."
+        },
+        {
+          "en": "Hiking is much more fun than running.",
+          "ko": "등산이 달리기보다 훨씬 재밌어요."
+        }
+      ]
+    },
+    {
+      "id": "p045",
+      "pattern": "Back in the day, ~ but these days, ~",
+      "ko": "예전엔 ~ 요즘은 ~",
+      "level": "IM",
+      "use": "비교/변화",
+      "examples": [
+        {
+          "en": "Back in the day, we used maps, but these days, we use apps.",
+          "ko": "예전엔 지도, 요즘은 앱을 써요."
+        },
+        {
+          "en": "Back in the day, people wrote letters, but these days, they text.",
+          "ko": "예전엔 편지, 요즘은 문자해요."
+        },
+        {
+          "en": "Back in the day, cafes were rare, but these days, they're everywhere.",
+          "ko": "예전엔 카페가 드물었지만 지금은 어디나 있어요."
+        }
+      ]
+    },
+    {
+      "id": "p046",
+      "pattern": "The biggest difference is ~",
+      "ko": "가장 큰 차이는 ~",
+      "level": "IM",
+      "use": "비교",
+      "examples": [
+        {
+          "en": "The biggest difference is the price.",
+          "ko": "가장 큰 차이는 가격이에요."
+        },
+        {
+          "en": "The biggest difference is the size of the rooms.",
+          "ko": "가장 큰 차이는 방 크기예요."
+        },
+        {
+          "en": "The biggest difference is how people communicate.",
+          "ko": "가장 큰 차이는 소통 방식이에요."
+        }
+      ]
+    },
+    {
+      "id": "p047",
+      "pattern": "In my opinion, ~",
+      "ko": "내 생각에는 ~",
+      "level": "IM",
+      "use": "의견",
+      "examples": [
+        {
+          "en": "In my opinion, health is the most important thing.",
+          "ko": "제 생각에 건강이 가장 중요해요."
+        },
+        {
+          "en": "In my opinion, the movie was overrated.",
+          "ko": "제 생각엔 그 영화는 과대평가됐어요."
+        },
+        {
+          "en": "In my opinion, we should recycle more.",
+          "ko": "제 생각엔 재활용을 더 해야 해요."
+        }
+      ]
+    },
+    {
+      "id": "p048",
+      "pattern": "Personally, I think ~",
+      "ko": "개인적으로 ~라고 생각한다",
+      "level": "IM",
+      "use": "의견",
+      "examples": [
+        {
+          "en": "Personally, I think working from home is better.",
+          "ko": "개인적으로 재택근무가 더 좋다고 봐요."
+        },
+        {
+          "en": "Personally, I think it's too expensive.",
+          "ko": "개인적으로 너무 비싸다고 생각해요."
+        },
+        {
+          "en": "Personally, I think summer is the best season.",
+          "ko": "개인적으로 여름이 최고예요."
+        }
+      ]
+    },
+    {
+      "id": "p049",
+      "pattern": "To be honest, ~",
+      "ko": "솔직히 말하면 ~",
+      "level": "IM",
+      "use": "의견/필러",
+      "examples": [
+        {
+          "en": "To be honest, I'm not a big fan of sports.",
+          "ko": "솔직히 스포츠를 그리 좋아하지 않아요."
+        },
+        {
+          "en": "To be honest, I forgot about it.",
+          "ko": "솔직히 잊어버렸어요."
+        },
+        {
+          "en": "To be honest, it was better than I expected.",
+          "ko": "솔직히 기대보다 좋았어요."
+        }
+      ]
+    },
+    {
+      "id": "p050",
+      "pattern": "You know what?",
+      "ko": "그거 알아요?",
+      "level": "IM",
+      "use": "필러",
+      "examples": [
+        {
+          "en": "You know what? I actually enjoyed it.",
+          "ko": "그거 알아요? 사실 즐거웠어요."
+        },
+        {
+          "en": "You know what? I've never been there.",
+          "ko": "있잖아요, 거기 한 번도 안 가봤어요."
+        },
+        {
+          "en": "You know what? That reminds me of something.",
+          "ko": "그러고 보니 생각나는 게 있어요."
+        }
+      ]
+    },
+    {
+      "id": "p051",
+      "pattern": "How can I put it?",
+      "ko": "뭐라고 해야 할까요?",
+      "level": "IM",
+      "use": "필러",
+      "examples": [
+        {
+          "en": "How can I put it? It was kind of unique.",
+          "ko": "뭐랄까? 좀 독특했어요."
+        },
+        {
+          "en": "It's, how can I put it, very cozy.",
+          "ko": "그게, 뭐랄까, 아늑해요."
+        },
+        {
+          "en": "How can I put it? He's hard to describe.",
+          "ko": "뭐라 해야 할지, 설명하기 어려운 사람이에요."
+        }
+      ]
+    },
+    {
+      "id": "p052",
+      "pattern": "I was wondering if ~",
+      "ko": "~인지 궁금해서요 (정중한 질문)",
+      "level": "IM",
+      "use": "롤플레이 질문",
+      "examples": [
+        {
+          "en": "I was wondering if you have any rooms available.",
+          "ko": "빈 방이 있는지 궁금해서요."
+        },
+        {
+          "en": "I was wondering if I could change my reservation.",
+          "ko": "예약을 바꿀 수 있을까 해서요."
+        },
+        {
+          "en": "I was wondering if you deliver.",
+          "ko": "배달 되는지 궁금해서요."
+        }
+      ]
+    },
+    {
+      "id": "p053",
+      "pattern": "Do you happen to know ~?",
+      "ko": "혹시 ~ 아세요?",
+      "level": "IM",
+      "use": "롤플레이 질문",
+      "examples": [
+        {
+          "en": "Do you happen to know where the restroom is?",
+          "ko": "혹시 화장실이 어딘지 아세요?"
+        },
+        {
+          "en": "Do you happen to know her number?",
+          "ko": "혹시 그녀 번호 아세요?"
+        },
+        {
+          "en": "Do you happen to know when it closes?",
+          "ko": "혹시 언제 닫는지 아세요?"
+        }
+      ]
+    },
+    {
+      "id": "p054",
+      "pattern": "Would it be possible to ~?",
+      "ko": "~하는 게 가능할까요?",
+      "level": "IM",
+      "use": "롤플레이 문제해결",
+      "examples": [
+        {
+          "en": "Would it be possible to get a refund?",
+          "ko": "환불 가능할까요?"
+        },
+        {
+          "en": "Would it be possible to move the meeting?",
+          "ko": "회의를 옮길 수 있을까요?"
+        },
+        {
+          "en": "Would it be possible to check in early?",
+          "ko": "일찍 체크인할 수 있을까요?"
+        }
+      ]
+    },
+    {
+      "id": "p055",
+      "pattern": "I'm afraid ~",
+      "ko": "유감이지만 ~",
+      "level": "IM",
+      "use": "롤플레이 문제해결",
+      "examples": [
+        {
+          "en": "I'm afraid I can't make it tonight.",
+          "ko": "유감이지만 오늘 밤 못 가요."
+        },
+        {
+          "en": "I'm afraid there's a problem with my order.",
+          "ko": "죄송하지만 주문에 문제가 있어요."
+        },
+        {
+          "en": "I'm afraid I lost the ticket.",
+          "ko": "죄송하지만 표를 잃어버렸어요."
+        }
+      ]
+    },
+    {
+      "id": "p056",
+      "pattern": "It turns out ~",
+      "ko": "알고 보니 ~",
+      "level": "IM",
+      "use": "롤플레이 문제해결",
+      "examples": [
+        {
+          "en": "It turns out the item is out of stock.",
+          "ko": "알고 보니 품절이에요."
+        },
+        {
+          "en": "It turns out I booked the wrong date.",
+          "ko": "알고 보니 날짜를 잘못 예약했어요."
+        },
+        {
+          "en": "It turns out he was right.",
+          "ko": "알고 보니 그가 맞았어요."
+        }
+      ]
+    },
+    {
+      "id": "p057",
+      "pattern": "Instead, how about ~?",
+      "ko": "대신 ~는 어때요?",
+      "level": "IM",
+      "use": "롤플레이 대안",
+      "examples": [
+        {
+          "en": "Instead, how about meeting on Sunday?",
+          "ko": "대신 일요일에 만나는 건 어때요?"
+        },
+        {
+          "en": "Instead, how about a different color?",
+          "ko": "대신 다른 색은 어때요?"
+        },
+        {
+          "en": "Instead, how about we order pizza?",
+          "ko": "대신 피자 시키는 건 어때?"
+        }
+      ]
+    },
+    {
+      "id": "p058",
+      "pattern": "I'm sorry for the inconvenience.",
+      "ko": "불편을 드려 죄송합니다.",
+      "level": "IM",
+      "use": "롤플레이 사과",
+      "examples": [
+        {
+          "en": "I'm sorry for the inconvenience. I'll fix it soon.",
+          "ko": "불편 드려 죄송해요. 곧 고칠게요."
+        },
+        {
+          "en": "I'm really sorry for the inconvenience this caused.",
+          "ko": "이로 인한 불편 정말 죄송해요."
+        },
+        {
+          "en": "Again, I'm sorry for the inconvenience.",
+          "ko": "다시 한번 불편 드려 죄송합니다."
+        }
+      ]
+    },
+    {
+      "id": "p059",
+      "pattern": "So, that's why ~",
+      "ko": "그래서 그게 ~한 이유다",
+      "level": "IM",
+      "use": "마무리",
+      "examples": [
+        {
+          "en": "So, that's why I love this place.",
+          "ko": "그래서 이곳을 좋아해요."
+        },
+        {
+          "en": "So, that's why I was late.",
+          "ko": "그래서 늦었던 거예요."
+        },
+        {
+          "en": "So, that's why I started cooking.",
+          "ko": "그래서 요리를 시작했어요."
+        }
+      ]
+    },
+    {
+      "id": "p060",
+      "pattern": "Anyway, that's ~",
+      "ko": "아무튼 그게 ~예요",
+      "level": "IM",
+      "use": "마무리",
+      "examples": [
+        {
+          "en": "Anyway, that's my story.",
+          "ko": "아무튼 그게 제 이야기예요."
+        },
+        {
+          "en": "Anyway, that's how it happened.",
+          "ko": "아무튼 그렇게 된 거예요."
+        },
+        {
+          "en": "Anyway, that's what I usually do.",
+          "ko": "아무튼 그게 제가 보통 하는 거예요."
+        }
+      ]
+    },
+    {
+      "id": "p061",
+      "pattern": "I'm a big fan of ~",
+      "ko": "~의 열렬한 팬이다",
+      "level": "IM",
+      "use": "선호",
+      "examples": [
+        {
+          "en": "I'm a big fan of jazz.",
+          "ko": "재즈를 정말 좋아해요."
+        },
+        {
+          "en": "I'm not a big fan of horror movies.",
+          "ko": "공포 영화는 별로예요."
+        },
+        {
+          "en": "I'm a big fan of street food.",
+          "ko": "길거리 음식을 정말 좋아해요."
+        }
+      ]
+    },
+    {
+      "id": "p062",
+      "pattern": "It depends on ~",
+      "ko": "~에 따라 다르다",
+      "level": "IM",
+      "use": "의견",
+      "examples": [
+        {
+          "en": "It depends on the weather.",
+          "ko": "날씨에 따라 달라요."
+        },
+        {
+          "en": "It depends on my mood.",
+          "ko": "기분에 따라 달라요."
+        },
+        {
+          "en": "It depends on how busy I am.",
+          "ko": "얼마나 바쁜지에 따라 달라요."
+        }
+      ]
+    },
+    {
+      "id": "p063",
+      "pattern": "If I had more time, I would ~",
+      "ko": "시간이 더 있다면 ~할 텐데",
+      "level": "IM",
+      "use": "가정",
+      "examples": [
+        {
+          "en": "If I had more time, I would travel more.",
+          "ko": "시간이 더 있으면 여행을 더 할 거예요."
+        },
+        {
+          "en": "If I had more time, I would learn piano.",
+          "ko": "시간이 더 있으면 피아노를 배울 텐데."
+        },
+        {
+          "en": "If I had more time, I would sleep more.",
+          "ko": "시간이 더 있으면 더 잘 거예요."
+        }
+      ]
+    },
+    {
+      "id": "p064",
+      "pattern": "I'm planning to ~",
+      "ko": "~할 계획이다",
+      "level": "IM",
+      "use": "미래",
+      "examples": [
+        {
+          "en": "I'm planning to move next year.",
+          "ko": "내년에 이사할 계획이에요."
+        },
+        {
+          "en": "I'm planning to take a cooking class.",
+          "ko": "요리 수업을 들을 계획이에요."
+        },
+        {
+          "en": "I'm planning to visit my grandma.",
+          "ko": "할머니 댁에 갈 계획이에요."
+        }
+      ]
+    },
+    {
+      "id": "p065",
+      "pattern": "I've been ~ing for ~",
+      "ko": "~동안 ~해오고 있다",
+      "level": "IM",
+      "use": "경험/기간",
+      "examples": [
+        {
+          "en": "I've been learning English for three years.",
+          "ko": "3년째 영어를 배우고 있어요."
+        },
+        {
+          "en": "I've been living here for a decade.",
+          "ko": "여기 10년째 살고 있어요."
+        },
+        {
+          "en": "I've been working out for six months.",
+          "ko": "6개월째 운동하고 있어요."
+        }
+      ]
+    },
+    {
+      "id": "p066",
+      "pattern": "I've never ~ before",
+      "ko": "전에 ~해본 적이 없다",
+      "level": "IM",
+      "use": "경험",
+      "examples": [
+        {
+          "en": "I've never tried scuba diving before.",
+          "ko": "스쿠버다이빙 해본 적 없어요."
+        },
+        {
+          "en": "I've never been to a festival before.",
+          "ko": "축제에 가본 적 없어요."
+        },
+        {
+          "en": "I've never seen snow like that before.",
+          "ko": "그런 눈은 처음 봤어요."
+        }
+      ]
+    },
+    {
+      "id": "p067",
+      "pattern": "It's worth ~ing",
+      "ko": "~할 가치가 있다",
+      "level": "IM",
+      "use": "추천",
+      "examples": [
+        {
+          "en": "It's worth visiting at least once.",
+          "ko": "한 번은 가볼 만해요."
+        },
+        {
+          "en": "It's worth waiting in line.",
+          "ko": "줄 설 만해요."
+        },
+        {
+          "en": "The book is worth reading.",
+          "ko": "그 책은 읽을 가치가 있어요."
+        }
+      ]
+    },
+    {
+      "id": "p068",
+      "pattern": "Speaking of ~,",
+      "ko": "~ 얘기가 나와서 말인데",
+      "level": "IH",
+      "use": "화제 전환",
+      "examples": [
+        {
+          "en": "Speaking of food, I tried a new restaurant.",
+          "ko": "음식 얘기 나와서 말인데 새 식당에 가봤어요."
+        },
+        {
+          "en": "Speaking of travel, I'm going to Vietnam.",
+          "ko": "여행 얘기가 나와서, 베트남 가요."
+        },
+        {
+          "en": "Speaking of which, did I tell you?",
+          "ko": "그 얘기 나온 김에, 내가 말했나?"
+        }
+      ]
+    },
+    {
+      "id": "p069",
+      "pattern": "Come to think of it,",
+      "ko": "생각해보니",
+      "level": "IH",
+      "use": "필러",
+      "examples": [
+        {
+          "en": "Come to think of it, I haven't been there in years.",
+          "ko": "생각해보니 몇 년째 안 가봤네요."
+        },
+        {
+          "en": "Come to think of it, she was right.",
+          "ko": "생각해보니 그녀가 맞았어요."
+        },
+        {
+          "en": "Come to think of it, it was quite funny.",
+          "ko": "생각해보니 꽤 웃겼어요."
+        }
+      ]
+    },
+    {
+      "id": "p070",
+      "pattern": "As far as I know,",
+      "ko": "내가 알기로는",
+      "level": "IH",
+      "use": "의견",
+      "examples": [
+        {
+          "en": "As far as I know, it's free.",
+          "ko": "제가 알기로는 무료예요."
+        },
+        {
+          "en": "As far as I know, the store opens at ten.",
+          "ko": "알기로는 10시에 열어요."
+        },
+        {
+          "en": "As far as I know, nobody lives there.",
+          "ko": "제가 알기로 거기엔 아무도 안 살아요."
+        }
+      ]
+    },
+    {
+      "id": "p071",
+      "pattern": "I'd say ~",
+      "ko": "~라고 할 수 있겠다",
+      "level": "IH",
+      "use": "의견",
+      "examples": [
+        {
+          "en": "I'd say it's the best cafe in town.",
+          "ko": "동네 최고의 카페라고 할게요."
+        },
+        {
+          "en": "I'd say about fifty people came.",
+          "ko": "50명쯤 왔다고 할 수 있어요."
+        },
+        {
+          "en": "I'd say I'm an introvert.",
+          "ko": "저는 내향적이라고 할 수 있어요."
+        }
+      ]
+    },
+    {
+      "id": "p072",
+      "pattern": "It's not that ~, it's just that ~",
+      "ko": "~한 건 아니고 그냥 ~하다",
+      "level": "IH",
+      "use": "의견/뉘앙스",
+      "examples": [
+        {
+          "en": "It's not that I hate it, it's just that it's too loud.",
+          "ko": "싫은 게 아니라 그냥 너무 시끄러워요."
+        },
+        {
+          "en": "It's not that I'm lazy, it's just that I'm tired.",
+          "ko": "게으른 게 아니라 피곤해서예요."
+        },
+        {
+          "en": "It's not that it's bad, it's just that it's pricey.",
+          "ko": "나쁜 게 아니라 비싸서요."
+        }
+      ]
+    },
+    {
+      "id": "p073",
+      "pattern": "What really stood out was ~",
+      "ko": "정말 인상 깊었던 것은 ~",
+      "level": "IH",
+      "use": "묘사/경험",
+      "examples": [
+        {
+          "en": "What really stood out was the friendly staff.",
+          "ko": "정말 인상적이었던 건 친절한 직원이었어요."
+        },
+        {
+          "en": "What really stood out was the view from the top.",
+          "ko": "정상 전망이 정말 인상적이었어요."
+        },
+        {
+          "en": "What really stood out was how clean the streets were.",
+          "ko": "거리가 깨끗한 게 눈에 띄었어요."
+        }
+      ]
+    },
+    {
+      "id": "p074",
+      "pattern": "I couldn't believe ~",
+      "ko": "~가 믿기지 않았다",
+      "level": "IH",
+      "use": "스토리텔링",
+      "examples": [
+        {
+          "en": "I couldn't believe how fast it happened.",
+          "ko": "그렇게 빨리 일어난 게 믿기지 않았어요."
+        },
+        {
+          "en": "I couldn't believe my eyes.",
+          "ko": "내 눈을 믿을 수 없었어요."
+        },
+        {
+          "en": "I couldn't believe the price.",
+          "ko": "가격이 믿기지 않았어요."
+        }
+      ]
+    },
+    {
+      "id": "p075",
+      "pattern": "Looking back, ~",
+      "ko": "돌이켜보면 ~",
+      "level": "IH",
+      "use": "스토리텔링",
+      "examples": [
+        {
+          "en": "Looking back, it was a great lesson.",
+          "ko": "돌이켜보면 좋은 교훈이었어요."
+        },
+        {
+          "en": "Looking back, I should have studied harder.",
+          "ko": "돌이켜보면 더 열심히 공부했어야 했어요."
+        },
+        {
+          "en": "Looking back, those were the best days.",
+          "ko": "돌이켜보면 그때가 최고였어요."
+        }
+      ]
+    },
+    {
+      "id": "p076",
+      "pattern": "I should have ~",
+      "ko": "~했어야 했는데",
+      "level": "IH",
+      "use": "후회",
+      "examples": [
+        {
+          "en": "I should have brought a jacket.",
+          "ko": "재킷을 가져왔어야 했어요."
+        },
+        {
+          "en": "I should have called her earlier.",
+          "ko": "더 일찍 전화했어야 했어요."
+        },
+        {
+          "en": "I should have checked the schedule.",
+          "ko": "일정을 확인했어야 했는데."
+        }
+      ]
+    },
+    {
+      "id": "p077",
+      "pattern": "Out of nowhere, ~",
+      "ko": "난데없이 ~",
+      "level": "IH",
+      "use": "스토리텔링",
+      "examples": [
+        {
+          "en": "Out of nowhere, a dog ran into the road.",
+          "ko": "난데없이 개가 도로로 뛰어들었어요."
+        },
+        {
+          "en": "Out of nowhere, my boss called me.",
+          "ko": "갑자기 상사가 전화했어요."
+        },
+        {
+          "en": "Out of nowhere, the car broke down.",
+          "ko": "느닷없이 차가 고장났어요."
+        }
+      ]
+    },
+    {
+      "id": "p078",
+      "pattern": "To make matters worse, ~",
+      "ko": "설상가상으로 ~",
+      "level": "IH",
+      "use": "스토리텔링",
+      "examples": [
+        {
+          "en": "To make matters worse, my phone died.",
+          "ko": "설상가상으로 폰이 꺼졌어요."
+        },
+        {
+          "en": "To make matters worse, it started snowing.",
+          "ko": "설상가상으로 눈이 오기 시작했어요."
+        },
+        {
+          "en": "To make matters worse, I had no cash.",
+          "ko": "게다가 현금도 없었어요."
+        }
+      ]
+    },
+    {
+      "id": "p079",
+      "pattern": "I had no choice but to ~",
+      "ko": "~할 수밖에 없었다",
+      "level": "IH",
+      "use": "문제해결 경험",
+      "examples": [
+        {
+          "en": "I had no choice but to walk home.",
+          "ko": "걸어서 집에 갈 수밖에 없었어요."
+        },
+        {
+          "en": "I had no choice but to cancel the trip.",
+          "ko": "여행을 취소할 수밖에 없었어요."
+        },
+        {
+          "en": "I had no choice but to wait.",
+          "ko": "기다릴 수밖에 없었어요."
+        }
+      ]
+    },
+    {
+      "id": "p080",
+      "pattern": "Something similar happened to me ~",
+      "ko": "나에게도 비슷한 일이 ~ 있었다",
+      "level": "IH",
+      "use": "롤플레이 관련경험",
+      "examples": [
+        {
+          "en": "Something similar happened to me last year.",
+          "ko": "작년에 저도 비슷한 일이 있었어요."
+        },
+        {
+          "en": "Something similar happened to me at a hotel.",
+          "ko": "호텔에서 비슷한 일이 있었어요."
+        },
+        {
+          "en": "Actually, something similar happened to me recently.",
+          "ko": "사실 최근에 비슷한 일이 있었어요."
+        }
+      ]
+    },
+    {
+      "id": "p081",
+      "pattern": "Since then, ~",
+      "ko": "그 이후로 ~",
+      "level": "IH",
+      "use": "경험/결과",
+      "examples": [
+        {
+          "en": "Since then, I always double-check.",
+          "ko": "그 이후로 항상 재확인해요."
+        },
+        {
+          "en": "Since then, we've been best friends.",
+          "ko": "그 후로 절친이 됐어요."
+        },
+        {
+          "en": "Since then, I've avoided that place.",
+          "ko": "그 후로 그곳을 피해요."
+        }
+      ]
+    },
+    {
+      "id": "p082",
+      "pattern": "On the other hand, ~",
+      "ko": "반면에 ~",
+      "level": "IH",
+      "use": "비교",
+      "examples": [
+        {
+          "en": "On the other hand, it's very expensive.",
+          "ko": "반면에 매우 비싸요."
+        },
+        {
+          "en": "On the other hand, living in the country is quiet.",
+          "ko": "반면 시골 생활은 조용해요."
+        },
+        {
+          "en": "On the other hand, some people disagree.",
+          "ko": "반면 동의하지 않는 사람도 있어요."
+        }
+      ]
+    },
+    {
+      "id": "p083",
+      "pattern": "Whereas ~, ~",
+      "ko": "~인 반면 ~",
+      "level": "IH",
+      "use": "비교",
+      "examples": [
+        {
+          "en": "Whereas my brother loves sports, I prefer books.",
+          "ko": "동생은 운동을 좋아하는 반면 저는 책이 좋아요."
+        },
+        {
+          "en": "Whereas cities are busy, villages are calm.",
+          "ko": "도시는 바쁜 반면 마을은 조용해요."
+        },
+        {
+          "en": "Whereas in the past we had cash, now we use cards.",
+          "ko": "예전엔 현금, 지금은 카드를 써요."
+        }
+      ]
+    },
+    {
+      "id": "p084",
+      "pattern": "It's not as ~ as it used to be",
+      "ko": "예전만큼 ~하지 않다",
+      "level": "IH",
+      "use": "변화",
+      "examples": [
+        {
+          "en": "It's not as cheap as it used to be.",
+          "ko": "예전만큼 싸지 않아요."
+        },
+        {
+          "en": "The neighborhood is not as quiet as it used to be.",
+          "ko": "동네가 예전만큼 조용하지 않아요."
+        },
+        {
+          "en": "I'm not as active as I used to be.",
+          "ko": "예전만큼 활동적이지 않아요."
+        }
+      ]
+    },
+    {
+      "id": "p085",
+      "pattern": "One of the main reasons is ~",
+      "ko": "주된 이유 중 하나는 ~",
+      "level": "IH",
+      "use": "이유",
+      "examples": [
+        {
+          "en": "One of the main reasons is technology.",
+          "ko": "주된 이유 중 하나는 기술이에요."
+        },
+        {
+          "en": "One of the main reasons is the cost of living.",
+          "ko": "주요 이유 중 하나는 생활비예요."
+        },
+        {
+          "en": "One of the main reasons is that people are busier.",
+          "ko": "주된 이유는 사람들이 더 바빠서예요."
+        }
+      ]
+    },
+    {
+      "id": "p086",
+      "pattern": "If I were you, I would ~",
+      "ko": "내가 너라면 ~할 텐데",
+      "level": "IH",
+      "use": "가정/조언",
+      "examples": [
+        {
+          "en": "If I were you, I would take the job.",
+          "ko": "나라면 그 일을 맡겠어요."
+        },
+        {
+          "en": "If I were you, I would apologize.",
+          "ko": "나라면 사과하겠어요."
+        },
+        {
+          "en": "If I were you, I would wait a little.",
+          "ko": "나라면 좀 기다리겠어요."
+        }
+      ]
+    },
+    {
+      "id": "p087",
+      "pattern": "If I hadn't ~, I would have ~",
+      "ko": "~하지 않았다면 ~했을 것이다",
+      "level": "IH",
+      "use": "가정(과거)",
+      "examples": [
+        {
+          "en": "If I hadn't missed the bus, I would have been on time.",
+          "ko": "버스를 놓치지 않았으면 제시간에 왔을 거예요."
+        },
+        {
+          "en": "If I hadn't gone, I would have regretted it.",
+          "ko": "안 갔으면 후회했을 거예요."
+        },
+        {
+          "en": "If I hadn't met her, I wouldn't have moved here.",
+          "ko": "그녀를 안 만났다면 여기 이사 안 왔을 거예요."
+        }
+      ]
+    },
+    {
+      "id": "p088",
+      "pattern": "I'd rather ~ than ~",
+      "ko": "~보다 차라리 ~하겠다",
+      "level": "IH",
+      "use": "선호",
+      "examples": [
+        {
+          "en": "I'd rather stay home than go out tonight.",
+          "ko": "오늘 밤엔 나가느니 집에 있을래요."
+        },
+        {
+          "en": "I'd rather walk than take a taxi.",
+          "ko": "택시보다 걷는 게 낫겠어요."
+        },
+        {
+          "en": "I'd rather cook than eat out.",
+          "ko": "외식보다 요리가 좋아요."
+        }
+      ]
+    },
+    {
+      "id": "p089",
+      "pattern": "If that doesn't work, ~",
+      "ko": "그게 안 된다면 ~",
+      "level": "IH",
+      "use": "롤플레이 대안",
+      "examples": [
+        {
+          "en": "If that doesn't work, could I get a refund?",
+          "ko": "그게 안 되면 환불받을 수 있을까요?"
+        },
+        {
+          "en": "If that doesn't work, I can come tomorrow.",
+          "ko": "안 되면 내일 올게요."
+        },
+        {
+          "en": "If that doesn't work, let's try another option.",
+          "ko": "안 되면 다른 방법을 해봐요."
+        }
+      ]
+    },
+    {
+      "id": "p090",
+      "pattern": "Would you mind if ~?",
+      "ko": "~해도 괜찮을까요?",
+      "level": "IH",
+      "use": "롤플레이 질문",
+      "examples": [
+        {
+          "en": "Would you mind if I paid by card?",
+          "ko": "카드로 계산해도 될까요?"
+        },
+        {
+          "en": "Would you mind if we moved the date?",
+          "ko": "날짜를 옮겨도 괜찮을까요?"
+        },
+        {
+          "en": "Would you mind if I opened the window?",
+          "ko": "창문을 열어도 될까요?"
+        }
+      ]
+    },
+    {
+      "id": "p091",
+      "pattern": "Just to make sure, ~",
+      "ko": "확실히 하기 위해 ~",
+      "level": "IH",
+      "use": "롤플레이 확인",
+      "examples": [
+        {
+          "en": "Just to make sure, is breakfast included?",
+          "ko": "확인차, 아침 포함인가요?"
+        },
+        {
+          "en": "Just to make sure, the meeting is at three, right?",
+          "ko": "확인하자면 회의가 3시 맞죠?"
+        },
+        {
+          "en": "Just to make sure, can I cancel for free?",
+          "ko": "확실히 하려고요, 무료 취소 되나요?"
+        }
+      ]
+    },
+    {
+      "id": "p092",
+      "pattern": "The thing is, ~",
+      "ko": "문제는 ~",
+      "level": "IH",
+      "use": "롤플레이 문제해결",
+      "examples": [
+        {
+          "en": "The thing is, I already paid for it.",
+          "ko": "문제는 이미 돈을 냈다는 거예요."
+        },
+        {
+          "en": "The thing is, I have to work that day.",
+          "ko": "사실 그날 일해야 해요."
+        },
+        {
+          "en": "The thing is, it doesn't fit.",
+          "ko": "문제는 사이즈가 안 맞아요."
+        }
+      ]
+    },
+    {
+      "id": "p093",
+      "pattern": "All in all, ~",
+      "ko": "대체로, 결론적으로 ~",
+      "level": "IH",
+      "use": "마무리",
+      "examples": [
+        {
+          "en": "All in all, it was a great experience.",
+          "ko": "전체적으로 좋은 경험이었어요."
+        },
+        {
+          "en": "All in all, I'm happy with my choice.",
+          "ko": "결론적으로 선택에 만족해요."
+        },
+        {
+          "en": "All in all, it's a nice place to live.",
+          "ko": "대체로 살기 좋은 곳이에요."
+        }
+      ]
+    },
+    {
+      "id": "p094",
+      "pattern": "That's pretty much ~",
+      "ko": "그게 대략 ~예요",
+      "level": "IH",
+      "use": "마무리",
+      "examples": [
+        {
+          "en": "That's pretty much everything.",
+          "ko": "그게 거의 전부예요."
+        },
+        {
+          "en": "That's pretty much how I spend my weekends.",
+          "ko": "주말은 대략 그렇게 보내요."
+        },
+        {
+          "en": "That's pretty much it.",
+          "ko": "그 정도예요."
+        }
+      ]
+    },
+    {
+      "id": "p095",
+      "pattern": "It goes without saying that ~",
+      "ko": "~는 말할 필요도 없다",
+      "level": "AL",
+      "use": "의견 강조",
+      "examples": [
+        {
+          "en": "It goes without saying that health comes first.",
+          "ko": "건강이 우선인 건 말할 필요도 없죠."
+        },
+        {
+          "en": "It goes without saying that safety matters.",
+          "ko": "안전이 중요한 건 당연해요."
+        },
+        {
+          "en": "It goes without saying that I was thrilled.",
+          "ko": "제가 신났던 건 말할 것도 없죠."
+        }
+      ]
+    },
+    {
+      "id": "p096",
+      "pattern": "I can't help but ~",
+      "ko": "~하지 않을 수 없다",
+      "level": "AL",
+      "use": "감정",
+      "examples": [
+        {
+          "en": "I can't help but smile when I see it.",
+          "ko": "그걸 보면 웃지 않을 수 없어요."
+        },
+        {
+          "en": "I can't help but worry about the future.",
+          "ko": "미래를 걱정하지 않을 수 없어요."
+        },
+        {
+          "en": "I couldn't help but laugh.",
+          "ko": "웃음을 참을 수 없었어요."
+        }
+      ]
+    },
+    {
+      "id": "p097",
+      "pattern": "What I'm trying to say is ~",
+      "ko": "내가 말하려는 건 ~",
+      "level": "AL",
+      "use": "필러/정리",
+      "examples": [
+        {
+          "en": "What I'm trying to say is that balance is key.",
+          "ko": "제 말은 균형이 핵심이라는 거예요."
+        },
+        {
+          "en": "What I'm trying to say is it's not that simple.",
+          "ko": "그렇게 간단하지 않다는 거예요."
+        },
+        {
+          "en": "What I'm trying to say is we need a change.",
+          "ko": "변화가 필요하다는 말이에요."
+        }
+      ]
+    },
+    {
+      "id": "p098",
+      "pattern": "There's a growing concern about ~",
+      "ko": "~에 대한 우려가 커지고 있다",
+      "level": "AL",
+      "use": "사회이슈",
+      "examples": [
+        {
+          "en": "There's a growing concern about privacy online.",
+          "ko": "온라인 사생활에 대한 우려가 커지고 있어요."
+        },
+        {
+          "en": "There's a growing concern about rising housing prices.",
+          "ko": "집값 상승에 대한 우려가 커지고 있어요."
+        },
+        {
+          "en": "There's a growing concern about climate change.",
+          "ko": "기후 변화에 대한 우려가 커져요."
+        }
+      ]
+    },
+    {
+      "id": "p099",
+      "pattern": "It's a double-edged sword.",
+      "ko": "양날의 검이다",
+      "level": "AL",
+      "use": "의견",
+      "examples": [
+        {
+          "en": "Social media is a double-edged sword.",
+          "ko": "SNS는 양날의 검이에요."
+        },
+        {
+          "en": "Technology is a double-edged sword for kids.",
+          "ko": "기술은 아이들에게 양날의 검이에요."
+        },
+        {
+          "en": "Working from home can be a double-edged sword.",
+          "ko": "재택은 양날의 검일 수 있어요."
+        }
+      ]
+    },
+    {
+      "id": "p100",
+      "pattern": "Not only ~ but also ~",
+      "ko": "~뿐만 아니라 ~도",
+      "level": "AL",
+      "use": "확장",
+      "examples": [
+        {
+          "en": "It's not only cheap but also healthy.",
+          "ko": "싸기도 하고 건강에도 좋아요."
+        },
+        {
+          "en": "She's not only smart but also kind.",
+          "ko": "똑똑할 뿐 아니라 친절해요."
+        },
+        {
+          "en": "Not only did we get lost, but it also rained.",
+          "ko": "길도 잃고 비까지 왔어요."
+        }
+      ]
+    },
+    {
+      "id": "p101",
+      "pattern": "The more ~, the more ~",
+      "ko": "~할수록 더 ~하다",
+      "level": "AL",
+      "use": "비교",
+      "examples": [
+        {
+          "en": "The more I practice, the more confident I get.",
+          "ko": "연습할수록 자신감이 생겨요."
+        },
+        {
+          "en": "The more you save, the more you have later.",
+          "ko": "많이 모을수록 나중에 더 많아요."
+        },
+        {
+          "en": "The more I learn, the more I realize I don't know.",
+          "ko": "배울수록 모르는 게 많다는 걸 깨달아요."
+        }
+      ]
+    },
+    {
+      "id": "p102",
+      "pattern": "From my perspective, ~",
+      "ko": "내 관점에서는 ~",
+      "level": "AL",
+      "use": "의견",
+      "examples": [
+        {
+          "en": "From my perspective, education needs reform.",
+          "ko": "제 관점에선 교육 개혁이 필요해요."
+        },
+        {
+          "en": "From my perspective, it's a fair deal.",
+          "ko": "제가 보기엔 공정한 거래예요."
+        },
+        {
+          "en": "From my perspective, the benefits outweigh the costs.",
+          "ko": "제 관점에선 이점이 비용보다 커요."
+        }
+      ]
+    },
+    {
+      "id": "p103",
+      "pattern": "Had I known ~, I would have ~",
+      "ko": "~를 알았더라면 ~했을 텐데",
+      "level": "AL",
+      "use": "가정(도치)",
+      "examples": [
+        {
+          "en": "Had I known it was closed, I would have stayed home.",
+          "ko": "닫힌 줄 알았으면 집에 있었을 거예요."
+        },
+        {
+          "en": "Had I known earlier, I would have helped.",
+          "ko": "더 일찍 알았으면 도왔을 거예요."
+        },
+        {
+          "en": "Had I known the price, I wouldn't have ordered it.",
+          "ko": "가격을 알았으면 주문 안 했을 거예요."
+        }
+      ]
+    },
+    {
+      "id": "p104",
+      "pattern": "It's high time we ~",
+      "ko": "이제 ~해야 할 때다",
+      "level": "AL",
+      "use": "사회이슈/제안",
+      "examples": [
+        {
+          "en": "It's high time we took action on pollution.",
+          "ko": "이제 오염 문제에 행동할 때예요."
+        },
+        {
+          "en": "It's high time we talked about this.",
+          "ko": "이제 이 얘기를 할 때예요."
+        },
+        {
+          "en": "It's high time we changed the system.",
+          "ko": "이제 시스템을 바꿀 때예요."
+        }
+      ]
+    },
+    {
+      "id": "p105",
+      "pattern": "I'd go so far as to say ~",
+      "ko": "~라고까지 말할 수 있다",
+      "level": "AL",
+      "use": "의견 강조",
+      "examples": [
+        {
+          "en": "I'd go so far as to say it changed my life.",
+          "ko": "제 인생을 바꿨다고까지 말할 수 있어요."
+        },
+        {
+          "en": "I'd go so far as to say it's the best in Korea.",
+          "ko": "한국 최고라고까지 하겠어요."
+        },
+        {
+          "en": "I'd go so far as to say it's essential.",
+          "ko": "필수라고까지 말하겠어요."
+        }
+      ]
+    },
+    {
+      "id": "p106",
+      "pattern": "On top of that, ~",
+      "ko": "게다가 ~",
+      "level": "AL",
+      "use": "확장",
+      "examples": [
+        {
+          "en": "On top of that, the service was amazing.",
+          "ko": "게다가 서비스도 훌륭했어요."
+        },
+        {
+          "en": "On top of that, I lost my wallet.",
+          "ko": "게다가 지갑도 잃어버렸어요."
+        },
+        {
+          "en": "On top of that, it's eco-friendly.",
+          "ko": "게다가 친환경적이에요."
+        }
+      ]
+    },
+    {
+      "id": "p107",
+      "pattern": "Let me put it this way,",
+      "ko": "이렇게 말해볼게요",
+      "level": "AL",
+      "use": "필러/재진술",
+      "examples": [
+        {
+          "en": "Let me put it this way, I'd never go back.",
+          "ko": "이렇게 말할게요, 다시는 안 가요."
+        },
+        {
+          "en": "Let me put it this way, it wasn't cheap.",
+          "ko": "이렇게 말하죠, 싸지 않았어요."
+        },
+        {
+          "en": "Let me put it this way, he's very picky.",
+          "ko": "이렇게 말하면, 그는 아주 까다로워요."
+        }
+      ]
+    },
+    {
+      "id": "p108",
+      "pattern": "I'm torn between ~ and ~",
+      "ko": "~와 ~ 사이에서 고민 중이다",
+      "level": "AL",
+      "use": "의견/선택",
+      "examples": [
+        {
+          "en": "I'm torn between moving and staying.",
+          "ko": "이사할지 머물지 고민 중이에요."
+        },
+        {
+          "en": "I'm torn between the two jobs.",
+          "ko": "두 일자리 사이에서 갈등 중이에요."
+        },
+        {
+          "en": "I'm torn between pasta and steak.",
+          "ko": "파스타와 스테이크 사이에서 고민돼요."
+        }
+      ]
+    },
+    {
+      "id": "p109",
+      "pattern": "That being said, ~",
+      "ko": "그렇긴 하지만 ~",
+      "level": "AL",
+      "use": "반론/균형",
+      "examples": [
+        {
+          "en": "That being said, there are some downsides.",
+          "ko": "그렇긴 해도 단점도 있어요."
+        },
+        {
+          "en": "That being said, I still love it.",
+          "ko": "그래도 여전히 좋아요."
+        },
+        {
+          "en": "That being said, it's worth a try.",
+          "ko": "그렇다 해도 시도해볼 만해요."
+        }
+      ]
+    },
+    {
+      "id": "p110",
+      "pattern": "To wrap things up, ~",
+      "ko": "정리하자면 ~",
+      "level": "AL",
+      "use": "마무리",
+      "examples": [
+        {
+          "en": "To wrap things up, I think change is inevitable.",
+          "ko": "정리하면 변화는 불가피하다고 생각해요."
+        },
+        {
+          "en": "To wrap things up, it was a memorable trip.",
+          "ko": "정리하면 기억에 남는 여행이었어요."
+        },
+        {
+          "en": "To wrap things up, I'd highly recommend it.",
+          "ko": "마무리하자면 강력 추천해요."
+        }
+      ]
+    },
+    {
+      "id": "p111",
+      "pattern": "I'd appreciate it if you could ~",
+      "ko": "~해주시면 감사하겠습니다",
+      "level": "AL",
+      "use": "롤플레이 정중한 요청",
+      "examples": [
+        {
+          "en": "I'd appreciate it if you could call me back.",
+          "ko": "다시 전화 주시면 감사하겠어요."
+        },
+        {
+          "en": "I'd appreciate it if you could send a replacement.",
+          "ko": "교환품을 보내주시면 감사하겠어요."
+        },
+        {
+          "en": "I'd appreciate it if you could let me know soon.",
+          "ko": "빨리 알려주시면 감사하겠어요."
+        }
+      ]
+    },
+    {
+      "id": "p112",
+      "pattern": "Would you mind ~ing?",
+      "ko": "~해주셔도 괜찮을까요?",
+      "level": "IL",
+      "use": "공손한 부탁",
+      "examples": [
+        {
+          "en": "Would you mind turning down the music a bit?",
+          "ko": "음악 소리 조금만 줄여주실 수 있을까요?"
+        },
+        {
+          "en": "Would you mind taking a photo of us?",
+          "ko": "저희 사진 한 장만 찍어주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "p113",
+      "pattern": "How about ~ing?",
+      "ko": "~하는 게 어때?",
+      "level": "NH",
+      "use": "제안하기",
+      "examples": [
+        {
+          "en": "How about grabbing some coffee after lunch?",
+          "ko": "점심 먹고 커피 한잔하는 게 어때?"
+        },
+        {
+          "en": "How about meeting at the subway station?",
+          "ko": "지하철역에서 만나는 게 어때?"
+        }
+      ]
+    },
+    {
+      "id": "p114",
+      "pattern": "I'd like to ~",
+      "ko": "~하고 싶습니다 / ~을 원합니다",
+      "level": "NH",
+      "use": "정중한 희망·주문",
+      "examples": [
+        {
+          "en": "I'd like to book a table for two tonight.",
+          "ko": "오늘 밤 2명 테이블을 예약하고 싶습니다."
+        },
+        {
+          "en": "I'd like to try the pasta special.",
+          "ko": "오늘의 스페셜 파스타를 먹어보고 싶어요."
+        }
+      ]
+    },
+    {
+      "id": "p115",
+      "pattern": "Do you know how to ~?",
+      "ko": "~하는 방법 알아?",
+      "level": "NH",
+      "use": "방법 묻기",
+      "examples": [
+        {
+          "en": "Do you know how to get to the nearest pharmacy?",
+          "ko": "가장 가까운 약국 가는 길 아시나요?"
+        },
+        {
+          "en": "Do you know how to use this coffee machine?",
+          "ko": "이 커피 머신 쓰는 법 알아?"
+        }
+      ]
+    },
+    {
+      "id": "p116",
+      "pattern": "Could you tell me ~?",
+      "ko": "~을 알려주시겠어요?",
+      "level": "IL",
+      "use": "공손한 정보 질문",
+      "examples": [
+        {
+          "en": "Could you tell me what time the museum opens?",
+          "ko": "박물관이 몇 시에 여는지 알려주시겠어요?"
+        },
+        {
+          "en": "Could you tell me where the restroom is?",
+          "ko": "화장실이 어디 있는지 알려주시겠어요?"
+        }
+      ]
+    },
+    {
+      "id": "p117",
+      "pattern": "It takes + 시간 + to ~",
+      "ko": "~하는 데 (시간)이 걸린다",
+      "level": "NH",
+      "use": "소요 시간 말하기",
+      "examples": [
+        {
+          "en": "It takes about forty minutes to get to work.",
+          "ko": "출근하는 데 약 40분 걸린다."
+        },
+        {
+          "en": "It took me two hours to finish the report.",
+          "ko": "보고서를 끝내는 데 2시간이 걸렸다."
+        }
+      ]
+    },
+    {
+      "id": "p118",
+      "pattern": "What makes you ~?",
+      "ko": "왜 ~하게 됐어? / 무엇이 너를 ~하게 해?",
+      "level": "IL",
+      "use": "이유·계기 묻기",
+      "examples": [
+        {
+          "en": "What makes you say that?",
+          "ko": "왜 그렇게 말하는 거야?"
+        },
+        {
+          "en": "What makes you want to learn English?",
+          "ko": "무엇 때문에 영어를 배우고 싶어졌어?"
+        }
+      ]
+    },
+    {
+      "id": "p119",
+      "pattern": "I'm looking forward to ~ing",
+      "ko": "~을 정말 기대하고 있어",
+      "level": "IL",
+      "use": "기대감 표현",
+      "examples": [
+        {
+          "en": "I'm really looking forward to seeing you this weekend.",
+          "ko": "이번 주말에 너 만나는 걸 정말 기대하고 있어."
+        },
+        {
+          "en": "I'm looking forward to going on vacation.",
+          "ko": "휴가 가는 걸 손꼽아 기다리고 있어."
+        }
+      ]
+    },
+    {
+      "id": "p120",
+      "pattern": "Why don't we ~?",
+      "ko": "우리 ~하는 게 어때?",
+      "level": "NH",
+      "use": "친근한 제안",
+      "examples": [
+        {
+          "en": "Why don't we take a short break?",
+          "ko": "우리 잠깐 쉬는 게 어때?"
+        },
+        {
+          "en": "Why don't we try that new Thai restaurant?",
+          "ko": "저 새로 생긴 태국 식당 가보는 게 어때?"
+        }
+      ]
+    },
+    {
+      "id": "p121",
+      "pattern": "Is it okay if I ~?",
+      "ko": "내가 ~해도 괜찮을까?",
+      "level": "NH",
+      "use": "허락 구하기",
+      "examples": [
+        {
+          "en": "Is it okay if I sit here?",
+          "ko": "여기 앉아도 괜찮을까요?"
+        },
+        {
+          "en": "Is it okay if I reschedule our meeting to Friday?",
+          "ko": "우리 회의를 금요일로 옮겨도 괜찮을까요?"
+        }
+      ]
+    },
+    {
+      "id": "p122",
+      "pattern": "I'm afraid ~",
+      "ko": "유감스럽지만 ~인 것 같아요",
+      "level": "IL",
+      "use": "부드러운 거절·나쁜 소식",
+      "examples": [
+        {
+          "en": "I'm afraid I can't make it to dinner tonight.",
+          "ko": "죄송하지만 오늘 저녁 식사에 못 갈 것 같아요."
+        },
+        {
+          "en": "I'm afraid we're completely sold out.",
+          "ko": "유감스럽지만 매진되었습니다."
+        }
+      ]
+    },
+    {
+      "id": "p123",
+      "pattern": "Make sure (that) ~",
+      "ko": "꼭 ~하도록 해 / ~을 잊지 마",
+      "level": "IL",
+      "use": "당부·확인",
+      "examples": [
+        {
+          "en": "Make sure you bring an umbrella today.",
+          "ko": "오늘 우산 꼭 챙겨."
+        },
+        {
+          "en": "Make sure to double-check the departure time.",
+          "ko": "출발 시간을 꼭 다시 확인해."
+        }
+      ]
+    },
+    {
+      "id": "p124",
+      "pattern": "I'm supposed to ~",
+      "ko": "나는 ~하기로 되어 있어",
+      "level": "IL",
+      "use": "예정된 일정 말하기",
+      "examples": [
+        {
+          "en": "I'm supposed to meet my friend at six.",
+          "ko": "6시에 친구를 만나기로 되어 있어."
+        },
+        {
+          "en": "It's supposed to snow tomorrow morning.",
+          "ko": "내일 아침에 눈이 올 예정이래."
+        }
+      ]
+    },
+    {
+      "id": "p125",
+      "pattern": "Let me know if ~",
+      "ko": "~하면 나한테 알려줘",
+      "level": "NH",
+      "use": "배려·후속 연락",
+      "examples": [
+        {
+          "en": "Let me know if you need any help.",
+          "ko": "도움이 필요하면 언제든 알려줘."
+        },
+        {
+          "en": "Let me know if the time doesn't work for you.",
+          "ko": "그 시간이 안 되면 알려줘."
+        }
+      ]
+    },
+    {
+      "id": "p126",
+      "pattern": "It depends on ~",
+      "ko": "~에 따라 달라",
+      "level": "IL",
+      "use": "유연한 답변 시작",
+      "examples": [
+        {
+          "en": "It depends on the weather.",
+          "ko": "날씨에 따라 달라."
+        },
+        {
+          "en": "It depends on how busy I am that week.",
+          "ko": "그 주에 내가 얼마나 바쁜지에 따라 달라."
+        }
+      ]
+    },
+    {
+      "id": "p127",
+      "pattern": "I used to ~",
+      "ko": "예전에는 ~하곤 했어",
+      "level": "IL",
+      "use": "과거 습관·비교",
+      "examples": [
+        {
+          "en": "I used to play soccer every weekend in high school.",
+          "ko": "고등학교 때는 매주 주말마다 축구를 하곤 했어."
+        },
+        {
+          "en": "There used to be a small bookstore on this corner.",
+          "ko": "예전에 이 모퉁이에 작은 서점이 있었어."
+        }
+      ]
+    },
+    {
+      "id": "p128",
+      "pattern": "It's worth ~ing",
+      "ko": "~할 가치가 있어",
+      "level": "IL",
+      "use": "추천·평가",
+      "examples": [
+        {
+          "en": "That museum is definitely worth visiting.",
+          "ko": "그 박물관은 확실히 가볼 가치가 있어."
+        },
+        {
+          "en": "It's worth waiting in line for their bread.",
+          "ko": "거기 빵은 줄 서서 기다릴 가치가 있어."
+        }
+      ]
+    },
+    {
+      "id": "p129",
+      "pattern": "I have trouble ~ing",
+      "ko": "~하는 데 어려움을 겪고 있어",
+      "level": "IL",
+      "use": "어려움·고민 말하기",
+      "examples": [
+        {
+          "en": "I have trouble falling asleep when I'm stressed.",
+          "ko": "스트레스받으면 잠드는 데 어려움을 겪어."
+        },
+        {
+          "en": "I had trouble finding the entrance to the building.",
+          "ko": "그 건물 입구를 찾는 데 애를 먹었어."
+        }
+      ]
+    },
+    {
+      "id": "p130",
+      "pattern": "What do you think of ~?",
+      "ko": "~에 대해 어떻게 생각해?",
+      "level": "NH",
+      "use": "의견 묻기",
+      "examples": [
+        {
+          "en": "What do you think of this jacket?",
+          "ko": "이 재킷 어때 보여?"
+        },
+        {
+          "en": "What do you think of working from home?",
+          "ko": "재택근무에 대해 어떻게 생각해?"
+        }
+      ]
+    },
+    {
+      "id": "p131",
+      "pattern": "Thanks for ~ing",
+      "ko": "~해줘서 고마워",
+      "level": "NH",
+      "use": "감사 표현",
+      "examples": [
+        {
+          "en": "Thanks for waiting for me so patiently.",
+          "ko": "참을성 있게 기다려줘서 고마워."
+        },
+        {
+          "en": "Thanks for helping me carry these boxes.",
+          "ko": "이 상자들 옮기는 거 도와줘서 고마워."
+        }
+      ]
+    }
+  ]
+}

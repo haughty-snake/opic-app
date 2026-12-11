@@ -1,0 +1,724 @@
+{
+  "items": [
+    {
+      "id": "l001",
+      "level": "IL",
+      "text": "I live in a small apartment in Seoul. It is close to the subway station.",
+      "ko": "나는 서울의 작은 아파트에 산다. 지하철역과 가깝다."
+    },
+    {
+      "id": "l002",
+      "level": "IL",
+      "text": "I usually wake up at seven in the morning and drink a cup of coffee.",
+      "ko": "나는 보통 아침 7시에 일어나서 커피 한 잔을 마신다."
+    },
+    {
+      "id": "l003",
+      "level": "IL",
+      "text": "My favorite hobby is listening to music. It helps me relax after work.",
+      "ko": "내가 가장 좋아하는 취미는 음악 감상이다. 퇴근 후 긴장을 푸는 데 도움이 된다."
+    },
+    {
+      "id": "l004",
+      "level": "IL",
+      "text": "There is a nice park near my house. I often take a walk there on weekends.",
+      "ko": "우리 집 근처에 좋은 공원이 있다. 주말에 자주 거기서 산책한다."
+    },
+    {
+      "id": "l005",
+      "level": "IL",
+      "text": "Could you tell me how to get to the nearest bus stop?",
+      "ko": "가장 가까운 버스 정류장 가는 길 좀 알려주시겠어요?"
+    },
+    {
+      "id": "l006",
+      "level": "IL",
+      "text": "I'd like an iced americano and a blueberry muffin, please.",
+      "ko": "아이스 아메리카노 하나랑 블루베리 머핀 하나 주세요."
+    },
+    {
+      "id": "l007",
+      "level": "IL",
+      "text": "It takes about thirty minutes to commute to my office by bus.",
+      "ko": "버스로 사무실까지 출근하는 데 약 30분 걸린다."
+    },
+    {
+      "id": "l008",
+      "level": "IL",
+      "text": "Yesterday I went to the movie theater with my friend. The movie was really funny.",
+      "ko": "어제 친구와 영화관에 갔다. 영화가 정말 재미있었다."
+    },
+    {
+      "id": "l009",
+      "level": "IL",
+      "text": "It looks like it's going to rain today. Don't forget to take your umbrella.",
+      "ko": "오늘 비가 올 것 같다. 우산 챙기는 걸 잊지 마."
+    },
+    {
+      "id": "l010",
+      "level": "IL",
+      "text": "I have a sore throat and a runny nose. I think I caught a cold.",
+      "ko": "목이 아프고 콧물이 난다. 감기에 걸린 것 같다."
+    },
+    {
+      "id": "l011",
+      "level": "IL",
+      "text": "My neighborhood is quiet and safe. There are many convenience stores nearby.",
+      "ko": "우리 동네는 조용하고 안전하다. 근처에 편의점이 많다."
+    },
+    {
+      "id": "l012",
+      "level": "IL",
+      "text": "What time does the museum close on Sundays?",
+      "ko": "일요일에 박물관은 몇 시에 닫나요?"
+    },
+    {
+      "id": "l013",
+      "level": "IL",
+      "text": "I prefer staying home on rainy days. I like watching dramas on my sofa.",
+      "ko": "나는 비 오는 날엔 집에 있는 걸 더 좋아한다. 소파에서 드라마 보는 게 좋다."
+    },
+    {
+      "id": "l014",
+      "level": "IL",
+      "text": "Can I try on this jacket in a medium size?",
+      "ko": "이 재킷 미디엄 사이즈로 입어 봐도 될까요?"
+    },
+    {
+      "id": "l015",
+      "level": "IL",
+      "text": "I'm sorry I'm late. The subway was really crowded this morning.",
+      "ko": "늦어서 미안해. 오늘 아침 지하철이 정말 붐볐어."
+    },
+    {
+      "id": "l016",
+      "level": "IL",
+      "text": "How about grabbing some lunch together after the meeting?",
+      "ko": "회의 끝나고 같이 점심 먹는 게 어때?"
+    },
+    {
+      "id": "l017",
+      "level": "IL",
+      "text": "I usually go to bed around eleven so I can get enough sleep.",
+      "ko": "충분히 자려고 보통 밤 11시쯤 잠자리에 든다."
+    },
+    {
+      "id": "l018",
+      "level": "IL",
+      "text": "My sister is a great cook. She made delicious pasta for dinner last night.",
+      "ko": "내 여동생은 요리를 정말 잘한다. 어젯밤 저녁으로 맛있는 파스타를 만들어 줬다."
+    },
+    {
+      "id": "l019",
+      "level": "IL",
+      "text": "Do you know how to use this ticket machine? I'm not sure where to press.",
+      "ko": "이 표 발매기 쓰는 법 아시나요? 어디를 눌러야 할지 모르겠어요."
+    },
+    {
+      "id": "l020",
+      "level": "IL",
+      "text": "Thanks for helping me carry these heavy bags. You saved me a lot of time.",
+      "ko": "이 무거운 가방들 드는 걸 도와줘서 고마워. 시간을 많이 아꼈어."
+    },
+    {
+      "id": "l021",
+      "level": "IM1",
+      "text": "I work at an IT company as a developer, so I'm usually pretty busy on weekdays.",
+      "ko": "나는 IT 회사에서 개발자로 일해서 평일에는 보통 꽤 바쁘다."
+    },
+    {
+      "id": "l022",
+      "level": "IM1",
+      "text": "My living room is my favorite place in the house because it gets a lot of sunlight.",
+      "ko": "거실은 햇볕이 잘 들어서 집에서 내가 가장 좋아하는 공간이다."
+    },
+    {
+      "id": "l023",
+      "level": "IM1",
+      "text": "I usually go to the gym three times a week to stay in shape and relieve stress.",
+      "ko": "체력을 유지하고 스트레스를 풀기 위해 보통 일주일에 세 번 헬스장에 간다."
+    },
+    {
+      "id": "l024",
+      "level": "IM1",
+      "text": "Last weekend, I went to Busan with my family and ate fresh seafood by the beach.",
+      "ko": "지난 주말에 가족과 부산에 가서 해변 근처에서 신선한 해산물을 먹었다."
+    },
+    {
+      "id": "l025",
+      "level": "IM1",
+      "text": "I love going to cozy cafés where I can read a book and enjoy the warm atmosphere.",
+      "ko": "책을 읽고 따뜻한 분위기를 즐길 수 있는 아늑한 카페에 가는 걸 좋아한다."
+    },
+    {
+      "id": "l026",
+      "level": "IM1",
+      "text": "Before I go on a trip, I always check the weather forecast and make a packing list.",
+      "ko": "여행을 떠나기 전에 나는 항상 일기예보를 확인하고 짐 목록을 만든다."
+    },
+    {
+      "id": "l027",
+      "level": "IM1",
+      "text": "I'm planning to visit Jeju Island next month, and I'm really looking forward to it.",
+      "ko": "다음 달에 제주도에 갈 계획인데 정말 기대하고 있다."
+    },
+    {
+      "id": "l028",
+      "level": "IM1",
+      "text": "When I feel stressed out, I put on my earphones and walk along the river.",
+      "ko": "스트레스를 받을 때는 이어폰을 끼고 강가를 따라 걷는다."
+    },
+    {
+      "id": "l029",
+      "level": "IM1",
+      "text": "I'm calling because I want to book a double room for next Friday and Saturday.",
+      "ko": "다음 주 금요일과 토요일에 더블룸을 예약하고 싶어서 전화했습니다."
+    },
+    {
+      "id": "l030",
+      "level": "IM1",
+      "text": "Is breakfast included in the room rate, or do I have to pay extra for it?",
+      "ko": "객실 요금에 조식이 포함되어 있나요, 아니면 추가 비용을 내야 하나요?"
+    },
+    {
+      "id": "l031",
+      "level": "IM1",
+      "text": "I used to buy clothes at department stores, but now I shop online much more often.",
+      "ko": "예전엔 백화점에서 옷을 샀지만 지금은 온라인 쇼핑을 훨씬 더 자주 한다."
+    },
+    {
+      "id": "l032",
+      "level": "IM1",
+      "text": "My phone battery dies really quickly these days, so I think I need to upgrade soon.",
+      "ko": "요즘 휴대폰 배터리가 너무 빨리 닳아서 곧 새 기기로 바꿔야 할 것 같다."
+    },
+    {
+      "id": "l033",
+      "level": "IM1",
+      "text": "In Korea, we have to separate plastics, paper, glass, and food waste before throwing them out.",
+      "ko": "한국에서는 버리기 전에 플라스틱, 종이, 유리, 음식물 쓰레기를 분리해야 한다."
+    },
+    {
+      "id": "l034",
+      "level": "IM1",
+      "text": "During Chuseok, my relatives get together at my grandmother's house and share traditional food.",
+      "ko": "추석에는 친척들이 할머니 댁에 모여 전통 음식을 나누어 먹는다."
+    },
+    {
+      "id": "l035",
+      "level": "IM1",
+      "text": "I'm afraid I can't make it to dinner tonight because I have to work overtime.",
+      "ko": "죄송하지만 오늘 야근을 해야 해서 저녁 식사에 못 갈 것 같아요."
+    },
+    {
+      "id": "l036",
+      "level": "IM1",
+      "text": "That new action movie had amazing special effects, and the ending was a huge surprise.",
+      "ko": "그 새 액션 영화는 특수효과가 대단했고 결말도 엄청난 반전이었다."
+    },
+    {
+      "id": "l037",
+      "level": "IM1",
+      "text": "I try not to skip breakfast, even when I'm in a rush to catch the morning subway.",
+      "ko": "아침 지하철을 타려고 서두를 때조차 아침 식사는 거르지 않으려고 한다."
+    },
+    {
+      "id": "l038",
+      "level": "IM1",
+      "text": "Could you recommend a quiet restaurant near here? It's for my friend's birthday.",
+      "ko": "이 근처에 조용한 식당 하나 추천해 주실 수 있나요? 친구 생일이라서요."
+    },
+    {
+      "id": "l039",
+      "level": "IM1",
+      "text": "It's worth waiting in line for twenty minutes because their bread is always freshly baked.",
+      "ko": "거기 빵은 항상 갓 구워 나오기 때문에 20분 줄 서서 기다릴 가치가 있다."
+    },
+    {
+      "id": "l040",
+      "level": "IM1",
+      "text": "I really appreciate your help today. Let me know if you ever need a favor.",
+      "ko": "오늘 도와줘서 정말 고마워. 혹시 부탁할 일 있으면 언제든 알려줘."
+    },
+    {
+      "id": "l041",
+      "level": "IM2",
+      "text": "At first, I was a bit nervous about living alone, but now I really enjoy having my own space.",
+      "ko": "처음엔 혼자 사는 게 좀 긴장됐지만 지금은 나만의 공간을 정말 즐기고 있다."
+    },
+    {
+      "id": "l042",
+      "level": "IM2",
+      "text": "My neighborhood has changed a lot over the past five years. There used to be small old houses, but now it's full of trendy cafés.",
+      "ko": "우리 동네는 지난 5년간 많이 변했다. 예전엔 작고 오래된 집들이 있었는데 지금은 트렌디한 카페들로 가득하다."
+    },
+    {
+      "id": "l043",
+      "level": "IM2",
+      "text": "Whenever I listen to songs from my high school days, I immediately feel nostalgic and remember my old friends.",
+      "ko": "고등학생 때 듣던 노래를 들을 때마다 곧바로 향수에 젖어 옛 친구들이 떠오른다."
+    },
+    {
+      "id": "l044",
+      "level": "IM2",
+      "text": "Last summer, we took a spontaneous road trip to Gangneung, and the ocean view was honestly breathtaking.",
+      "ko": "지난여름 우리는 즉흥적으로 강릉으로 자동차 여행을 떠났는데 바다 풍경이 정말 숨 막힐 듯 아름다웠다."
+    },
+    {
+      "id": "l045",
+      "level": "IM2",
+      "text": "I've been trying to build up my stamina lately, so I started jogging for thirty minutes every other morning.",
+      "ko": "요즘 체력을 기르려고 이틀에 한 번 아침마다 30분씩 조깅을 시작했다."
+    },
+    {
+      "id": "l046",
+      "level": "IM2",
+      "text": "Before buying expensive electronics, I always shop around online and read plenty of customer reviews.",
+      "ko": "비싼 전자제품을 사기 전에는 항상 온라인에서 가격을 비교하고 고객 후기를 꼼꼼히 읽는다."
+    },
+    {
+      "id": "l047",
+      "level": "IM2",
+      "text": "I ordered a pair of sneakers online last week, but when they arrived, they were the wrong size.",
+      "ko": "지난주에 온라인으로 운동화를 주문했는데 도착해 보니 사이즈가 잘못 와 있었다."
+    },
+    {
+      "id": "l048",
+      "level": "IM2",
+      "text": "Excuse me, I think there's been a mix-up with my order. I asked for chicken pasta, not seafood.",
+      "ko": "실례합니다, 주문에 착오가 있는 것 같아요. 해산물 파스타가 아니라 치킨 파스타를 시켰거든요."
+    },
+    {
+      "id": "l049",
+      "level": "IM2",
+      "text": "I lost track of time while binge-watching a thriller series, and I ended up going to bed at two in the morning.",
+      "ko": "스릴러 시리즈를 정주행하다 시간 가는 줄 몰라서 결국 새벽 2시에 잠들었다."
+    },
+    {
+      "id": "l050",
+      "level": "IM2",
+      "text": "I'm lucky to work with supportive colleagues who always help each other out before big deadlines.",
+      "ko": "큰 마감 전에 항상 서로 도와주는 든든한 동료들과 함께 일해서 운이 좋다."
+    },
+    {
+      "id": "l051",
+      "level": "IM2",
+      "text": "It was sunny all morning, and then out of nowhere, dark clouds rolled in and it started pouring.",
+      "ko": "아침 내내 화창했는데 갑자기 먹구름이 몰려오더니 폭우가 쏟아지기 시작했다."
+    },
+    {
+      "id": "l052",
+      "level": "IM2",
+      "text": "Before putting plastic bottles into the recycling bin, I make sure to rinse them out and peel off the labels.",
+      "ko": "플라스틱 병을 분리수거함에 넣기 전에 꼭 헹구고 라벨을 떼어낸다."
+    },
+    {
+      "id": "l053",
+      "level": "IM2",
+      "text": "I'm really sorry for canceling on short notice, but something urgent came up at the office.",
+      "ko": "갑작스럽게 취소해서 정말 미안한데 사무실에 급한 일이 생겼어."
+    },
+    {
+      "id": "l054",
+      "level": "IM2",
+      "text": "Even though the concert ticket was a bit pricey, the live performance was electrifying and worth every penny.",
+      "ko": "콘서트 표가 좀 비싸긴 했지만 라이브 공연이 전율 넘쳤고 돈이 전혀 아깝지 않았다."
+    },
+    {
+      "id": "l055",
+      "level": "IM2",
+      "text": "When I travel abroad, I prefer exploring hidden gems off the beaten path rather than crowded tourist spots.",
+      "ko": "해외여행을 할 때는 붐비는 관광지보다 사람 발길이 적은 숨은 명소를 탐험하는 걸 선호한다."
+    },
+    {
+      "id": "l056",
+      "level": "IM2",
+      "text": "I had trouble falling asleep last night because I drank an iced latte way too late in the afternoon.",
+      "ko": "어제 오후 너무 늦게 아이스 라떼를 마셔서 밤에 잠드는 데 애를 먹었다."
+    },
+    {
+      "id": "l057",
+      "level": "IM2",
+      "text": "I use a calendar app on my smartphone to keep track of my meetings, appointments, and project deadlines.",
+      "ko": "회의, 약속, 프로젝트 마감을 놓치지 않으려고 스마트폰 캘린더 앱을 쓴다."
+    },
+    {
+      "id": "l058",
+      "level": "IM2",
+      "text": "My parents and I usually split the chores on weekends so nobody feels overwhelmed.",
+      "ko": "아무도 부담을 느끼지 않도록 주말에는 부모님과 내가 집안일을 나누어 한다."
+    },
+    {
+      "id": "l059",
+      "level": "IM2",
+      "text": "After catching a nasty flu last winter, I realized I shouldn't take my health for granted anymore.",
+      "ko": "지난겨울 심한 독감에 걸린 뒤로 더 이상 건강을 당연하게 여기면 안 된다는 걸 깨달았다."
+    },
+    {
+      "id": "l060",
+      "level": "IM2",
+      "text": "Would you mind checking if we can reschedule our appointment to Thursday afternoon instead?",
+      "ko": "약속을 목요일 오후로 옮길 수 있는지 확인해 주실 수 있을까요?"
+    },
+    {
+      "id": "l061",
+      "level": "IM3",
+      "text": "Honestly, I'm not much of a morning person, so getting to work by nine is always a bit of a struggle for me.",
+      "ko": "솔직히 나는 아침형 인간이 아니라서 9시까지 출근하는 게 항상 좀 힘들다."
+    },
+    {
+      "id": "l062",
+      "level": "IM3",
+      "text": "What I love most about that café isn't just the coffee—it's the cozy interior and the soothing jazz playing in the background.",
+      "ko": "그 카페에서 내가 가장 좋아하는 건 커피뿐만 아니라 아늑한 인테리어와 배경으로 흐르는 잔잔한 재즈 음악이다."
+    },
+    {
+      "id": "l063",
+      "level": "IM3",
+      "text": "On top of being super convenient, living near a major subway line means I barely ever have to worry about traffic jams.",
+      "ko": "엄청 편리할 뿐만 아니라 주요 지하철 노선 근처에 산다는 건 교통 체증을 거의 걱정할 필요가 없다는 뜻이다."
+    },
+    {
+      "id": "l064",
+      "level": "IM3",
+      "text": "At first we were pretty frustrated when our flight got delayed, but luckily the airline gave us meal vouchers.",
+      "ko": "처음엔 비행기가 지연돼서 꽤 짜증이 났지만 다행히 항공사에서 식사 쿠폰을 주었다."
+    },
+    {
+      "id": "l065",
+      "level": "IM3",
+      "text": "To be honest, I used to be a huge impulse buyer, so I often ended up with buyer's remorse the very next day.",
+      "ko": "솔직히 예전엔 충동구매를 엄청 많이 해서 바로 다음 날 구매 후회를 하곤 했다."
+    },
+    {
+      "id": "l066",
+      "level": "IM3",
+      "text": "We had completely different ideas at the start of the project, yet after talking it over, we managed to reach a compromise.",
+      "ko": "프로젝트 시작할 때는 의견이 완전히 달랐지만 대화를 나눈 끝에 절충안에 도달할 수 있었다."
+    },
+    {
+      "id": "l067",
+      "level": "IM3",
+      "text": "If you ever visit Korea in the fall, you should definitely go hiking because the autumn foliage is absolutely stunning.",
+      "ko": "가을에 한국을 방문하게 된다면 단풍이 정말 멋지니까 꼭 등산을 가봐야 한다."
+    },
+    {
+      "id": "l068",
+      "level": "IM3",
+      "text": "It took me nearly an hour to figure out what was causing the glitch, and I felt so relieved once it finally worked.",
+      "ko": "오류의 원인을 알아내는 데 거의 한 시간이 걸렸고 마침내 해결됐을 때 정말 안도했다."
+    },
+    {
+      "id": "l069",
+      "level": "IM3",
+      "text": "My typical workday is pretty structured, though unexpected requests from clients can sometimes throw off my whole schedule.",
+      "ko": "내 평소 업무 일과는 꽤 규칙적이지만 고객사의 갑작스러운 요청 때문에 일정이 통째로 어그러질 때도 있다."
+    },
+    {
+      "id": "l070",
+      "level": "IM3",
+      "text": "Instead of spending all day cooking during the holidays, my family recently started booking a quiet pension by the sea.",
+      "ko": "명절 내내 요리하는 대신 우리 가족은 최근 바닷가 조용한 펜션을 예약하기 시작했다."
+    },
+    {
+      "id": "l071",
+      "level": "IM3",
+      "text": "I'm calling on behalf of my company to ask whether your conference room can accommodate fifteen people next Tuesday.",
+      "ko": "다음 주 화요일에 회의실이 15명을 수용할 수 있는지 문의하려고 회사를 대표해 전화했습니다."
+    },
+    {
+      "id": "l072",
+      "level": "IM3",
+      "text": "Even though working out after a long day feels grueling at first, I always feel rejuvenated once I finish.",
+      "ko": "긴 하루 끝에 운동하는 게 처음엔 고되게 느껴지지만 끝내고 나면 항상 원기가 회복된 기분이 든다."
+    },
+    {
+      "id": "l073",
+      "level": "IM3",
+      "text": "I tried to cut back on late-night snacks and sugary drinks, and surprisingly, it made a huge difference in my energy levels.",
+      "ko": "야식과 단 음료를 줄이려고 노력했는데 놀랍게도 에너지 수준에 엄청난 차이가 생겼다."
+    },
+    {
+      "id": "l074",
+      "level": "IM3",
+      "text": "The movie was so thought-provoking that my friends and I stayed at a café for two hours just discussing the ending.",
+      "ko": "영화가 너무 생각할 거리를 많이 던져줘서 친구들과 카페에 두 시간이나 앉아 결말에 대해 토론했다."
+    },
+    {
+      "id": "l075",
+      "level": "IM3",
+      "text": "Wait a second—let me double-check my calendar to make sure I don't have another meeting at that time.",
+      "ko": "잠깐만요, 그 시간에 다른 회의가 없는지 캘린더를 다시 한번 확인해 볼게요."
+    },
+    {
+      "id": "l076",
+      "level": "IM3",
+      "text": "Whenever I travel on a tight budget, I look for clean guesthouses within walking distance of public transportation.",
+      "ko": "빠듯한 예산으로 여행할 때는 대중교통에서 걸어갈 수 있는 깨끗한 게스트하우스를 찾는다."
+    },
+    {
+      "id": "l077",
+      "level": "IM3",
+      "text": "I was totally embarrassed when I walked into the wrong conference room and interrupted someone else's presentation.",
+      "ko": "회의실을 잘못 들어가서 남의 발표를 방해했을 때 정말 민망했다."
+    },
+    {
+      "id": "l078",
+      "level": "IM3",
+      "text": "For the most part, mobile banking is hassle-free, except when you need to update your security certificate.",
+      "ko": "보안 인증서를 갱신해야 할 때를 제외하면 대체로 모바일 뱅킹은 전혀 번거롭지 않다."
+    },
+    {
+      "id": "l079",
+      "level": "IM3",
+      "text": "My friend and I stumbled upon a tiny Italian bistro in a back alley, and it turned out to be the best meal of the trip.",
+      "ko": "친구와 뒷골목의 아주 작은 이탈리안 비스트로를 우연히 발견했는데 여행 최고의 식사가 되었다."
+    },
+    {
+      "id": "l080",
+      "level": "IM3",
+      "text": "All those months of practicing English for twenty minutes every morning finally paid off when I spoke confidently in my interview.",
+      "ko": "매일 아침 20분씩 몇 달간 영어를 연습한 보람이 면접에서 자신 있게 말했을 때 마침내 나타났다."
+    },
+    {
+      "id": "l081",
+      "level": "IH",
+      "text": "Comparing domestic trips with overseas travel, domestic trips are obviously more practical, whereas going abroad gives you a completely fresh perspective.",
+      "ko": "국내여행과 해외여행을 비교하면 국내여행이 확실히 더 실용적인 반면, 해외여행은 완전히 새로운 시각을 열어준다."
+    },
+    {
+      "id": "l082",
+      "level": "IH",
+      "text": "Despite my packed schedule this month, I've been making a conscious effort to allocate at least thirty minutes a day to exercise.",
+      "ko": "이번 달 일정이 꽉 차 있음에도 불구하고 하루에 최소 30분은 운동에 배분하려고 의식적으로 노력하고 있다."
+    },
+    {
+      "id": "l083",
+      "level": "IH",
+      "text": "I sincerely apologize for the delay, so here are two options: I can send you the preliminary draft tonight, or we can hop on a quick briefing call tomorrow morning.",
+      "ko": "지연에 대해 진심으로 사과드리며 두 가지 대안을 준비했습니다. 오늘 밤 초안을 먼저 보내드리거나 내일 아침 짧은 브리핑 통화를 할 수 있습니다."
+    },
+    {
+      "id": "l084",
+      "level": "IH",
+      "text": "While remote work definitely eliminates the stress of a crowded commute, it can also blur the boundary between professional and personal life.",
+      "ko": "재택근무가 붐비는 통근의 스트레스를 확실히 없애주긴 하지만 일과 사생활의 경계를 흐리게 만들 수도 있다."
+    },
+    {
+      "id": "l085",
+      "level": "IH",
+      "text": "When the airline misplaced my suitcase, I didn't panic—I went straight to the baggage counter, described my bag, and asked them to deliver it to my hotel.",
+      "ko": "항공사가 내 캐리어를 분실했을 때 당황하지 않고 곧장 수하물 카운터로 가서 가방을 묘사하고 호텔 배송을 요청했다."
+    },
+    {
+      "id": "l086",
+      "level": "IH",
+      "text": "Back when I was in university, I barely paid attention to recycling, whereas nowadays I rinse every container and feel guilty about excessive plastic packaging.",
+      "ko": "대학생 때는 분리수거에 거의 신경 쓰지 않았지만 요즘은 모든 용기를 헹구고 과도한 플라스틱 포장에 죄책감을 느낀다."
+    },
+    {
+      "id": "l087",
+      "level": "IH",
+      "text": "The sudden downpour caught everyone off guard, which forced us to abandon our picnic and dash into the nearest convenience store for dry socks.",
+      "ko": "갑작스러운 폭우에 모두가 허를 찔렸고, 결국 피크닉을 접고 가장 가까운 편의점으로 뛰어들어가 마른 양말을 사야 했다."
+    },
+    {
+      "id": "l088",
+      "level": "IH",
+      "text": "What really sets that neighborhood apart is how it balances vibrant, trendy cafés with quiet residential streets where locals have lived for decades.",
+      "ko": "그 동네를 정말 특별하게 만드는 점은 활기차고 트렌디한 카페들과 현지인들이 수십 년간 살아온 조용한 주거 거리가 조화를 이룬다는 것이다."
+    },
+    {
+      "id": "l089",
+      "level": "IH",
+      "text": "Because my colleague came down with a sudden fever right before our client presentation, the rest of the team had to step up and divide her slides.",
+      "ko": "고객사 발표 직전에 동료가 갑자기 고열이 나는 바람에 나머지 팀원들이 나서서 그녀의 슬라이드를 나누어 맡아야 했다."
+    },
+    {
+      "id": "l090",
+      "level": "IH",
+      "text": "I used to think that working overtime proved your dedication, but after experiencing burnout once, I realized that working efficiently matters far more.",
+      "ko": "예전엔 야근이 헌신을 증명한다고 생각했지만 한 번 번아웃을 겪고 나니 효율적으로 일하는 게 훨씬 더 중요하다는 걸 깨달았다."
+    },
+    {
+      "id": "l091",
+      "level": "IH",
+      "text": "Could you clarify whether the hotel offers a complimentary airport shuttle, and if not, roughly how much a taxi would cost?",
+      "ko": "호텔에서 무료 공항 셔틀을 제공하는지 명확히 알려주시겠어요? 만약 없다면 택시비가 대략 얼마나 나올까요?"
+    },
+    {
+      "id": "l092",
+      "level": "IH",
+      "text": "Her live vocal performance was so powerful that it literally gave me goosebumps, and the entire stadium erupted into cheers.",
+      "ko": "그녀의 라이브 보컬 공연은 너무 강렬해서 말 그대로 소름이 돋았고, 경기장 전체가 환호성으로 터져 나왔다."
+    },
+    {
+      "id": "l093",
+      "level": "IH",
+      "text": "If we hadn't checked the train map twice, we would have ended up going in the completely opposite direction and missed our flight.",
+      "ko": "기차 노선도를 두 번 확인하지 않았더라면 완전히 반대 방향으로 가서 비행기를 놓쳤을 것이다."
+    },
+    {
+      "id": "l094",
+      "level": "IH",
+      "text": "I really appreciated the staff's prompt response; not only did they replace the defective charger immediately, but they also gave me a discount coupon.",
+      "ko": "직원들의 신속한 대응이 정말 고마웠다. 불량 충전기를 즉시 교체해 줬을 뿐만 아니라 할인 쿠폰까지 주었다."
+    },
+    {
+      "id": "l095",
+      "level": "IH",
+      "text": "As technology advances at lightning speed, smartphones that seemed cutting-edge just three years ago already start to feel slightly obsolete.",
+      "ko": "기술이 번개처럼 빠르게 발전하면서 불과 3년 전만 해도 최첨단처럼 보였던 스마트폰도 벌써 약간 구식처럼 느껴지기 시작한다."
+    },
+    {
+      "id": "l096",
+      "level": "IH",
+      "text": "Honestly, that famous tourist landmark felt a bit overrated and way too congested, so we ended up enjoying the quiet side streets much more.",
+      "ko": "솔직히 그 유명한 관광 명소는 좀 과대평가됐고 너무 혼잡해서 결국 조용한 골목길을 훨씬 더 즐겼다."
+    },
+    {
+      "id": "l097",
+      "level": "IH",
+      "text": "Whenever a conflict arises at work, I've learned that talking face to face is way more effective than sending long, defensive messages on chat.",
+      "ko": "직장에서 갈등이 생길 때마다 채팅으로 길고 방어적인 메시지를 보내는 것보다 직접 얼굴을 보고 대화하는 게 훨씬 효과적이라는 걸 배웠다."
+    },
+    {
+      "id": "l098",
+      "level": "IH",
+      "text": "Since I'm trying to be more eco-conscious this year, I carry a reusable tumbler everywhere and try to buy fewer but higher-quality clothes.",
+      "ko": "올해는 좀 더 친환경적으로 살려고 어디든 텀블러를 들고 다니고 옷은 덜 사되 품질이 좋은 걸 사려고 한다."
+    },
+    {
+      "id": "l099",
+      "level": "IH",
+      "text": "Thanks to flexible working hours, I can avoid the morning rush hour completely and still get all my core tasks done before five.",
+      "ko": "유연근무제 덕분에 아침 출근 지옥을 완전히 피하면서도 5시 전에 핵심 업무를 모두 끝낼 수 있다."
+    },
+    {
+      "id": "l100",
+      "level": "IH",
+      "text": "Looking back, traveling solo for the first time was intimidating at the start, yet it turned out to be the most eye-opening experience of my twenties.",
+      "ko": "돌이켜보면 첫 혼자 여행은 처음엔 두려웠지만 결국 내 20대에서 가장 시야를 넓혀준 경험이 되었다."
+    },
+    {
+      "id": "l101",
+      "level": "AL",
+      "text": "That being said, I strongly believe a hybrid work model gives both companies and employees the best of both worlds in the long run.",
+      "ko": "그렇긴 하지만 장기적으로 볼 때 하이브리드 근무 모델이 기업과 직원 모두에게 두 방식의 장점만 제공한다고 강하게 믿는다."
+    },
+    {
+      "id": "l102",
+      "level": "AL",
+      "text": "The contrast between how we stayed in touch fifteen years ago and how we communicate today is night and day—everything is instantaneous now.",
+      "ko": "15년 전 우리가 연락하던 방식과 오늘날 소통하는 방식의 차이는 하늘과 땅 차이다. 이제 모든 것이 즉각적이다."
+    },
+    {
+      "id": "l103",
+      "level": "AL",
+      "text": "Social media is truly a double-edged sword: on one hand, it connects communities globally, yet on the other, misinformation spreads like wildfire.",
+      "ko": "소셜 미디어는 정말 양날의 검이다. 한편으로는 전 세계 커뮤니티를 연결하지만 다른 한편으로는 허위 정보가 들불처럼 퍼진다."
+    },
+    {
+      "id": "l104",
+      "level": "AL",
+      "text": "If I had known the restaurant was going to be this packed on a Friday night, I would have definitely booked a table at least a week in advance.",
+      "ko": "금요일 밤에 식당이 이렇게 붐빌 줄 미리 알았더라면 적어도 일주일 전에는 확실히 예약했을 텐데."
+    },
+    {
+      "id": "l105",
+      "level": "AL",
+      "text": "Because of rapid gentrification, many charming little neighborhood shops that gave the street its unique character were unfortunately forced to close down.",
+      "ko": "빠른 젠트리피케이션 때문에 그 거리만의 독특한 매력을 주던 아기자기한 동네 가게들이 아쉽게도 문을 닫아야 했다."
+    },
+    {
+      "id": "l106",
+      "level": "AL",
+      "text": "At the end of the day, preventing burnout isn't just an individual's responsibility—companies also need to set realistic deadlines and respect off-hours.",
+      "ko": "결국 번아웃을 예방하는 것은 개인만의 책임이 아니라, 기업 역시 현실적인 마감을 설정하고 퇴근 후 시간을 존중해야 한다."
+    },
+    {
+      "id": "l107",
+      "level": "AL",
+      "text": "AI tools have completely streamlined repetitive tasks at my office, which frees up our team to focus on more creative problem-solving.",
+      "ko": "AI 도구가 사무실의 반복 업무를 완전히 간소화해 주었고, 덕분에 우리 팀은 더 창의적인 문제 해결에 집중할 수 있게 되었다."
+    },
+    {
+      "id": "l108",
+      "level": "AL",
+      "text": "Hands down, watching the sunrise from a secluded cliffside café in Jeju was the most serene and unforgettable moment of my entire year.",
+      "ko": "단연코 제주의 한적한 절벽 위 카페에서 일출을 본 것이 올해 통틀어 가장 평온하고 잊을 수 없는 순간이었다."
+    },
+    {
+      "id": "l109",
+      "level": "AL",
+      "text": "Although fast fashion makes trendy outfits affordable for everyone, the massive amount of textile waste it generates has become an urgent environmental crisis.",
+      "ko": "패스트 패션 덕분에 누구나 저렴하게 트렌디한 옷을 입을 수 있게 됐지만, 그것이 만들어내는 막대한 의류 폐기물은 시급한 환경 위기가 되었다."
+    },
+    {
+      "id": "l110",
+      "level": "AL",
+      "text": "The hotel manager went above and beyond to accommodate our last-minute request, even upgrading our room to an ocean view free of charge.",
+      "ko": "호텔 매니저가 우리의 막판 요청을 들어주려고 기대 이상으로 애써주었고, 심지어 무료로 오션뷰 객실로 업그레이드까지 해줬다."
+    },
+    {
+      "id": "l111",
+      "level": "AL",
+      "text": "I used to dread speaking in full English paragraphs, yet after practicing consistently for a few months, I'm finally starting to get the hang of it.",
+      "ko": "예전엔 영어로 한 문단을 통째로 말하는 게 두려웠지만 몇 달간 꾸준히 연습하고 나니 마침내 요령이 생기기 시작했다."
+    },
+    {
+      "id": "l112",
+      "level": "AL",
+      "text": "When you're swamped with competing priorities, learning how to delegate smaller tasks and negotiate timelines is honestly a lifesaver.",
+      "ko": "서로 충돌하는 우선순위 업무에 파묻혀 있을 때 작은 일을 위임하고 일정을 조율하는 법을 배우는 건 정말 큰 도움이 된다."
+    },
+    {
+      "id": "l113",
+      "level": "AL",
+      "text": "Even though the cinematography was breathtaking, I felt the plot lost momentum halfway through and wrapped up in a way that was a bit too predictable.",
+      "ko": "영상미는 숨이 멎을 듯 아름다웠지만 줄거리가 중반부터 힘을 잃고 너무 뻔한 방식으로 마무리된 느낌이었다."
+    },
+    {
+      "id": "l114",
+      "level": "AL",
+      "text": "Mobile payment and banking apps have been a complete game-changer in Korea, to the point where I barely even carry a physical wallet anymore.",
+      "ko": "모바일 결제와 뱅킹 앱은 한국에서 완전히 판도를 바꿔 놓아서, 이제는 아예 실물 지갑을 거의 들고 다니지 않을 정도다."
+    },
+    {
+      "id": "l115",
+      "level": "AL",
+      "text": "What makes Chuseok genuinely meaningful to me isn't the elaborate rituals, but simply slowing down and catching up with family I haven't seen all year.",
+      "ko": "나에게 추석을 진정으로 의미 있게 만드는 것은 거창한 의식이 아니라, 잠시 속도를 늦추고 일 년 내내 못 본 가족들과 근황을 나누는 것이다."
+    },
+    {
+      "id": "l116",
+      "level": "AL",
+      "text": "Extreme weather events like scorching heat waves and sudden torrential rain have become so frequent that people now take climate change far more seriously.",
+      "ko": "타는 듯한 폭염과 갑작스러운 집중호우 같은 극단적 기상 현상이 너무 잦아져서 사람들이 이제 기후 변화를 훨씬 더 심각하게 받아들인다."
+    },
+    {
+      "id": "l117",
+      "level": "AL",
+      "text": "Instead of letting a tiny miscommunication snowball into a bigger conflict, I suggested grabbing coffee and sorting things out face to face.",
+      "ko": "사소한 의사소통 오해가 더 큰 갈등으로 눈덩이처럼 불어나게 두는 대신, 커피 한잔하면서 직접 얼굴을 보고 풀자고 제안했다."
+    },
+    {
+      "id": "l118",
+      "level": "AL",
+      "text": "It's fascinating how a single ten-minute walk in fresh air can completely reset your mood and make an overwhelming problem feel much more manageable.",
+      "ko": "맑은 공기를 마시며 단 10분만 걸어도 기분이 완전히 리셋되고 압도적으로 느껴지던 문제가 훨씬 감당할 만하게 느껴진다는 게 신기하다."
+    },
+    {
+      "id": "l119",
+      "level": "AL",
+      "text": "If I could hop on a plane tomorrow with no budget limit, I'd love to spend a month exploring small coastal towns across southern Italy.",
+      "ko": "예산 제한 없이 내일 당장 비행기를 탈 수 있다면 한 달 동안 이탈리아 남부의 작은 해안 마을들을 탐험하고 싶다."
+    },
+    {
+      "id": "l120",
+      "level": "AL",
+      "text": "Ultimately, whether you're aiming for a promotion or just traveling freely abroad, building a steady daily speaking habit pays off in ways you never expect.",
+      "ko": "궁극적으로 승진이 목표든 해외 자유여행이 목표든, 매일 꾸준한 말하기 습관을 들이는 것은 예상치 못한 방식으로 큰 보람으로 돌아온다."
+    }
+  ]
+}

@@ -1,0 +1,1174 @@
+{
+  "items": [
+    {
+      "id": "i001",
+      "en": "hang out",
+      "ko": "어울려 놀다, 시간을 보내다",
+      "ex": "I usually hang out with my friends at a café on weekends.",
+      "exKo": "주말에 보통 친구들과 카페에서 어울려 논다.",
+      "topic": "취미/여가",
+      "level": "IL"
+    },
+    {
+      "id": "i002",
+      "en": "get up",
+      "ko": "일어나다",
+      "ex": "I try to get up at seven every morning.",
+      "exKo": "나는 매일 아침 7시에 일어나려고 노력한다.",
+      "topic": "일상/감정",
+      "level": "IL"
+    },
+    {
+      "id": "i003",
+      "en": "wake up",
+      "ko": "잠에서 깨다",
+      "ex": "I woke up late because I forgot to set my alarm.",
+      "exKo": "알람 맞추는 걸 깜빡해서 늦게 깼다.",
+      "topic": "일상/감정",
+      "level": "IL"
+    },
+    {
+      "id": "i004",
+      "en": "look forward to",
+      "ko": "~을 고대하다, 기대하다",
+      "ex": "I'm really looking forward to my summer vacation.",
+      "exKo": "여름휴가를 정말 기대하고 있다.",
+      "topic": "일상/감정",
+      "level": "IL"
+    },
+    {
+      "id": "i005",
+      "en": "get along with",
+      "ko": "~와 잘 지내다",
+      "ex": "I get along really well with my coworkers.",
+      "exKo": "나는 직장 동료들과 정말 잘 지낸다.",
+      "topic": "인간관계/약속",
+      "level": "IL"
+    },
+    {
+      "id": "i006",
+      "en": "catch up with",
+      "ko": "오랜만에 근황을 나누다 / 따라잡다",
+      "ex": "I met my college friend to catch up over dinner.",
+      "exKo": "대학 친구를 만나 저녁을 먹으며 근황을 나눴다.",
+      "topic": "인간관계/약속",
+      "level": "IM1"
+    },
+    {
+      "id": "i007",
+      "en": "run out of",
+      "ko": "~이 다 떨어지다",
+      "ex": "My phone ran out of battery right before I arrived.",
+      "exKo": "도착하기 직전에 휴대폰 배터리가 다 떨어졌다.",
+      "topic": "일상/감정",
+      "level": "IL"
+    },
+    {
+      "id": "i008",
+      "en": "give up",
+      "ko": "포기하다",
+      "ex": "Learning English takes time, so don't give up.",
+      "exKo": "영어 공부는 시간이 걸리니까 포기하지 마.",
+      "topic": "일상/감정",
+      "level": "IL"
+    },
+    {
+      "id": "i009",
+      "en": "pick up",
+      "ko": "데리러 가다 / (물건을) 사 오다 / (언어를) 익히다",
+      "ex": "Could you pick up some milk on your way home?",
+      "exKo": "집에 오는 길에 우유 좀 사 올래?",
+      "topic": "일상/감정",
+      "level": "IL"
+    },
+    {
+      "id": "i010",
+      "en": "drop by",
+      "ko": "잠깐 들르다",
+      "ex": "Feel free to drop by my place anytime.",
+      "exKo": "언제든 우리 집에 편하게 들러.",
+      "topic": "인간관계/약속",
+      "level": "IM1"
+    },
+    {
+      "id": "i011",
+      "en": "take care of",
+      "ko": "~을 돌보다 / 처리하다",
+      "ex": "I have to take care of a few errands this afternoon.",
+      "exKo": "오늘 오후에 처리할 볼일이 몇 가지 있다.",
+      "topic": "일상/감정",
+      "level": "IL"
+    },
+    {
+      "id": "i012",
+      "en": "look after",
+      "ko": "~을 돌보다",
+      "ex": "My sister looked after my cat while I was away.",
+      "exKo": "내가 여행 간 동안 여동생이 내 고양이를 돌봐줬다.",
+      "topic": "일상/감정",
+      "level": "IL"
+    },
+    {
+      "id": "i013",
+      "en": "turn on / off",
+      "ko": "켜다 / 끄다",
+      "ex": "I always turn off notifications when I study.",
+      "exKo": "공부할 때는 항상 알림을 꺼 둔다.",
+      "topic": "일상/감정",
+      "level": "IL"
+    },
+    {
+      "id": "i014",
+      "en": "put on",
+      "ko": "(옷을) 입다 / (음악을) 틀다",
+      "ex": "I put on some soothing jazz music before bed.",
+      "exKo": "자기 전에 마음을 편하게 해주는 재즈 음악을 튼다.",
+      "topic": "일상/감정",
+      "level": "IL"
+    },
+    {
+      "id": "i015",
+      "en": "take off",
+      "ko": "(옷을) 벗다 / (비행기가) 이륙하다",
+      "ex": "Our flight took off thirty minutes late due to heavy rain.",
+      "exKo": "폭우 때문에 우리 비행기가 30분 늦게 이륙했다.",
+      "topic": "여행/교통",
+      "level": "IL"
+    },
+    {
+      "id": "i016",
+      "en": "check out",
+      "ko": "살펴보다, 구경하다 / 체크아웃하다",
+      "ex": "You should definitely check out that new bakery downtown.",
+      "exKo": "시내에 새로 생긴 그 빵집 꼭 한번 가봐.",
+      "topic": "취미/여가",
+      "level": "IL"
+    },
+    {
+      "id": "i017",
+      "en": "find out",
+      "ko": "알아내다, 알게 되다",
+      "ex": "I just found out that the concert was postponed.",
+      "exKo": "콘서트가 연기됐다는 걸 방금 알았다.",
+      "topic": "일상/감정",
+      "level": "IL"
+    },
+    {
+      "id": "i018",
+      "en": "set up",
+      "ko": "설치하다, 준비하다 / 약속을 잡다",
+      "ex": "Let me set up a quick meeting for tomorrow morning.",
+      "exKo": "내일 아침에 짧은 회의를 하나 잡을게.",
+      "topic": "직장/업무(AL)",
+      "level": "IM1"
+    },
+    {
+      "id": "i019",
+      "en": "clean up",
+      "ko": "치우다, 정리하다",
+      "ex": "I spend Saturday mornings cleaning up my apartment.",
+      "exKo": "토요일 아침에는 아파트를 청소하며 보낸다.",
+      "topic": "일상/감정",
+      "level": "IL"
+    },
+    {
+      "id": "i020",
+      "en": "throw away",
+      "ko": "버리다",
+      "ex": "I try not to throw away clothes that are still wearable.",
+      "exKo": "아직 입을 수 있는 옷은 버리지 않으려고 한다.",
+      "topic": "일상/감정",
+      "level": "IL"
+    },
+    {
+      "id": "i021",
+      "en": "get used to",
+      "ko": "~에 익숙해지다",
+      "ex": "It took me a few months to get used to living alone.",
+      "exKo": "혼자 사는 데 익숙해지기까지 몇 달 걸렸다.",
+      "topic": "일상/감정",
+      "level": "IM1"
+    },
+    {
+      "id": "i022",
+      "en": "be crazy about",
+      "ko": "~에 푹 빠져 있다",
+      "ex": "My brother is crazy about hiking these days.",
+      "exKo": "우리 형은 요즘 등산에 푹 빠져 있다.",
+      "topic": "취미/여가",
+      "level": "IL"
+    },
+    {
+      "id": "i023",
+      "en": "be into",
+      "ko": "~에 빠져 있다, 관심이 많다",
+      "ex": "I'm really into indie rock music lately.",
+      "exKo": "요즘 인디 록 음악에 푹 빠져 있다.",
+      "topic": "취미/여가",
+      "level": "IL"
+    },
+    {
+      "id": "i024",
+      "en": "chill out",
+      "ko": "편하게 쉬다, 긴장을 풀다",
+      "ex": "On Sundays, I just like to stay home and chill out.",
+      "exKo": "일요일에는 그냥 집에 있으면서 편하게 쉬는 걸 좋아한다.",
+      "topic": "취미/여가",
+      "level": "IM1"
+    },
+    {
+      "id": "i025",
+      "en": "wind down",
+      "ko": "긴장을 풀고 쉬다",
+      "ex": "Taking a hot shower helps me wind down after work.",
+      "exKo": "퇴근 후 따뜻한 샤워를 하면 긴장이 풀린다.",
+      "topic": "취미/여가",
+      "level": "IM2"
+    },
+    {
+      "id": "i026",
+      "en": "in charge of",
+      "ko": "~을 담당하는, 책임지는",
+      "ex": "I'm in charge of managing our team's weekly schedule.",
+      "exKo": "나는 우리 팀의 주간 일정 관리를 담당하고 있다.",
+      "topic": "직장/업무(AL)",
+      "level": "IM2"
+    },
+    {
+      "id": "i027",
+      "en": "keep track of",
+      "ko": "~을 계속 파악하다, 기록하다",
+      "ex": "I use a calendar app to keep track of all my deadlines.",
+      "exKo": "모든 마감 기한을 파악하기 위해 캘린더 앱을 쓴다.",
+      "topic": "직장/업무(AL)",
+      "level": "IM3"
+    },
+    {
+      "id": "i028",
+      "en": "come up with",
+      "ko": "(아이디어·해결책을) 떠올리다",
+      "ex": "We need to come up with a better backup plan.",
+      "exKo": "우리는 더 나은 대안을 떠올려야 한다.",
+      "topic": "직장/업무(AL)",
+      "level": "IM2"
+    },
+    {
+      "id": "i029",
+      "en": "figure out",
+      "ko": "알아내다, 해결하다",
+      "ex": "It took me an hour to figure out what caused the error.",
+      "exKo": "오류의 원인을 알아내는 데 한 시간이 걸렸다.",
+      "topic": "문제해결/롤플레이",
+      "level": "IM2"
+    },
+    {
+      "id": "i030",
+      "en": "work out",
+      "ko": "잘 풀리다, 해결되다 / 운동하다",
+      "ex": "Don't worry—I'm sure everything will work out in the end.",
+      "exKo": "걱정 마, 결국 다 잘 풀릴 거야.",
+      "topic": "문제해결/롤플레이",
+      "level": "IM2"
+    },
+    {
+      "id": "i031",
+      "en": "on short notice",
+      "ko": "촉박하게, 갑작스럽게",
+      "ex": "I'm really sorry for canceling our meeting on short notice.",
+      "exKo": "갑작스럽게 회의를 취소하게 되어 정말 죄송합니다.",
+      "topic": "직장/업무(AL)",
+      "level": "IH"
+    },
+    {
+      "id": "i032",
+      "en": "due to",
+      "ko": "~ 때문에 (공식·실용)",
+      "ex": "The train was delayed due to a signal problem.",
+      "exKo": "신호 문제 때문에 기차가 지연되었다.",
+      "topic": "직장/업무(AL)",
+      "level": "IM2"
+    },
+    {
+      "id": "i033",
+      "en": "meet a deadline",
+      "ko": "마감 기한을 맞추다",
+      "ex": "We worked overtime all week to meet the deadline.",
+      "exKo": "마감을 맞추기 위해 일주일 내내 야근했다.",
+      "topic": "직장/업무(AL)",
+      "level": "IM3"
+    },
+    {
+      "id": "i034",
+      "en": "fall behind",
+      "ko": "뒤처지다, 밀리다",
+      "ex": "I got sick for three days and fell behind on my work.",
+      "exKo": "3일 동안 아파서 업무가 밀려버렸다.",
+      "topic": "직장/업무(AL)",
+      "level": "IH"
+    },
+    {
+      "id": "i035",
+      "en": "follow up on",
+      "ko": "~에 대해 후속 조치를 취하다",
+      "ex": "I'll follow up on your request and email you by Friday.",
+      "exKo": "요청하신 건에 대해 후속 확인 후 금요일까지 이메일 드리겠습니다.",
+      "topic": "직장/업무(AL)",
+      "level": "AL"
+    },
+    {
+      "id": "i036",
+      "en": "wrap up",
+      "ko": "마무리하다, 끝내다",
+      "ex": "Let's wrap up this meeting and grab some lunch.",
+      "exKo": "이번 회의 마무리하고 점심 먹으러 갑시다.",
+      "topic": "직장/업무(AL)",
+      "level": "IH"
+    },
+    {
+      "id": "i037",
+      "en": "put off",
+      "ko": "미루다, 연기하다",
+      "ex": "I shouldn't put off going to the dentist any longer.",
+      "exKo": "치과 가는 걸 더 이상 미루면 안 된다.",
+      "topic": "직장/업무(AL)",
+      "level": "IM2"
+    },
+    {
+      "id": "i038",
+      "en": "call off",
+      "ko": "취소하다",
+      "ex": "They had to call off the outdoor festival because of the typhoon.",
+      "exKo": "태풍 때문에 야외 축제를 취소해야 했다.",
+      "topic": "문제해결/롤플레이",
+      "level": "IM3"
+    },
+    {
+      "id": "i039",
+      "en": "sort out",
+      "ko": "해결하다, 정리하다",
+      "ex": "Thank you for helping me sort out this billing issue so quickly.",
+      "exKo": "결제 문제를 이렇게 빨리 해결해 주셔서 감사합니다.",
+      "topic": "문제해결/롤플레이",
+      "level": "IH"
+    },
+    {
+      "id": "i040",
+      "en": "deal with",
+      "ko": "다루다, 대처하다",
+      "ex": "Dealing with angry customers used to stress me out.",
+      "exKo": "화난 고객들을 응대하는 게 예전엔 정말 스트레스였다.",
+      "topic": "직장/업무(AL)",
+      "level": "IM2"
+    },
+    {
+      "id": "i041",
+      "en": "carry out",
+      "ko": "수행하다, 실행하다",
+      "ex": "Our team carried out a user survey before launching the app.",
+      "exKo": "우리 팀은 앱 출시 전에 사용자 설문조사를 진행했다.",
+      "topic": "직장/업무(AL)",
+      "level": "IH"
+    },
+    {
+      "id": "i042",
+      "en": "reach a compromise",
+      "ko": "절충안에 도달하다, 타협하다",
+      "ex": "After a long discussion, both sides finally reached a compromise.",
+      "exKo": "긴 논의 끝에 양측이 마침내 타협점을 찾았다.",
+      "topic": "직장/업무(AL)",
+      "level": "AL"
+    },
+    {
+      "id": "i043",
+      "en": "make up for",
+      "ko": "~을 만회하다, 보상하다",
+      "ex": "Let me buy you dinner to make up for being late.",
+      "exKo": "늦은 걸 만회하게 저녁 내가 살게.",
+      "topic": "문제해결/롤플레이",
+      "level": "IH"
+    },
+    {
+      "id": "i044",
+      "en": "take into account",
+      "ko": "~을 고려하다",
+      "ex": "We have to take traffic into account when planning the trip.",
+      "exKo": "여행을 계획할 때는 교통 체증을 고려해야 한다.",
+      "topic": "의견/토론(AL)",
+      "level": "AL"
+    },
+    {
+      "id": "i045",
+      "en": "in advance",
+      "ko": "미리, 사전에",
+      "ex": "It's always cheaper if you book your flight in advance.",
+      "exKo": "항공권은 미리 예약하는 게 항상 더 저렴하다.",
+      "topic": "여행/교통",
+      "level": "IM1"
+    },
+    {
+      "id": "i046",
+      "en": "on behalf of",
+      "ko": "~을 대표하여, 대신하여",
+      "ex": "I'm calling on behalf of my team to reserve a conference room.",
+      "exKo": "팀을 대표해서 회의실을 예약하려고 전화했습니다.",
+      "topic": "직장/업무(AL)",
+      "level": "AL"
+    },
+    {
+      "id": "i047",
+      "en": "be swamped with",
+      "ko": "~로 눈코 뜰 새 없이 바쁘다",
+      "ex": "I've been completely swamped with deadlines this week.",
+      "exKo": "이번 주에 마감 때문에 완전히 눈코 뜰 새 없이 바빴다.",
+      "topic": "직장/업무(AL)",
+      "level": "AL"
+    },
+    {
+      "id": "i048",
+      "en": "burn out",
+      "ko": "번아웃이 오다, 지쳐버리다",
+      "ex": "If you never take a break, you'll eventually burn out.",
+      "exKo": "전혀 쉬지 않으면 결국 번아웃이 올 거야.",
+      "topic": "건강/운동",
+      "level": "IH"
+    },
+    {
+      "id": "i049",
+      "en": "cut back on",
+      "ko": "~을 줄이다",
+      "ex": "I'm trying to cut back on coffee and drink more water.",
+      "exKo": "커피를 줄이고 물을 더 많이 마시려고 노력 중이다.",
+      "topic": "건강/운동",
+      "level": "IM3"
+    },
+    {
+      "id": "i050",
+      "en": "run into",
+      "ko": "우연히 만나다 / (문제에) 부딪히다",
+      "ex": "We ran into an unexpected glitch right before the presentation.",
+      "exKo": "발표 직전에 예상치 못한 오류에 부딪혔다.",
+      "topic": "문제해결/롤플레이",
+      "level": "IM3"
+    },
+    {
+      "id": "i051",
+      "en": "turn out",
+      "ko": "결국 ~로 밝혀지다, ~하게 되다",
+      "ex": "I was nervous at first, but the trip turned out amazing.",
+      "exKo": "처음엔 긴장했지만 여행이 정말 멋지게 끝났다.",
+      "topic": "일상/감정",
+      "level": "IM2"
+    },
+    {
+      "id": "i052",
+      "en": "end up ~ing",
+      "ko": "결국 ~하게 되다",
+      "ex": "It rained so hard that we ended up staying at a café all afternoon.",
+      "exKo": "비가 너무 많이 와서 결국 오후 내내 카페에 있게 됐다.",
+      "topic": "일상/감정",
+      "level": "IM2"
+    },
+    {
+      "id": "i053",
+      "en": "pull off",
+      "ko": "(어려운 일을) 해내다",
+      "ex": "I didn't think we could finish in two days, but we pulled it off.",
+      "exKo": "이틀 만에 끝낼 수 있을지 몰랐는데 결국 해냈다.",
+      "topic": "직장/업무(AL)",
+      "level": "AL"
+    },
+    {
+      "id": "i054",
+      "en": "step up",
+      "ko": "나서다, 한 단계 끌어올리다",
+      "ex": "When our team leader was sick, everyone stepped up to help.",
+      "exKo": "팀장님이 아프셨을 때 모두가 나서서 도와주었다.",
+      "topic": "직장/업무(AL)",
+      "level": "AL"
+    },
+    {
+      "id": "i055",
+      "en": "keep someone posted",
+      "ko": "~에게 계속 상황을 알리다",
+      "ex": "Thanks for checking—please keep me posted on the delivery.",
+      "exKo": "확인해 주셔서 감사합니다. 배송 상황을 계속 알려주세요.",
+      "topic": "문제해결/롤플레이",
+      "level": "IH"
+    },
+    {
+      "id": "i056",
+      "en": "hit it off",
+      "ko": "처음부터 죽이 잘 맞다",
+      "ex": "We met at a study group and hit it off right away.",
+      "exKo": "스터디 모임에서 만났는데 처음부터 죽이 잘 맞았다.",
+      "topic": "인간관계/약속",
+      "level": "IH"
+    },
+    {
+      "id": "i057",
+      "en": "keep in touch",
+      "ko": "연락하고 지내다",
+      "ex": "Even though she moved abroad, we still keep in touch.",
+      "exKo": "그녀가 해외로 이사 갔지만 우리는 여전히 연락하고 지낸다.",
+      "topic": "인간관계/약속",
+      "level": "IM1"
+    },
+    {
+      "id": "i058",
+      "en": "lose touch with",
+      "ko": "~와 연락이 끊기다",
+      "ex": "I lost touch with most of my elementary school friends.",
+      "exKo": "초등학교 친구들 대부분과는 연락이 끊겼다.",
+      "topic": "인간관계/약속",
+      "level": "IM2"
+    },
+    {
+      "id": "i059",
+      "en": "count on",
+      "ko": "~을 믿다, 의지하다",
+      "ex": "She's a true friend I can always count on.",
+      "exKo": "그녀는 내가 언제든 의지할 수 있는 진정한 친구다.",
+      "topic": "인간관계/약속",
+      "level": "IM2"
+    },
+    {
+      "id": "i060",
+      "en": "let someone down",
+      "ko": "~을 실망시키다",
+      "ex": "I worked extra hard because I didn't want to let my team down.",
+      "exKo": "팀을 실망시키고 싶지 않아서 더 열심히 일했다.",
+      "topic": "인간관계/약속",
+      "level": "IM3"
+    },
+    {
+      "id": "i061",
+      "en": "make it",
+      "ko": "(약속·시간에) 맞춰 가다, 해내다",
+      "ex": "I'm sorry, I don't think I can make it to dinner tonight.",
+      "exKo": "미안해, 오늘 저녁 식사에는 못 갈 것 같아.",
+      "topic": "인간관계/약속",
+      "level": "IM1"
+    },
+    {
+      "id": "i062",
+      "en": "rain check",
+      "ko": "다음 기회로 미루기",
+      "ex": "I'm super busy tonight—can I take a rain check?",
+      "exKo": "오늘 밤 너무 바쁜데 다음으로 미뤄도 될까?",
+      "topic": "인간관계/약속",
+      "level": "AL"
+    },
+    {
+      "id": "i063",
+      "en": "cheer up",
+      "ko": "기운을 내다, 기운을 북돋우다",
+      "ex": "Whenever I feel down, upbeat music cheers me up.",
+      "exKo": "기분이 가라앉을 때마다 신나는 음악을 들으면 기운이 난다.",
+      "topic": "일상/감정",
+      "level": "IL"
+    },
+    {
+      "id": "i064",
+      "en": "freak out",
+      "ko": "기겁하다, 패닉에 빠지다",
+      "ex": "I totally freaked out when I couldn't find my passport.",
+      "exKo": "여권이 안 보여서 완전히 패닉에 빠졌다.",
+      "topic": "일상/감정",
+      "level": "IH"
+    },
+    {
+      "id": "i065",
+      "en": "blow off steam",
+      "ko": "스트레스를 풀다",
+      "ex": "Going to a karaoke room is my favorite way to blow off steam.",
+      "exKo": "노래방 가는 게 내가 스트레스를 푸는 최애 방법이다.",
+      "topic": "취미/여가",
+      "level": "AL"
+    },
+    {
+      "id": "i066",
+      "en": "clear one's head",
+      "ko": "머리를 식히다",
+      "ex": "A short walk by the river really helps me clear my head.",
+      "exKo": "강가를 잠깐 산책하면 정말 머리가 맑아진다.",
+      "topic": "취미/여가",
+      "level": "IM3"
+    },
+    {
+      "id": "i067",
+      "en": "be on the same page",
+      "ko": "같은 생각을 하다, 의견이 일치하다",
+      "ex": "Let's have a quick chat to make sure we're on the same page.",
+      "exKo": "우리 생각이 같은지 확인하려고 잠깐 이야기하자.",
+      "topic": "직장/업무(AL)",
+      "level": "AL"
+    },
+    {
+      "id": "i068",
+      "en": "break the ice",
+      "ko": "어색한 분위기를 깨다",
+      "ex": "He told a funny joke to break the ice at the start of the meeting.",
+      "exKo": "그는 회의 시작할 때 어색한 분위기를 깨려고 재밌는 농담을 했다.",
+      "topic": "인간관계/약속",
+      "level": "IH"
+    },
+    {
+      "id": "i069",
+      "en": "have someone's back",
+      "ko": "~의 든든한 편이 되어주다",
+      "ex": "It feels great knowing my colleagues always have my back.",
+      "exKo": "동료들이 항상 내 편이 되어준다는 걸 알면 든든하다.",
+      "topic": "인간관계/약속",
+      "level": "AL"
+    },
+    {
+      "id": "i070",
+      "en": "drift apart",
+      "ko": "서서히 멀어지다",
+      "ex": "After college, we got busy with work and slowly drifted apart.",
+      "exKo": "대학 졸업 후 일하느라 바빠져서 서서히 멀어졌다.",
+      "topic": "인간관계/약속",
+      "level": "AL"
+    },
+    {
+      "id": "i071",
+      "en": "speak one's mind",
+      "ko": "속마음을 솔직히 말하다",
+      "ex": "I appreciate friends who aren't afraid to speak their minds.",
+      "exKo": "솔직하게 속마음을 말할 줄 아는 친구들이 좋다.",
+      "topic": "인간관계/약속",
+      "level": "IH"
+    },
+    {
+      "id": "i072",
+      "en": "get on one's nerves",
+      "ko": "신경을 거슬리게 하다, 짜증 나게 하다",
+      "ex": "People talking loudly on the subway really get on my nerves.",
+      "exKo": "지하철에서 크게 통화하는 사람들은 정말 신경 거슬린다.",
+      "topic": "일상/감정",
+      "level": "IH"
+    },
+    {
+      "id": "i073",
+      "en": "feel under the weather",
+      "ko": "몸이 좀 안 좋다, 컨디션이 안 좋다",
+      "ex": "I was feeling under the weather, so I went to bed early.",
+      "exKo": "몸이 좀 으슬으슬해서 일찍 잠자리에 들었다.",
+      "topic": "건강/운동",
+      "level": "IH"
+    },
+    {
+      "id": "i074",
+      "en": "be fed up with",
+      "ko": "~에 진절머리가 나다",
+      "ex": "I'm fed up with getting stuck in traffic every morning.",
+      "exKo": "매일 아침 교통 체증에 갇히는 게 지긋지긋하다.",
+      "topic": "일상/감정",
+      "level": "AL"
+    },
+    {
+      "id": "i075",
+      "en": "be thrilled",
+      "ko": "너무 신나다, 감격하다",
+      "ex": "I was thrilled when I heard I passed the final interview.",
+      "exKo": "최종 면접에 합격했다는 소식을 듣고 너무 기뻤다.",
+      "topic": "일상/감정",
+      "level": "IH"
+    },
+    {
+      "id": "i076",
+      "en": "get away from it all",
+      "ko": "일상에서 벗어나다",
+      "ex": "Once a year, I like to go to a quiet island to get away from it all.",
+      "exKo": "1년에 한 번은 일상에서 벗어나 조용한 섬에 가고 싶다.",
+      "topic": "여행/교통",
+      "level": "IH"
+    },
+    {
+      "id": "i077",
+      "en": "hit the road",
+      "ko": "출발하다, 길을 떠나다",
+      "ex": "We packed our bags and hit the road at six in the morning.",
+      "exKo": "짐을 싸서 아침 6시에 출발했다.",
+      "topic": "여행/교통",
+      "level": "IM3"
+    },
+    {
+      "id": "i078",
+      "en": "off the beaten track",
+      "ko": "사람 발길이 적은, 숨겨진 명소의",
+      "ex": "I prefer exploring cafés that are off the beaten track.",
+      "exKo": "관광객이 몰리지 않는 숨은 카페를 탐험하는 걸 좋아한다.",
+      "topic": "여행/교통",
+      "level": "AL"
+    },
+    {
+      "id": "i079",
+      "en": "soak up the atmosphere",
+      "ko": "분위기를 만끽하다",
+      "ex": "I love sitting by the café window and just soaking up the atmosphere.",
+      "exKo": "카페 창가에 앉아 그냥 분위기를 만끽하는 게 좋다.",
+      "topic": "취미/여가",
+      "level": "AL"
+    },
+    {
+      "id": "i080",
+      "en": "stumble upon",
+      "ko": "우연히 발견하다",
+      "ex": "We stumbled upon an amazing little bakery while walking around.",
+      "exKo": "걷다가 정말 멋진 작은 빵집을 우연히 발견했다.",
+      "topic": "여행/교통",
+      "level": "AL"
+    },
+    {
+      "id": "i081",
+      "en": "pack light",
+      "ko": "짐을 가볍게 싸다",
+      "ex": "I always try to pack light so I can move around easily.",
+      "exKo": "편하게 이동할 수 있게 항상 짐을 가볍게 싸려고 한다.",
+      "topic": "여행/교통",
+      "level": "IM2"
+    },
+    {
+      "id": "i082",
+      "en": "check in",
+      "ko": "체크인하다",
+      "ex": "We checked in early and left our bags at the front desk.",
+      "exKo": "일찍 체크인하고 프런트 데스크에 짐을 맡겼다.",
+      "topic": "여행/교통",
+      "level": "IL"
+    },
+    {
+      "id": "i083",
+      "en": "get stuck in traffic",
+      "ko": "교통 체증에 갇히다",
+      "ex": "We got stuck in traffic for almost two hours on the highway.",
+      "exKo": "고속도로에서 거의 두 시간 동안 차가 막혔다.",
+      "topic": "여행/교통",
+      "level": "IM1"
+    },
+    {
+      "id": "i084",
+      "en": "catch a bus / train",
+      "ko": "버스/기차를 타다",
+      "ex": "I had to sprint to catch the last subway home.",
+      "exKo": "막차를 타려고 전력 질주해야 했다.",
+      "topic": "여행/교통",
+      "level": "IL"
+    },
+    {
+      "id": "i085",
+      "en": "miss out on",
+      "ko": "(좋은 기회를) 놓치다",
+      "ex": "I felt sad to miss out on my friend's wedding.",
+      "exKo": "친구 결혼식에 못 가서 아쉬웠다.",
+      "topic": "취미/여가",
+      "level": "IM3"
+    },
+    {
+      "id": "i086",
+      "en": "binge-watch",
+      "ko": "몰아보기하다, 정주행하다",
+      "ex": "I binge-watched an entire Korean drama series over the weekend.",
+      "exKo": "주말 동안 한국 드라마 한 시리즈를 통째로 정주행했다.",
+      "topic": "취미/여가",
+      "level": "IM2"
+    },
+    {
+      "id": "i087",
+      "en": "sing along",
+      "ko": "따라 부르다",
+      "ex": "The whole crowd sang along to the band's most famous song.",
+      "exKo": "관객 전체가 밴드의 가장 유명한 노래를 따라 불렀다.",
+      "topic": "취미/여가",
+      "level": "IM1"
+    },
+    {
+      "id": "i088",
+      "en": "people-watch",
+      "ko": "사람 구경하다",
+      "ex": "Sitting at a terrace café to people-watch is surprisingly relaxing.",
+      "exKo": "테라스 카페에 앉아 사람 구경하는 게 의외로 힐링이 된다.",
+      "topic": "취미/여가",
+      "level": "IH"
+    },
+    {
+      "id": "i089",
+      "en": "lose track of time",
+      "ko": "시간 가는 줄 모르다",
+      "ex": "The movie was so gripping that I completely lost track of time.",
+      "exKo": "영화가 너무 몰입감 있어서 시간 가는 줄 몰랐다.",
+      "topic": "취미/여가",
+      "level": "IH"
+    },
+    {
+      "id": "i090",
+      "en": "make the most of",
+      "ko": "~을 최대한 활용하다",
+      "ex": "Even though it was a short weekend trip, we made the most of it.",
+      "exKo": "짧은 주말 여행이었지만 최대한 알차게 보냈다.",
+      "topic": "여행/교통",
+      "level": "IH"
+    },
+    {
+      "id": "i091",
+      "en": "try on",
+      "ko": "(옷·신발을) 입어/신어 보다",
+      "ex": "I always try on shoes in the store before buying them.",
+      "exKo": "신발은 사기 전에 항상 매장에서 신어 본다.",
+      "topic": "쇼핑/돈",
+      "level": "IL"
+    },
+    {
+      "id": "i092",
+      "en": "shop around",
+      "ko": "여기저기 가격을 비교하며 둘러보다",
+      "ex": "Before buying a laptop, I like to shop around online first.",
+      "exKo": "노트북을 사기 전에 먼저 온라인에서 가격을 비교해 본다.",
+      "topic": "쇼핑/돈",
+      "level": "IM2"
+    },
+    {
+      "id": "i093",
+      "en": "break the bank",
+      "ko": "큰돈이 들다, 파산할 정도로 비싸다",
+      "ex": "You can have a fantastic weekend trip without breaking the bank.",
+      "exKo": "큰돈을 들이지 않고도 멋진 주말 여행을 할 수 있다.",
+      "topic": "쇼핑/돈",
+      "level": "AL"
+    },
+    {
+      "id": "i094",
+      "en": "worth every penny",
+      "ko": "돈이 전혀 아깝지 않다",
+      "ex": "The concert ticket was pricey, but it was worth every penny.",
+      "exKo": "콘서트 표가 비쌌지만 돈이 전혀 아깝지 않았다.",
+      "topic": "쇼핑/돈",
+      "level": "IH"
+    },
+    {
+      "id": "i095",
+      "en": "on a tight budget",
+      "ko": "예산이 빠듯한",
+      "ex": "When I was a college student, I always traveled on a tight budget.",
+      "exKo": "대학생 때는 항상 빠듯한 예산으로 여행했다.",
+      "topic": "쇼핑/돈",
+      "level": "IH"
+    },
+    {
+      "id": "i096",
+      "en": "rip-off",
+      "ko": "바가지, 터무니없이 비싼 것",
+      "ex": "Ten dollars for a tiny bottle of water at the airport is a total rip-off.",
+      "exKo": "공항에서 작은 생수 한 병에 10달러는 완전 바가지다.",
+      "topic": "쇼핑/돈",
+      "level": "AL"
+    },
+    {
+      "id": "i097",
+      "en": "treat oneself to",
+      "ko": "자신에게 ~을 선물하다",
+      "ex": "After a tough week, I like to treat myself to a nice dessert.",
+      "exKo": "힘든 한 주를 보낸 뒤에는 나에게 맛있는 디저트를 선물한다.",
+      "topic": "쇼핑/돈",
+      "level": "IH"
+    },
+    {
+      "id": "i098",
+      "en": "split the bill",
+      "ko": "더치페이하다, 계산을 나누다",
+      "ex": "My coworkers and I usually split the bill using a banking app.",
+      "exKo": "동료들과 나는 보통 뱅킹 앱으로 점심값을 나눈다.",
+      "topic": "쇼핑/돈",
+      "level": "IM1"
+    },
+    {
+      "id": "i099",
+      "en": "save up for",
+      "ko": "~을 사려고 돈을 모으다",
+      "ex": "I'm saving up for a trip to Europe next autumn.",
+      "exKo": "내년 가을 유럽 여행을 가려고 돈을 모으고 있다.",
+      "topic": "쇼핑/돈",
+      "level": "IM1"
+    },
+    {
+      "id": "i100",
+      "en": "pay off",
+      "ko": "성과를 거두다, 보람이 있다 / 빚을 갚다",
+      "ex": "All those months of daily English practice finally paid off.",
+      "exKo": "몇 달간 매일 영어 연습한 보람이 마침내 나타났다.",
+      "topic": "일상/감정",
+      "level": "IH"
+    },
+    {
+      "id": "i101",
+      "en": "stay in shape",
+      "ko": "건강과 체력을 유지하다",
+      "ex": "I jog three times a week just to stay in shape.",
+      "exKo": "체력을 유지하려고 일주일에 세 번 조깅한다.",
+      "topic": "건강/운동",
+      "level": "IM1"
+    },
+    {
+      "id": "i102",
+      "en": "get back in shape",
+      "ko": "다시 체력을 되찾다",
+      "ex": "After gaining weight over the winter, I'm trying to get back in shape.",
+      "exKo": "겨울 동안 살이 쪄서 다시 체력을 되찾으려고 노력 중이다.",
+      "topic": "건강/운동",
+      "level": "IM3"
+    },
+    {
+      "id": "i103",
+      "en": "warm up",
+      "ko": "준비운동을 하다",
+      "ex": "Always warm up for five minutes before running to avoid injury.",
+      "exKo": "부상을 막으려면 달리기 전에 항상 5분간 준비운동을 해라.",
+      "topic": "건강/운동",
+      "level": "IL"
+    },
+    {
+      "id": "i104",
+      "en": "come down with",
+      "ko": "(감기 등 병에) 걸리다",
+      "ex": "I came down with a bad cold right before my trip.",
+      "exKo": "여행 직전에 심한 감기에 걸렸다.",
+      "topic": "건강/운동",
+      "level": "IM3"
+    },
+    {
+      "id": "i105",
+      "en": "get over",
+      "ko": "(병·실망을) 극복하다, 회복하다",
+      "ex": "It took me a full week to get over the flu.",
+      "exKo": "독감에서 완전히 회복하는 데 꼬박 일주일이 걸렸다.",
+      "topic": "건강/운동",
+      "level": "IM2"
+    },
+    {
+      "id": "i106",
+      "en": "sleep in",
+      "ko": "늦잠을 자다",
+      "ex": "My favorite thing about Saturday is getting to sleep in.",
+      "exKo": "토요일에 가장 좋은 건 늦잠을 잘 수 있다는 거다.",
+      "topic": "건강/운동",
+      "level": "IM1"
+    },
+    {
+      "id": "i107",
+      "en": "stay up late",
+      "ko": "밤늦게까지 안 자고 깨어 있다",
+      "ex": "I used to stay up late watching YouTube, which ruined my mornings.",
+      "exKo": "예전엔 유튜브 보느라 밤늦게까지 깨어 있어서 아침을 망치곤 했다.",
+      "topic": "건강/운동",
+      "level": "IL"
+    },
+    {
+      "id": "i108",
+      "en": "grab a bite",
+      "ko": "간단히 요기하다",
+      "ex": "Let's grab a quick bite before the movie starts.",
+      "exKo": "영화 시작하기 전에 간단히 뭐 좀 먹자.",
+      "topic": "취미/여가",
+      "level": "IM2"
+    },
+    {
+      "id": "i109",
+      "en": "skip a meal",
+      "ko": "식사를 거르다",
+      "ex": "I try never to skip breakfast even when I'm in a rush.",
+      "exKo": "아무리 바빠도 아침 식사는 절대 거르지 않으려고 한다.",
+      "topic": "건강/운동",
+      "level": "IM1"
+    },
+    {
+      "id": "i110",
+      "en": "recharge one's batteries",
+      "ko": "재충전하다, 기력을 회복하다",
+      "ex": "Spending a quiet afternoon in nature really helps me recharge my batteries.",
+      "exKo": "자연 속에서 조용한 오후를 보내면 정말 재충전이 된다.",
+      "topic": "건강/운동",
+      "level": "IH"
+    },
+    {
+      "id": "i111",
+      "en": "pros and cons",
+      "ko": "장단점",
+      "ex": "Working from home definitely has its pros and cons.",
+      "exKo": "재택근무는 확실히 장단점이 있다.",
+      "topic": "의견/토론(AL)",
+      "level": "IM3"
+    },
+    {
+      "id": "i112",
+      "en": "the best of both worlds",
+      "ko": "두 가지의 장점만 취한 것",
+      "ex": "Hybrid work gives employees the best of both worlds.",
+      "exKo": "하이브리드 근무는 직원들에게 두 방식의 장점만 제공한다.",
+      "topic": "의견/토론(AL)",
+      "level": "AL"
+    },
+    {
+      "id": "i113",
+      "en": "in the long run",
+      "ko": "장기적으로 볼 때",
+      "ex": "Investing in good sleep pays off in the long run.",
+      "exKo": "좋은 수면에 투자하는 것은 장기적으로 보람이 있다.",
+      "topic": "의견/토론(AL)",
+      "level": "IH"
+    },
+    {
+      "id": "i114",
+      "en": "on top of that",
+      "ko": "게다가, 설상가상으로",
+      "ex": "The room was spotless, and on top of that, the breakfast was free.",
+      "exKo": "방이 티끌 하나 없이 깨끗했고, 게다가 조식도 무료였다.",
+      "topic": "의견/토론(AL)",
+      "level": "IM3"
+    },
+    {
+      "id": "i115",
+      "en": "that being said",
+      "ko": "그렇긴 하지만, 그럼에도 불구하고",
+      "ex": "Traveling abroad is pricey; that being said, it's totally worth it.",
+      "exKo": "해외여행은 비싸긴 하지만, 그럼에도 충분히 가치가 있다.",
+      "topic": "의견/토론(AL)",
+      "level": "AL"
+    },
+    {
+      "id": "i116",
+      "en": "take ~ for granted",
+      "ko": "~을 당연하게 여기다",
+      "ex": "We often take clean air and good health for granted until we lose them.",
+      "exKo": "우리는 맑은 공기와 건강을 잃기 전까지 당연하게 여기곤 한다.",
+      "topic": "의견/토론(AL)",
+      "level": "AL"
+    },
+    {
+      "id": "i117",
+      "en": "a game-changer",
+      "ko": "판도를 바꾸는 것, 혁신적인 변화",
+      "ex": "Mobile banking apps have been a complete game-changer in Korea.",
+      "exKo": "모바일 뱅킹 앱은 한국에서 완전히 판도를 바꿔 놓았다.",
+      "topic": "의견/토론(AL)",
+      "level": "AL"
+    },
+    {
+      "id": "i118",
+      "en": "night and day",
+      "ko": "하늘과 땅 차이, 완전히 다른",
+      "ex": "The difference between phones ten years ago and today is night and day.",
+      "exKo": "10년 전 휴대폰과 오늘날 휴대폰의 차이는 하늘과 땅 차이다.",
+      "topic": "의견/토론(AL)",
+      "level": "AL"
+    },
+    {
+      "id": "i119",
+      "en": "hands down",
+      "ko": "단연코, 압도적으로",
+      "ex": "That little ramen shop in Kyoto was hands down the best meal of my trip.",
+      "exKo": "교토의 그 작은 라멘 가게는 단연코 내 여행 최고의 식사였다.",
+      "topic": "의견/토론(AL)",
+      "level": "AL"
+    },
+    {
+      "id": "i120",
+      "en": "out of nowhere",
+      "ko": "갑자기, 뜬금없이",
+      "ex": "It was sunny all morning, and then out of nowhere it started pouring.",
+      "exKo": "아침 내내 화창했는데 갑자기 폭우가 쏟아졌다.",
+      "topic": "일상/감정",
+      "level": "IH"
+    },
+    {
+      "id": "i121",
+      "en": "at the end of the day",
+      "ko": "결국에는, 궁극적으로",
+      "ex": "At the end of the day, consistency matters more than talent.",
+      "exKo": "결국에는 재능보다 꾸준함이 더 중요하다.",
+      "topic": "의견/토론(AL)",
+      "level": "AL"
+    },
+    {
+      "id": "i122",
+      "en": "make a big difference",
+      "ko": "큰 차이를 만들다",
+      "ex": "Even small recycling habits can make a big difference over time.",
+      "exKo": "작은 분리수거 습관도 시간이 지나면 큰 차이를 만들 수 있다.",
+      "topic": "의견/토론(AL)",
+      "level": "IM3"
+    },
+    {
+      "id": "i123",
+      "en": "for the most part",
+      "ko": "대체로, 대부분",
+      "ex": "For the most part, I'm really satisfied with my neighborhood.",
+      "exKo": "대체로 나는 우리 동네에 정말 만족한다.",
+      "topic": "의견/토론(AL)",
+      "level": "IH"
+    },
+    {
+      "id": "i124",
+      "en": "once in a while",
+      "ko": "가끔씩, 이따금",
+      "ex": "I cook at home on weekdays, but I eat out once in a while.",
+      "exKo": "평일엔 집에서 요리하지만 가끔씩 외식한다.",
+      "topic": "일상/감정",
+      "level": "IM1"
+    },
+    {
+      "id": "i125",
+      "en": "every now and then",
+      "ko": "때때로, 가끔",
+      "ex": "Every now and then, I like to take a spontaneous solo day trip.",
+      "exKo": "때때로 즉흥적으로 혼자 당일치기 여행을 떠나는 걸 좋아한다.",
+      "topic": "일상/감정",
+      "level": "IM3"
+    },
+    {
+      "id": "i126",
+      "en": "a double-edged sword",
+      "ko": "양날의 검",
+      "ex": "Social media is a double-edged sword—it connects people, yet it causes stress.",
+      "exKo": "소셜 미디어는 사람들을 연결해 주지만 스트레스도 주는 양날의 검이다.",
+      "topic": "의견/토론(AL)",
+      "level": "AL"
+    },
+    {
+      "id": "i127",
+      "en": "get the hang of",
+      "ko": "~의 요령을 터득하다",
+      "ex": "Speaking in full paragraphs felt hard at first, but I'm getting the hang of it.",
+      "exKo": "문단 단위로 말하는 게 처음엔 어려웠지만 이제 요령이 생기고 있다.",
+      "topic": "일상/감정",
+      "level": "AL"
+    },
+    {
+      "id": "i128",
+      "en": "stick to",
+      "ko": "~을 고수하다, 꾸준히 지키다",
+      "ex": "It's hard to stick to a diet during the holiday season.",
+      "exKo": "명절 연휴 동안 식단을 꾸준히 지키기는 어렵다.",
+      "topic": "건강/운동",
+      "level": "IM3"
+    },
+    {
+      "id": "i129",
+      "en": "speak of the devil",
+      "ko": "호랑이도 제 말 하면 온다더니",
+      "ex": "Oh, speak of the devil—here comes Minsu right now!",
+      "exKo": "어, 호랑이도 제 말 하면 온다더니 민수 지금 오네!",
+      "topic": "인간관계/약속",
+      "level": "IH"
+    },
+    {
+      "id": "i130",
+      "en": "call it a day",
+      "ko": "오늘 일/활동을 마무리하다",
+      "ex": "We've been studying for three hours, so let's call it a day.",
+      "exKo": "세 시간이나 공부했으니 오늘은 이만 마무리하자.",
+      "topic": "직장/업무(AL)",
+      "level": "IH"
+    }
+  ]
+}

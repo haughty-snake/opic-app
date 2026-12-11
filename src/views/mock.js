@@ -220,7 +220,12 @@ export default function mock(root) {
     $('#again', root).onclick = () => { phase = 'setup'; renderSetup(); };
   }
 
-  function stopAll() { clearInterval(timer); stopSpeaking(); if (rec) rec.stop(); }
+  function stopAll() {
+    clearInterval(timer);
+    stopSpeaking();
+    if (rec) { rec.stop(); rec = null; }
+    if (audioRec) { audioRec.stop().catch(() => {}); audioRec = null; }
+  }
   renderSetup();
   return stopAll;
 }

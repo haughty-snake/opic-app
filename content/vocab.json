@@ -1,0 +1,2929 @@
+{
+  "items": [
+    {
+      "id": "v001",
+      "en": "commute",
+      "ko": "통근하다",
+      "ex": "I commute to work by subway.",
+      "exKo": "나는 지하철로 통근한다.",
+      "topic": "교통",
+      "level": "IL"
+    },
+    {
+      "id": "v002",
+      "en": "major in",
+      "ko": "~을 전공하다",
+      "ex": "I majored in business in college.",
+      "exKo": "나는 대학에서 경영학을 전공했다.",
+      "topic": "자기소개",
+      "level": "IL"
+    },
+    {
+      "id": "v003",
+      "en": "outgoing",
+      "ko": "외향적인",
+      "ex": "I'm pretty outgoing and love meeting people.",
+      "exKo": "나는 꽤 외향적이고 사람 만나는 걸 좋아한다.",
+      "topic": "자기소개",
+      "level": "IL"
+    },
+    {
+      "id": "v004",
+      "en": "introverted",
+      "ko": "내성적인",
+      "ex": "I'm a bit introverted, so I enjoy quiet time.",
+      "exKo": "나는 약간 내성적이라 조용한 시간을 즐긴다.",
+      "topic": "자기소개",
+      "level": "IM"
+    },
+    {
+      "id": "v005",
+      "en": "currently",
+      "ko": "현재",
+      "ex": "I'm currently working as an engineer.",
+      "exKo": "나는 현재 엔지니어로 일하고 있다.",
+      "topic": "자기소개",
+      "level": "IL"
+    },
+    {
+      "id": "v006",
+      "en": "be in charge of",
+      "ko": "~을 담당하다",
+      "ex": "I'm in charge of marketing at my company.",
+      "exKo": "나는 회사에서 마케팅을 담당한다.",
+      "topic": "자기소개",
+      "level": "IM"
+    },
+    {
+      "id": "v007",
+      "en": "laid-back",
+      "ko": "느긋한",
+      "ex": "People say I have a laid-back personality.",
+      "exKo": "사람들은 내가 느긋한 성격이라고 한다.",
+      "topic": "자기소개",
+      "level": "IH"
+    },
+    {
+      "id": "v008",
+      "en": "down-to-earth",
+      "ko": "현실적인, 소탈한",
+      "ex": "I'd describe myself as down-to-earth.",
+      "exKo": "나 자신을 소탈한 사람이라고 묘사하겠다.",
+      "topic": "자기소개",
+      "level": "AL"
+    },
+    {
+      "id": "v009",
+      "en": "apartment",
+      "ko": "아파트",
+      "ex": "I live in an apartment on the tenth floor.",
+      "exKo": "나는 10층 아파트에 산다.",
+      "topic": "집",
+      "level": "IL"
+    },
+    {
+      "id": "v010",
+      "en": "living room",
+      "ko": "거실",
+      "ex": "The living room is the biggest room in my place.",
+      "exKo": "거실이 우리 집에서 가장 큰 방이다.",
+      "topic": "집",
+      "level": "IL"
+    },
+    {
+      "id": "v011",
+      "en": "spacious",
+      "ko": "넓은",
+      "ex": "My kitchen is bright and spacious.",
+      "exKo": "우리 부엌은 밝고 넓다.",
+      "topic": "집",
+      "level": "IM"
+    },
+    {
+      "id": "v012",
+      "en": "move in",
+      "ko": "이사 들어오다",
+      "ex": "I moved in about three years ago.",
+      "exKo": "나는 약 3년 전에 이사 왔다.",
+      "topic": "집",
+      "level": "IM"
+    },
+    {
+      "id": "v013",
+      "en": "renovate",
+      "ko": "개조하다, 리모델링하다",
+      "ex": "We renovated the bathroom last year.",
+      "exKo": "우리는 작년에 화장실을 리모델링했다.",
+      "topic": "집",
+      "level": "IH"
+    },
+    {
+      "id": "v014",
+      "en": "household chores",
+      "ko": "집안일",
+      "ex": "My family splits the household chores.",
+      "exKo": "우리 가족은 집안일을 나눠서 한다.",
+      "topic": "집",
+      "level": "IM"
+    },
+    {
+      "id": "v015",
+      "en": "clutter",
+      "ko": "잡동사니, 어수선함",
+      "ex": "I try to keep my room free of clutter.",
+      "exKo": "나는 방에 잡동사니가 없게 하려고 한다.",
+      "topic": "집",
+      "level": "IH"
+    },
+    {
+      "id": "v016",
+      "en": "neighborhood",
+      "ko": "동네",
+      "ex": "My neighborhood is quiet and safe.",
+      "exKo": "우리 동네는 조용하고 안전하다.",
+      "topic": "동네",
+      "level": "IL"
+    },
+    {
+      "id": "v017",
+      "en": "convenience store",
+      "ko": "편의점",
+      "ex": "There's a convenience store right next to my building.",
+      "exKo": "우리 건물 바로 옆에 편의점이 있다.",
+      "topic": "동네",
+      "level": "IL"
+    },
+    {
+      "id": "v018",
+      "en": "residential area",
+      "ko": "주거 지역",
+      "ex": "I live in a residential area with lots of trees.",
+      "exKo": "나는 나무가 많은 주거 지역에 산다.",
+      "topic": "동네",
+      "level": "IM"
+    },
+    {
+      "id": "v019",
+      "en": "within walking distance",
+      "ko": "걸어갈 수 있는 거리에",
+      "ex": "Everything is within walking distance.",
+      "exKo": "모든 게 걸어갈 수 있는 거리에 있다.",
+      "topic": "동네",
+      "level": "IH"
+    },
+    {
+      "id": "v020",
+      "en": "bustling",
+      "ko": "북적이는",
+      "ex": "The main street is always bustling with people.",
+      "exKo": "큰길은 항상 사람들로 북적인다.",
+      "topic": "동네",
+      "level": "AL"
+    },
+    {
+      "id": "v021",
+      "en": "neighbor",
+      "ko": "이웃",
+      "ex": "My neighbors are really friendly.",
+      "exKo": "내 이웃들은 정말 친절하다.",
+      "topic": "동네",
+      "level": "IL"
+    },
+    {
+      "id": "v022",
+      "en": "develop",
+      "ko": "개발되다, 발전하다",
+      "ex": "My neighborhood has developed a lot recently.",
+      "exKo": "우리 동네는 최근 많이 발전했다.",
+      "topic": "동네",
+      "level": "IM"
+    },
+    {
+      "id": "v023",
+      "en": "genre",
+      "ko": "장르",
+      "ex": "My favorite music genre is K-pop.",
+      "exKo": "내가 가장 좋아하는 음악 장르는 케이팝이다.",
+      "topic": "음악감상",
+      "level": "IL"
+    },
+    {
+      "id": "v024",
+      "en": "lyrics",
+      "ko": "가사",
+      "ex": "I love songs with meaningful lyrics.",
+      "exKo": "나는 의미 있는 가사의 노래를 좋아한다.",
+      "topic": "음악감상",
+      "level": "IM"
+    },
+    {
+      "id": "v025",
+      "en": "earphones",
+      "ko": "이어폰",
+      "ex": "I listen to music with my wireless earphones.",
+      "exKo": "나는 무선 이어폰으로 음악을 듣는다.",
+      "topic": "음악감상",
+      "level": "IL"
+    },
+    {
+      "id": "v026",
+      "en": "stream",
+      "ko": "스트리밍하다",
+      "ex": "I usually stream music on my phone.",
+      "exKo": "나는 보통 휴대폰으로 음악을 스트리밍한다.",
+      "topic": "음악감상",
+      "level": "IM"
+    },
+    {
+      "id": "v027",
+      "en": "live performance",
+      "ko": "라이브 공연",
+      "ex": "I went to a live performance last month.",
+      "exKo": "나는 지난달 라이브 공연에 갔다.",
+      "topic": "음악감상",
+      "level": "IM"
+    },
+    {
+      "id": "v028",
+      "en": "relieve stress",
+      "ko": "스트레스를 풀다",
+      "ex": "Music helps me relieve stress.",
+      "exKo": "음악은 내가 스트레스를 푸는 데 도움이 된다.",
+      "topic": "음악감상",
+      "level": "IM"
+    },
+    {
+      "id": "v029",
+      "en": "catchy",
+      "ko": "귀에 쏙 들어오는",
+      "ex": "The melody was so catchy that I hummed it all day.",
+      "exKo": "멜로디가 너무 중독적이어서 하루 종일 흥얼거렸다.",
+      "topic": "음악감상",
+      "level": "IH"
+    },
+    {
+      "id": "v030",
+      "en": "electrifying",
+      "ko": "짜릿한, 열광적인",
+      "ex": "The atmosphere at the concert was electrifying.",
+      "exKo": "콘서트 분위기는 정말 짜릿했다.",
+      "topic": "음악감상",
+      "level": "AL"
+    },
+    {
+      "id": "v031",
+      "en": "movie theater",
+      "ko": "영화관",
+      "ex": "I go to the movie theater twice a month.",
+      "exKo": "나는 한 달에 두 번 영화관에 간다.",
+      "topic": "영화",
+      "level": "IL"
+    },
+    {
+      "id": "v032",
+      "en": "plot",
+      "ko": "줄거리",
+      "ex": "The plot was easy to follow.",
+      "exKo": "줄거리는 이해하기 쉬웠다.",
+      "topic": "영화",
+      "level": "IM"
+    },
+    {
+      "id": "v033",
+      "en": "main character",
+      "ko": "주인공",
+      "ex": "The main character was a young detective.",
+      "exKo": "주인공은 젊은 형사였다.",
+      "topic": "영화",
+      "level": "IL"
+    },
+    {
+      "id": "v034",
+      "en": "book a ticket",
+      "ko": "표를 예매하다",
+      "ex": "I booked a ticket online in advance.",
+      "exKo": "나는 미리 온라인으로 표를 예매했다.",
+      "topic": "영화",
+      "level": "IL"
+    },
+    {
+      "id": "v035",
+      "en": "plot twist",
+      "ko": "반전",
+      "ex": "The plot twist at the end blew my mind.",
+      "exKo": "마지막 반전은 정말 충격적이었다.",
+      "topic": "영화",
+      "level": "IH"
+    },
+    {
+      "id": "v036",
+      "en": "special effects",
+      "ko": "특수 효과",
+      "ex": "The special effects were amazing.",
+      "exKo": "특수 효과가 놀라웠다.",
+      "topic": "영화",
+      "level": "IM"
+    },
+    {
+      "id": "v037",
+      "en": "gripping",
+      "ko": "손에 땀을 쥐게 하는",
+      "ex": "It was a gripping thriller from start to finish.",
+      "exKo": "처음부터 끝까지 손에 땀을 쥐게 하는 스릴러였다.",
+      "topic": "영화",
+      "level": "AL"
+    },
+    {
+      "id": "v038",
+      "en": "spoiler",
+      "ko": "스포일러",
+      "ex": "I try to avoid spoilers before watching a movie.",
+      "exKo": "나는 영화를 보기 전에 스포일러를 피하려고 한다.",
+      "topic": "영화",
+      "level": "IM"
+    },
+    {
+      "id": "v039",
+      "en": "take a walk",
+      "ko": "산책하다",
+      "ex": "I take a walk in the park after dinner.",
+      "exKo": "나는 저녁 식사 후 공원에서 산책한다.",
+      "topic": "공원",
+      "level": "IL"
+    },
+    {
+      "id": "v040",
+      "en": "bench",
+      "ko": "벤치",
+      "ex": "I like to sit on a bench and read.",
+      "exKo": "나는 벤치에 앉아 책 읽는 걸 좋아한다.",
+      "topic": "공원",
+      "level": "IL"
+    },
+    {
+      "id": "v041",
+      "en": "trail",
+      "ko": "산책로, 오솔길",
+      "ex": "There's a walking trail around the lake.",
+      "exKo": "호수 주변에 산책로가 있다.",
+      "topic": "공원",
+      "level": "IM"
+    },
+    {
+      "id": "v042",
+      "en": "have a picnic",
+      "ko": "소풍을 가다",
+      "ex": "We had a picnic on the grass.",
+      "exKo": "우리는 잔디밭에서 소풍을 즐겼다.",
+      "topic": "공원",
+      "level": "IL"
+    },
+    {
+      "id": "v043",
+      "en": "fresh air",
+      "ko": "신선한 공기",
+      "ex": "I go to the park to get some fresh air.",
+      "exKo": "나는 신선한 공기를 마시러 공원에 간다.",
+      "topic": "공원",
+      "level": "IM"
+    },
+    {
+      "id": "v044",
+      "en": "well-maintained",
+      "ko": "관리가 잘 된",
+      "ex": "The park is clean and well-maintained.",
+      "exKo": "그 공원은 깨끗하고 관리가 잘 되어 있다.",
+      "topic": "공원",
+      "level": "IH"
+    },
+    {
+      "id": "v045",
+      "en": "serene",
+      "ko": "고요한, 평화로운",
+      "ex": "The park feels serene early in the morning.",
+      "exKo": "이른 아침 공원은 고요하게 느껴진다.",
+      "topic": "공원",
+      "level": "AL"
+    },
+    {
+      "id": "v046",
+      "en": "sunbathe",
+      "ko": "일광욕하다",
+      "ex": "We sunbathed on the beach all afternoon.",
+      "exKo": "우리는 오후 내내 해변에서 일광욕을 했다.",
+      "topic": "해변/여행",
+      "level": "IM"
+    },
+    {
+      "id": "v047",
+      "en": "sand",
+      "ko": "모래",
+      "ex": "The sand was soft and white.",
+      "exKo": "모래가 부드럽고 하얬다.",
+      "topic": "해변/여행",
+      "level": "IL"
+    },
+    {
+      "id": "v048",
+      "en": "waves",
+      "ko": "파도",
+      "ex": "I love listening to the sound of the waves.",
+      "exKo": "나는 파도 소리 듣는 것을 좋아한다.",
+      "topic": "해변/여행",
+      "level": "IL"
+    },
+    {
+      "id": "v049",
+      "en": "sunscreen",
+      "ko": "자외선 차단제",
+      "ex": "Don't forget to put on sunscreen.",
+      "exKo": "자외선 차단제 바르는 거 잊지 마.",
+      "topic": "해변/여행",
+      "level": "IM"
+    },
+    {
+      "id": "v050",
+      "en": "crystal-clear",
+      "ko": "수정처럼 맑은",
+      "ex": "The water was crystal-clear.",
+      "exKo": "물이 수정처럼 맑았다.",
+      "topic": "해변/여행",
+      "level": "AL"
+    },
+    {
+      "id": "v051",
+      "en": "seafood",
+      "ko": "해산물",
+      "ex": "We ate fresh seafood near the beach.",
+      "exKo": "우리는 해변 근처에서 신선한 해산물을 먹었다.",
+      "topic": "해변/여행",
+      "level": "IL"
+    },
+    {
+      "id": "v052",
+      "en": "sunset",
+      "ko": "일몰",
+      "ex": "We watched the sunset by the sea.",
+      "exKo": "우리는 바닷가에서 일몰을 봤다.",
+      "topic": "해변/여행",
+      "level": "IL"
+    },
+    {
+      "id": "v053",
+      "en": "road trip",
+      "ko": "자동차 여행",
+      "ex": "We went on a road trip to Gangneung.",
+      "exKo": "우리는 강릉으로 자동차 여행을 갔다.",
+      "topic": "국내여행",
+      "level": "IM"
+    },
+    {
+      "id": "v054",
+      "en": "local specialty",
+      "ko": "지역 특산물",
+      "ex": "We tried the local specialty in Jeonju.",
+      "exKo": "우리는 전주에서 지역 특산물을 먹어봤다.",
+      "topic": "국내여행",
+      "level": "IH"
+    },
+    {
+      "id": "v055",
+      "en": "day trip",
+      "ko": "당일치기 여행",
+      "ex": "I took a day trip to a nearby city.",
+      "exKo": "나는 근처 도시로 당일치기 여행을 했다.",
+      "topic": "국내여행",
+      "level": "IM"
+    },
+    {
+      "id": "v056",
+      "en": "tourist attraction",
+      "ko": "관광 명소",
+      "ex": "Gyeongju has many famous tourist attractions.",
+      "exKo": "경주에는 유명한 관광 명소가 많다.",
+      "topic": "국내여행",
+      "level": "IM"
+    },
+    {
+      "id": "v057",
+      "en": "pack",
+      "ko": "짐을 싸다",
+      "ex": "I packed my bag the night before.",
+      "exKo": "나는 전날 밤에 가방을 쌌다.",
+      "topic": "국내여행",
+      "level": "IL"
+    },
+    {
+      "id": "v058",
+      "en": "scenery",
+      "ko": "경치",
+      "ex": "The scenery along the coast was beautiful.",
+      "exKo": "해안을 따라 펼쳐진 경치가 아름다웠다.",
+      "topic": "국내여행",
+      "level": "IL"
+    },
+    {
+      "id": "v059",
+      "en": "off the beaten path",
+      "ko": "잘 알려지지 않은 곳",
+      "ex": "I prefer places off the beaten path.",
+      "exKo": "나는 잘 알려지지 않은 곳을 선호한다.",
+      "topic": "국내여행",
+      "level": "AL"
+    },
+    {
+      "id": "v060",
+      "en": "passport",
+      "ko": "여권",
+      "ex": "I almost forgot my passport.",
+      "exKo": "나는 여권을 깜빡할 뻔했다.",
+      "topic": "해외여행",
+      "level": "IL"
+    },
+    {
+      "id": "v061",
+      "en": "flight",
+      "ko": "항공편",
+      "ex": "My flight was delayed for two hours.",
+      "exKo": "내 항공편이 두 시간 지연되었다.",
+      "topic": "해외여행",
+      "level": "IL"
+    },
+    {
+      "id": "v062",
+      "en": "jet lag",
+      "ko": "시차증",
+      "ex": "I suffered from jet lag for a few days.",
+      "exKo": "나는 며칠 동안 시차 적응에 고생했다.",
+      "topic": "해외여행",
+      "level": "IM"
+    },
+    {
+      "id": "v063",
+      "en": "exchange money",
+      "ko": "환전하다",
+      "ex": "I exchanged money at the airport.",
+      "exKo": "나는 공항에서 환전했다.",
+      "topic": "해외여행",
+      "level": "IM"
+    },
+    {
+      "id": "v064",
+      "en": "culture shock",
+      "ko": "문화 충격",
+      "ex": "I experienced some culture shock at first.",
+      "exKo": "처음에 약간의 문화 충격을 겪었다.",
+      "topic": "해외여행",
+      "level": "IH"
+    },
+    {
+      "id": "v065",
+      "en": "once-in-a-lifetime",
+      "ko": "일생에 한 번뿐인",
+      "ex": "It was a once-in-a-lifetime experience.",
+      "exKo": "그것은 일생에 한 번뿐인 경험이었다.",
+      "topic": "해외여행",
+      "level": "AL"
+    },
+    {
+      "id": "v066",
+      "en": "customs",
+      "ko": "세관",
+      "ex": "It took a long time to get through customs.",
+      "exKo": "세관을 통과하는 데 오래 걸렸다.",
+      "topic": "해외여행",
+      "level": "IM"
+    },
+    {
+      "id": "v067",
+      "en": "itinerary",
+      "ko": "여행 일정",
+      "ex": "I planned a detailed itinerary before the trip.",
+      "exKo": "나는 여행 전에 자세한 일정을 짰다.",
+      "topic": "해외여행",
+      "level": "IH"
+    },
+    {
+      "id": "v068",
+      "en": "work out",
+      "ko": "운동하다",
+      "ex": "I work out three times a week.",
+      "exKo": "나는 일주일에 세 번 운동한다.",
+      "topic": "운동",
+      "level": "IL"
+    },
+    {
+      "id": "v069",
+      "en": "gym",
+      "ko": "헬스장",
+      "ex": "There's a gym near my office.",
+      "exKo": "사무실 근처에 헬스장이 있다.",
+      "topic": "운동",
+      "level": "IL"
+    },
+    {
+      "id": "v070",
+      "en": "jog",
+      "ko": "조깅하다",
+      "ex": "I jog along the river every morning.",
+      "exKo": "나는 매일 아침 강을 따라 조깅한다.",
+      "topic": "운동",
+      "level": "IL"
+    },
+    {
+      "id": "v071",
+      "en": "stretch",
+      "ko": "스트레칭하다",
+      "ex": "I always stretch before running.",
+      "exKo": "나는 달리기 전에 항상 스트레칭을 한다.",
+      "topic": "운동",
+      "level": "IM"
+    },
+    {
+      "id": "v072",
+      "en": "stay in shape",
+      "ko": "몸매를 유지하다",
+      "ex": "I swim to stay in shape.",
+      "exKo": "나는 몸매 유지를 위해 수영한다.",
+      "topic": "운동",
+      "level": "IM"
+    },
+    {
+      "id": "v073",
+      "en": "sore",
+      "ko": "(근육이) 쑤시는",
+      "ex": "My legs were sore the next day.",
+      "exKo": "다음 날 다리가 쑤셨다.",
+      "topic": "운동",
+      "level": "IM"
+    },
+    {
+      "id": "v074",
+      "en": "personal trainer",
+      "ko": "개인 트레이너",
+      "ex": "I hired a personal trainer last year.",
+      "exKo": "나는 작년에 개인 트레이너를 고용했다.",
+      "topic": "운동",
+      "level": "IH"
+    },
+    {
+      "id": "v075",
+      "en": "build up stamina",
+      "ko": "체력을 기르다",
+      "ex": "Cycling helped me build up stamina.",
+      "exKo": "자전거 타기가 체력을 기르는 데 도움이 됐다.",
+      "topic": "운동",
+      "level": "IH"
+    },
+    {
+      "id": "v076",
+      "en": "grueling",
+      "ko": "녹초로 만드는, 고된",
+      "ex": "The workout was grueling but rewarding.",
+      "exKo": "운동은 고됐지만 보람 있었다.",
+      "topic": "운동",
+      "level": "AL"
+    },
+    {
+      "id": "v077",
+      "en": "latte",
+      "ko": "라떼",
+      "ex": "I usually order an iced latte.",
+      "exKo": "나는 보통 아이스 라떼를 주문한다.",
+      "topic": "카페",
+      "level": "IL"
+    },
+    {
+      "id": "v078",
+      "en": "atmosphere",
+      "ko": "분위기",
+      "ex": "I love the atmosphere of this cafe.",
+      "exKo": "나는 이 카페의 분위기를 좋아한다.",
+      "topic": "카페",
+      "level": "IM"
+    },
+    {
+      "id": "v079",
+      "en": "hang out",
+      "ko": "어울려 놀다",
+      "ex": "I hang out with friends at cafes.",
+      "exKo": "나는 카페에서 친구들과 어울린다.",
+      "topic": "카페",
+      "level": "IL"
+    },
+    {
+      "id": "v080",
+      "en": "regular",
+      "ko": "단골손님",
+      "ex": "I'm a regular at the cafe near my house.",
+      "exKo": "나는 집 근처 카페의 단골이다.",
+      "topic": "카페",
+      "level": "IM"
+    },
+    {
+      "id": "v081",
+      "en": "interior",
+      "ko": "인테리어",
+      "ex": "The cafe has a modern interior.",
+      "exKo": "그 카페는 인테리어가 현대적이다.",
+      "topic": "카페",
+      "level": "IM"
+    },
+    {
+      "id": "v082",
+      "en": "aroma",
+      "ko": "향",
+      "ex": "The aroma of coffee filled the room.",
+      "exKo": "커피 향이 방 안을 가득 채웠다.",
+      "topic": "카페",
+      "level": "IH"
+    },
+    {
+      "id": "v083",
+      "en": "unwind",
+      "ko": "긴장을 풀다",
+      "ex": "I go to a cafe to unwind after work.",
+      "exKo": "나는 퇴근 후 긴장을 풀러 카페에 간다.",
+      "topic": "카페",
+      "level": "IH"
+    },
+    {
+      "id": "v084",
+      "en": "discount",
+      "ko": "할인",
+      "ex": "I got a 20 percent discount.",
+      "exKo": "나는 20퍼센트 할인을 받았다.",
+      "topic": "쇼핑",
+      "level": "IL"
+    },
+    {
+      "id": "v085",
+      "en": "try on",
+      "ko": "입어 보다",
+      "ex": "I tried on a few jackets.",
+      "exKo": "나는 재킷 몇 벌을 입어 봤다.",
+      "topic": "쇼핑",
+      "level": "IL"
+    },
+    {
+      "id": "v086",
+      "en": "refund",
+      "ko": "환불",
+      "ex": "I asked for a refund because it was damaged.",
+      "exKo": "손상되어서 환불을 요청했다.",
+      "topic": "쇼핑",
+      "level": "IM"
+    },
+    {
+      "id": "v087",
+      "en": "exchange",
+      "ko": "교환하다",
+      "ex": "Can I exchange this for a bigger size?",
+      "exKo": "이걸 더 큰 사이즈로 교환할 수 있나요?",
+      "topic": "쇼핑",
+      "level": "IL"
+    },
+    {
+      "id": "v088",
+      "en": "impulse buy",
+      "ko": "충동구매",
+      "ex": "That bag was a total impulse buy.",
+      "exKo": "그 가방은 완전한 충동구매였다.",
+      "topic": "쇼핑",
+      "level": "IH"
+    },
+    {
+      "id": "v089",
+      "en": "department store",
+      "ko": "백화점",
+      "ex": "I went to the department store on the weekend.",
+      "exKo": "나는 주말에 백화점에 갔다.",
+      "topic": "쇼핑",
+      "level": "IL"
+    },
+    {
+      "id": "v090",
+      "en": "window-shop",
+      "ko": "아이쇼핑하다",
+      "ex": "I sometimes just window-shop.",
+      "exKo": "나는 가끔 그냥 아이쇼핑만 한다.",
+      "topic": "쇼핑",
+      "level": "IM"
+    },
+    {
+      "id": "v091",
+      "en": "a steal",
+      "ko": "아주 싼 물건",
+      "ex": "It was only ten dollars. What a steal!",
+      "exKo": "겨우 10달러였어. 완전 거저야!",
+      "topic": "쇼핑",
+      "level": "AL"
+    },
+    {
+      "id": "v092",
+      "en": "open an account",
+      "ko": "계좌를 개설하다",
+      "ex": "I opened an account at a local bank.",
+      "exKo": "나는 지역 은행에서 계좌를 개설했다.",
+      "topic": "은행",
+      "level": "IL"
+    },
+    {
+      "id": "v093",
+      "en": "deposit",
+      "ko": "예금하다, 입금",
+      "ex": "I deposited my paycheck yesterday.",
+      "exKo": "나는 어제 월급을 입금했다.",
+      "topic": "은행",
+      "level": "IM"
+    },
+    {
+      "id": "v094",
+      "en": "withdraw",
+      "ko": "인출하다",
+      "ex": "I withdrew some cash from the ATM.",
+      "exKo": "나는 ATM에서 현금을 좀 인출했다.",
+      "topic": "은행",
+      "level": "IM"
+    },
+    {
+      "id": "v095",
+      "en": "transfer",
+      "ko": "송금하다",
+      "ex": "I transfer money using a mobile app.",
+      "exKo": "나는 모바일 앱으로 송금한다.",
+      "topic": "은행",
+      "level": "IM"
+    },
+    {
+      "id": "v096",
+      "en": "waiting number",
+      "ko": "대기 번호",
+      "ex": "I took a waiting number and sat down.",
+      "exKo": "나는 대기 번호표를 뽑고 앉았다.",
+      "topic": "은행",
+      "level": "IL"
+    },
+    {
+      "id": "v097",
+      "en": "teller",
+      "ko": "은행 창구 직원",
+      "ex": "The teller helped me fill out the form.",
+      "exKo": "창구 직원이 서류 작성을 도와줬다.",
+      "topic": "은행",
+      "level": "IH"
+    },
+    {
+      "id": "v098",
+      "en": "interest rate",
+      "ko": "이자율",
+      "ex": "Interest rates have gone up lately.",
+      "exKo": "최근 이자율이 올랐다.",
+      "topic": "은행",
+      "level": "IH"
+    },
+    {
+      "id": "v099",
+      "en": "identity theft",
+      "ko": "명의 도용",
+      "ex": "I worry about identity theft online.",
+      "exKo": "나는 온라인 명의 도용이 걱정된다.",
+      "topic": "은행",
+      "level": "AL"
+    },
+    {
+      "id": "v100",
+      "en": "smartphone",
+      "ko": "스마트폰",
+      "ex": "I use my smartphone for almost everything.",
+      "exKo": "나는 거의 모든 일에 스마트폰을 쓴다.",
+      "topic": "휴대폰/기술",
+      "level": "IL"
+    },
+    {
+      "id": "v101",
+      "en": "app",
+      "ko": "앱",
+      "ex": "I downloaded a new language app.",
+      "exKo": "나는 새로운 언어 앱을 다운받았다.",
+      "topic": "휴대폰/기술",
+      "level": "IL"
+    },
+    {
+      "id": "v102",
+      "en": "battery",
+      "ko": "배터리",
+      "ex": "My phone battery dies too quickly.",
+      "exKo": "내 휴대폰 배터리가 너무 빨리 닳는다.",
+      "topic": "휴대폰/기술",
+      "level": "IL"
+    },
+    {
+      "id": "v103",
+      "en": "upgrade",
+      "ko": "업그레이드하다",
+      "ex": "I upgraded to a new model last year.",
+      "exKo": "나는 작년에 새 모델로 바꿨다.",
+      "topic": "휴대폰/기술",
+      "level": "IM"
+    },
+    {
+      "id": "v104",
+      "en": "user-friendly",
+      "ko": "사용하기 쉬운",
+      "ex": "The new interface is very user-friendly.",
+      "exKo": "새 인터페이스는 매우 사용하기 쉽다.",
+      "topic": "휴대폰/기술",
+      "level": "IH"
+    },
+    {
+      "id": "v105",
+      "en": "be addicted to",
+      "ko": "~에 중독되다",
+      "ex": "Many people are addicted to their phones.",
+      "exKo": "많은 사람들이 휴대폰에 중독되어 있다.",
+      "topic": "휴대폰/기술",
+      "level": "IM"
+    },
+    {
+      "id": "v106",
+      "en": "cutting-edge",
+      "ko": "최첨단의",
+      "ex": "The phone has cutting-edge camera technology.",
+      "exKo": "그 폰은 최첨단 카메라 기술을 갖췄다.",
+      "topic": "휴대폰/기술",
+      "level": "AL"
+    },
+    {
+      "id": "v107",
+      "en": "malfunction",
+      "ko": "오작동하다",
+      "ex": "My phone started to malfunction after I dropped it.",
+      "exKo": "떨어뜨린 후 휴대폰이 오작동하기 시작했다.",
+      "topic": "휴대폰/기술",
+      "level": "IH"
+    },
+    {
+      "id": "v108",
+      "en": "recycle",
+      "ko": "재활용하다",
+      "ex": "We recycle plastic and paper.",
+      "exKo": "우리는 플라스틱과 종이를 재활용한다.",
+      "topic": "재활용",
+      "level": "IL"
+    },
+    {
+      "id": "v109",
+      "en": "separate",
+      "ko": "분리하다",
+      "ex": "We separate the trash into different bins.",
+      "exKo": "우리는 쓰레기를 여러 통에 분리한다.",
+      "topic": "재활용",
+      "level": "IL"
+    },
+    {
+      "id": "v110",
+      "en": "food waste",
+      "ko": "음식물 쓰레기",
+      "ex": "Food waste goes in a special bag.",
+      "exKo": "음식물 쓰레기는 전용 봉투에 넣는다.",
+      "topic": "재활용",
+      "level": "IM"
+    },
+    {
+      "id": "v111",
+      "en": "rinse",
+      "ko": "헹구다",
+      "ex": "You have to rinse the bottles first.",
+      "exKo": "먼저 병을 헹궈야 한다.",
+      "topic": "재활용",
+      "level": "IM"
+    },
+    {
+      "id": "v112",
+      "en": "designated day",
+      "ko": "지정된 날",
+      "ex": "We take out recycling on a designated day.",
+      "exKo": "우리는 지정된 날에 재활용품을 내놓는다.",
+      "topic": "재활용",
+      "level": "IH"
+    },
+    {
+      "id": "v113",
+      "en": "environmentally friendly",
+      "ko": "친환경적인",
+      "ex": "I try to use environmentally friendly products.",
+      "exKo": "나는 친환경 제품을 쓰려고 노력한다.",
+      "topic": "재활용",
+      "level": "IH"
+    },
+    {
+      "id": "v114",
+      "en": "strictly enforced",
+      "ko": "엄격히 시행되는",
+      "ex": "Recycling rules are strictly enforced in Korea.",
+      "exKo": "한국에서는 재활용 규칙이 엄격히 시행된다.",
+      "topic": "재활용",
+      "level": "AL"
+    },
+    {
+      "id": "v115",
+      "en": "humid",
+      "ko": "습한",
+      "ex": "Summers in Korea are hot and humid.",
+      "exKo": "한국의 여름은 덥고 습하다.",
+      "topic": "날씨",
+      "level": "IL"
+    },
+    {
+      "id": "v116",
+      "en": "chilly",
+      "ko": "쌀쌀한",
+      "ex": "It gets chilly in the evening.",
+      "exKo": "저녁에는 쌀쌀해진다.",
+      "topic": "날씨",
+      "level": "IM"
+    },
+    {
+      "id": "v117",
+      "en": "monsoon season",
+      "ko": "장마철",
+      "ex": "It rains a lot during the monsoon season.",
+      "exKo": "장마철에는 비가 많이 온다.",
+      "topic": "날씨",
+      "level": "IM"
+    },
+    {
+      "id": "v118",
+      "en": "fine dust",
+      "ko": "미세먼지",
+      "ex": "Fine dust is a big problem in spring.",
+      "exKo": "봄에는 미세먼지가 큰 문제다.",
+      "topic": "날씨",
+      "level": "IM"
+    },
+    {
+      "id": "v119",
+      "en": "forecast",
+      "ko": "일기예보",
+      "ex": "The forecast says it will snow tomorrow.",
+      "exKo": "일기예보에서 내일 눈이 온다고 한다.",
+      "topic": "날씨",
+      "level": "IL"
+    },
+    {
+      "id": "v120",
+      "en": "heat wave",
+      "ko": "폭염",
+      "ex": "We had a terrible heat wave last summer.",
+      "exKo": "작년 여름에 끔찍한 폭염이 있었다.",
+      "topic": "날씨",
+      "level": "IH"
+    },
+    {
+      "id": "v121",
+      "en": "unpredictable",
+      "ko": "예측할 수 없는",
+      "ex": "The weather has become so unpredictable.",
+      "exKo": "날씨가 너무 예측할 수 없게 됐다.",
+      "topic": "날씨",
+      "level": "IH"
+    },
+    {
+      "id": "v122",
+      "en": "scorching",
+      "ko": "타는 듯이 더운",
+      "ex": "It was scorching hot in August.",
+      "exKo": "8월에는 타는 듯이 더웠다.",
+      "topic": "날씨",
+      "level": "AL"
+    },
+    {
+      "id": "v123",
+      "en": "holiday",
+      "ko": "명절, 휴일",
+      "ex": "Chuseok is one of the biggest holidays in Korea.",
+      "exKo": "추석은 한국에서 가장 큰 명절 중 하나다.",
+      "topic": "명절",
+      "level": "IL"
+    },
+    {
+      "id": "v124",
+      "en": "relatives",
+      "ko": "친척",
+      "ex": "We visit our relatives during the holidays.",
+      "exKo": "우리는 명절에 친척을 방문한다.",
+      "topic": "명절",
+      "level": "IL"
+    },
+    {
+      "id": "v125",
+      "en": "get together",
+      "ko": "모이다",
+      "ex": "The whole family gets together on Lunar New Year.",
+      "exKo": "설날에는 온 가족이 모인다.",
+      "topic": "명절",
+      "level": "IL"
+    },
+    {
+      "id": "v126",
+      "en": "ancestral rites",
+      "ko": "차례, 제사",
+      "ex": "We hold ancestral rites in the morning.",
+      "exKo": "우리는 아침에 차례를 지낸다.",
+      "topic": "명절",
+      "level": "IH"
+    },
+    {
+      "id": "v127",
+      "en": "traffic jam",
+      "ko": "교통 체증",
+      "ex": "There's always a huge traffic jam during Chuseok.",
+      "exKo": "추석에는 항상 엄청난 교통 체증이 있다.",
+      "topic": "명절",
+      "level": "IM"
+    },
+    {
+      "id": "v128",
+      "en": "bow",
+      "ko": "절하다",
+      "ex": "Children bow to their elders on New Year's Day.",
+      "exKo": "아이들은 설날에 어른들께 세배한다.",
+      "topic": "명절",
+      "level": "IM"
+    },
+    {
+      "id": "v129",
+      "en": "tradition",
+      "ko": "전통",
+      "ex": "Making songpyeon is a Chuseok tradition.",
+      "exKo": "송편 만들기는 추석 전통이다.",
+      "topic": "명절",
+      "level": "IM"
+    },
+    {
+      "id": "v130",
+      "en": "festive",
+      "ko": "축제 분위기의",
+      "ex": "The streets felt festive and lively.",
+      "exKo": "거리는 축제 분위기로 활기찼다.",
+      "topic": "명절",
+      "level": "AL"
+    },
+    {
+      "id": "v131",
+      "en": "order",
+      "ko": "주문하다",
+      "ex": "I ordered a bowl of bibimbap.",
+      "exKo": "나는 비빔밥 한 그릇을 주문했다.",
+      "topic": "음식/식당",
+      "level": "IL"
+    },
+    {
+      "id": "v132",
+      "en": "make a reservation",
+      "ko": "예약하다",
+      "ex": "I made a reservation for four people.",
+      "exKo": "나는 네 명 자리를 예약했다.",
+      "topic": "음식/식당",
+      "level": "IL"
+    },
+    {
+      "id": "v133",
+      "en": "spicy",
+      "ko": "매운",
+      "ex": "I love spicy Korean food.",
+      "exKo": "나는 매운 한국 음식을 좋아한다.",
+      "topic": "음식/식당",
+      "level": "IL"
+    },
+    {
+      "id": "v134",
+      "en": "portion",
+      "ko": "1인분, 양",
+      "ex": "The portions were really generous.",
+      "exKo": "양이 정말 넉넉했다.",
+      "topic": "음식/식당",
+      "level": "IM"
+    },
+    {
+      "id": "v135",
+      "en": "side dish",
+      "ko": "반찬",
+      "ex": "Korean meals come with many side dishes.",
+      "exKo": "한국 식사에는 반찬이 많이 나온다.",
+      "topic": "음식/식당",
+      "level": "IM"
+    },
+    {
+      "id": "v136",
+      "en": "takeout",
+      "ko": "포장 음식",
+      "ex": "We got takeout because we were tired.",
+      "exKo": "피곤해서 음식을 포장해 왔다.",
+      "topic": "음식/식당",
+      "level": "IM"
+    },
+    {
+      "id": "v137",
+      "en": "mouth-watering",
+      "ko": "군침 도는",
+      "ex": "The smell was absolutely mouth-watering.",
+      "exKo": "냄새가 정말 군침 돌았다.",
+      "topic": "음식/식당",
+      "level": "AL"
+    },
+    {
+      "id": "v138",
+      "en": "bland",
+      "ko": "싱거운, 밋밋한",
+      "ex": "The soup was a little bland.",
+      "exKo": "국이 약간 싱거웠다.",
+      "topic": "음식/식당",
+      "level": "IH"
+    },
+    {
+      "id": "v139",
+      "en": "go Dutch",
+      "ko": "각자 내다",
+      "ex": "We usually go Dutch when we eat out.",
+      "exKo": "우리는 외식할 때 보통 각자 낸다.",
+      "topic": "음식/식당",
+      "level": "IH"
+    },
+    {
+      "id": "v140",
+      "en": "rush hour",
+      "ko": "출퇴근 혼잡 시간",
+      "ex": "The subway is packed during rush hour.",
+      "exKo": "출퇴근 시간에는 지하철이 꽉 찬다.",
+      "topic": "교통",
+      "level": "IM"
+    },
+    {
+      "id": "v141",
+      "en": "transfer (lines)",
+      "ko": "환승하다",
+      "ex": "I transfer to line 2 at City Hall.",
+      "exKo": "나는 시청역에서 2호선으로 환승한다.",
+      "topic": "교통",
+      "level": "IM"
+    },
+    {
+      "id": "v142",
+      "en": "public transportation",
+      "ko": "대중교통",
+      "ex": "Public transportation in Seoul is excellent.",
+      "exKo": "서울의 대중교통은 훌륭하다.",
+      "topic": "교통",
+      "level": "IL"
+    },
+    {
+      "id": "v143",
+      "en": "get stuck in traffic",
+      "ko": "차가 막히다",
+      "ex": "I got stuck in traffic for an hour.",
+      "exKo": "나는 한 시간 동안 차에 갇혀 있었다.",
+      "topic": "교통",
+      "level": "IM"
+    },
+    {
+      "id": "v144",
+      "en": "fare",
+      "ko": "요금",
+      "ex": "Bus fares went up this year.",
+      "exKo": "올해 버스 요금이 올랐다.",
+      "topic": "교통",
+      "level": "IH"
+    },
+    {
+      "id": "v145",
+      "en": "miss the bus",
+      "ko": "버스를 놓치다",
+      "ex": "I missed the bus and was late.",
+      "exKo": "나는 버스를 놓쳐서 늦었다.",
+      "topic": "교통",
+      "level": "IL"
+    },
+    {
+      "id": "v146",
+      "en": "packed like sardines",
+      "ko": "콩나물시루처럼 꽉 찬",
+      "ex": "We were packed like sardines on the train.",
+      "exKo": "우리는 기차에서 콩나물시루처럼 끼어 있었다.",
+      "topic": "교통",
+      "level": "AL"
+    },
+    {
+      "id": "v147",
+      "en": "check in",
+      "ko": "체크인하다",
+      "ex": "We checked in at three o'clock.",
+      "exKo": "우리는 3시에 체크인했다.",
+      "topic": "호텔",
+      "level": "IL"
+    },
+    {
+      "id": "v148",
+      "en": "front desk",
+      "ko": "프런트",
+      "ex": "I asked the front desk for extra towels.",
+      "exKo": "나는 프런트에 수건을 더 달라고 했다.",
+      "topic": "호텔",
+      "level": "IL"
+    },
+    {
+      "id": "v149",
+      "en": "amenities",
+      "ko": "편의 시설",
+      "ex": "The hotel had great amenities like a pool.",
+      "exKo": "그 호텔은 수영장 같은 훌륭한 편의 시설이 있었다.",
+      "topic": "호텔",
+      "level": "IH"
+    },
+    {
+      "id": "v150",
+      "en": "room service",
+      "ko": "룸서비스",
+      "ex": "We ordered room service for breakfast.",
+      "exKo": "우리는 아침으로 룸서비스를 시켰다.",
+      "topic": "호텔",
+      "level": "IM"
+    },
+    {
+      "id": "v151",
+      "en": "ocean view",
+      "ko": "바다 전망",
+      "ex": "Our room had an ocean view.",
+      "exKo": "우리 방은 바다 전망이었다.",
+      "topic": "호텔",
+      "level": "IM"
+    },
+    {
+      "id": "v152",
+      "en": "complimentary",
+      "ko": "무료의",
+      "ex": "Breakfast was complimentary.",
+      "exKo": "아침 식사는 무료였다.",
+      "topic": "호텔",
+      "level": "IH"
+    },
+    {
+      "id": "v153",
+      "en": "luxurious",
+      "ko": "호화로운",
+      "ex": "The suite was incredibly luxurious.",
+      "exKo": "스위트룸은 엄청나게 호화로웠다.",
+      "topic": "호텔",
+      "level": "AL"
+    },
+    {
+      "id": "v154",
+      "en": "overbooked",
+      "ko": "초과 예약된",
+      "ex": "The hotel was overbooked, so they upgraded us.",
+      "exKo": "호텔이 초과 예약돼서 방을 업그레이드해 줬다.",
+      "topic": "호텔",
+      "level": "IH"
+    },
+    {
+      "id": "v155",
+      "en": "sofa",
+      "ko": "소파",
+      "ex": "I bought a new sofa for the living room.",
+      "exKo": "나는 거실용 새 소파를 샀다.",
+      "topic": "가구",
+      "level": "IL"
+    },
+    {
+      "id": "v156",
+      "en": "bookshelf",
+      "ko": "책장",
+      "ex": "There's a tall bookshelf in my room.",
+      "exKo": "내 방에는 키 큰 책장이 있다.",
+      "topic": "가구",
+      "level": "IL"
+    },
+    {
+      "id": "v157",
+      "en": "assemble",
+      "ko": "조립하다",
+      "ex": "I assembled the desk by myself.",
+      "exKo": "나는 혼자서 책상을 조립했다.",
+      "topic": "가구",
+      "level": "IM"
+    },
+    {
+      "id": "v158",
+      "en": "sturdy",
+      "ko": "튼튼한",
+      "ex": "This table is heavy and sturdy.",
+      "exKo": "이 탁자는 무겁고 튼튼하다.",
+      "topic": "가구",
+      "level": "IH"
+    },
+    {
+      "id": "v159",
+      "en": "wooden",
+      "ko": "나무로 된",
+      "ex": "I prefer wooden furniture.",
+      "exKo": "나는 나무 가구를 선호한다.",
+      "topic": "가구",
+      "level": "IL"
+    },
+    {
+      "id": "v160",
+      "en": "rearrange",
+      "ko": "재배치하다",
+      "ex": "I rearranged the furniture last weekend.",
+      "exKo": "나는 지난 주말에 가구를 재배치했다.",
+      "topic": "가구",
+      "level": "IM"
+    },
+    {
+      "id": "v161",
+      "en": "minimalist",
+      "ko": "미니멀한",
+      "ex": "My room has a minimalist style.",
+      "exKo": "내 방은 미니멀 스타일이다.",
+      "topic": "가구",
+      "level": "IH"
+    },
+    {
+      "id": "v162",
+      "en": "ergonomic",
+      "ko": "인체공학적인",
+      "ex": "I invested in an ergonomic chair.",
+      "exKo": "나는 인체공학 의자에 투자했다.",
+      "topic": "가구",
+      "level": "AL"
+    },
+    {
+      "id": "v163",
+      "en": "search",
+      "ko": "검색하다",
+      "ex": "I search for information online.",
+      "exKo": "나는 온라인으로 정보를 검색한다.",
+      "topic": "인터넷",
+      "level": "IL"
+    },
+    {
+      "id": "v164",
+      "en": "website",
+      "ko": "웹사이트",
+      "ex": "I visit news websites every morning.",
+      "exKo": "나는 매일 아침 뉴스 사이트를 방문한다.",
+      "topic": "인터넷",
+      "level": "IL"
+    },
+    {
+      "id": "v165",
+      "en": "social media",
+      "ko": "소셜 미디어",
+      "ex": "I spend too much time on social media.",
+      "exKo": "나는 소셜 미디어에 시간을 너무 많이 쓴다.",
+      "topic": "인터넷",
+      "level": "IL"
+    },
+    {
+      "id": "v166",
+      "en": "connection",
+      "ko": "연결",
+      "ex": "The internet connection was really slow.",
+      "exKo": "인터넷 연결이 정말 느렸다.",
+      "topic": "인터넷",
+      "level": "IM"
+    },
+    {
+      "id": "v167",
+      "en": "post",
+      "ko": "게시하다",
+      "ex": "I posted some photos from my trip.",
+      "exKo": "나는 여행 사진 몇 장을 올렸다.",
+      "topic": "인터넷",
+      "level": "IM"
+    },
+    {
+      "id": "v168",
+      "en": "privacy",
+      "ko": "사생활",
+      "ex": "Online privacy is a growing concern.",
+      "exKo": "온라인 사생활은 점점 커지는 우려다.",
+      "topic": "인터넷",
+      "level": "IH"
+    },
+    {
+      "id": "v169",
+      "en": "go viral",
+      "ko": "입소문이 나다",
+      "ex": "Her video went viral overnight.",
+      "exKo": "그녀의 영상은 하룻밤 사이에 퍼졌다.",
+      "topic": "인터넷",
+      "level": "IH"
+    },
+    {
+      "id": "v170",
+      "en": "indispensable",
+      "ko": "없어서는 안 될",
+      "ex": "The internet has become indispensable.",
+      "exKo": "인터넷은 없어서는 안 될 것이 됐다.",
+      "topic": "인터넷",
+      "level": "AL"
+    },
+    {
+      "id": "v171",
+      "en": "healthy",
+      "ko": "건강한",
+      "ex": "I try to eat healthy food.",
+      "exKo": "나는 건강한 음식을 먹으려고 한다.",
+      "topic": "건강",
+      "level": "IL"
+    },
+    {
+      "id": "v172",
+      "en": "catch a cold",
+      "ko": "감기에 걸리다",
+      "ex": "I caught a cold last week.",
+      "exKo": "나는 지난주에 감기에 걸렸다.",
+      "topic": "건강",
+      "level": "IL"
+    },
+    {
+      "id": "v173",
+      "en": "check-up",
+      "ko": "건강검진",
+      "ex": "I get a check-up once a year.",
+      "exKo": "나는 일 년에 한 번 건강검진을 받는다.",
+      "topic": "건강",
+      "level": "IM"
+    },
+    {
+      "id": "v174",
+      "en": "balanced diet",
+      "ko": "균형 잡힌 식단",
+      "ex": "A balanced diet is key to good health.",
+      "exKo": "균형 잡힌 식단이 건강의 핵심이다.",
+      "topic": "건강",
+      "level": "IM"
+    },
+    {
+      "id": "v175",
+      "en": "skip meals",
+      "ko": "끼니를 거르다",
+      "ex": "I often skip breakfast when I'm busy.",
+      "exKo": "나는 바쁠 때 종종 아침을 거른다.",
+      "topic": "건강",
+      "level": "IM"
+    },
+    {
+      "id": "v176",
+      "en": "get enough sleep",
+      "ko": "충분히 자다",
+      "ex": "I try to get enough sleep every night.",
+      "exKo": "나는 매일 밤 충분히 자려고 한다.",
+      "topic": "건강",
+      "level": "IL"
+    },
+    {
+      "id": "v177",
+      "en": "sedentary",
+      "ko": "주로 앉아서 하는",
+      "ex": "Office workers often have a sedentary lifestyle.",
+      "exKo": "직장인들은 흔히 앉아서 생활한다.",
+      "topic": "건강",
+      "level": "AL"
+    },
+    {
+      "id": "v178",
+      "en": "burnout",
+      "ko": "번아웃",
+      "ex": "I suffered from burnout last year.",
+      "exKo": "나는 작년에 번아웃을 겪었다.",
+      "topic": "건강",
+      "level": "IH"
+    },
+    {
+      "id": "v179",
+      "en": "in good shape",
+      "ko": "건강 상태가 좋은",
+      "ex": "My grandfather is still in good shape.",
+      "exKo": "할아버지는 여전히 건강하시다.",
+      "topic": "건강",
+      "level": "IM"
+    },
+    {
+      "id": "v180",
+      "en": "casual",
+      "ko": "편한, 캐주얼한",
+      "ex": "I usually wear casual clothes.",
+      "exKo": "나는 보통 편한 옷을 입는다.",
+      "topic": "패션",
+      "level": "IL"
+    },
+    {
+      "id": "v181",
+      "en": "trendy",
+      "ko": "유행하는",
+      "ex": "She always wears trendy outfits.",
+      "exKo": "그녀는 항상 유행하는 옷을 입는다.",
+      "topic": "패션",
+      "level": "IM"
+    },
+    {
+      "id": "v182",
+      "en": "outfit",
+      "ko": "옷차림",
+      "ex": "I picked out my outfit the night before.",
+      "exKo": "나는 전날 밤에 옷을 골라 뒀다.",
+      "topic": "패션",
+      "level": "IM"
+    },
+    {
+      "id": "v183",
+      "en": "suit",
+      "ko": "어울리다",
+      "ex": "That color really suits you.",
+      "exKo": "그 색이 너한테 정말 잘 어울린다.",
+      "topic": "패션",
+      "level": "IM"
+    },
+    {
+      "id": "v184",
+      "en": "accessories",
+      "ko": "액세서리",
+      "ex": "I like simple accessories.",
+      "exKo": "나는 심플한 액세서리를 좋아한다.",
+      "topic": "패션",
+      "level": "IL"
+    },
+    {
+      "id": "v185",
+      "en": "out of style",
+      "ko": "유행이 지난",
+      "ex": "Those jeans are out of style now.",
+      "exKo": "그 청바지는 이제 유행이 지났다.",
+      "topic": "패션",
+      "level": "IH"
+    },
+    {
+      "id": "v186",
+      "en": "dress up",
+      "ko": "차려입다",
+      "ex": "I dressed up for my friend's wedding.",
+      "exKo": "나는 친구 결혼식에 차려입었다.",
+      "topic": "패션",
+      "level": "IM"
+    },
+    {
+      "id": "v187",
+      "en": "timeless",
+      "ko": "유행을 타지 않는",
+      "ex": "A white shirt is a timeless item.",
+      "exKo": "흰 셔츠는 유행을 타지 않는 아이템이다.",
+      "topic": "패션",
+      "level": "AL"
+    },
+    {
+      "id": "v188",
+      "en": "make plans",
+      "ko": "약속을 잡다",
+      "ex": "I made plans with my friends for Friday.",
+      "exKo": "나는 금요일에 친구들과 약속을 잡았다.",
+      "topic": "약속",
+      "level": "IL"
+    },
+    {
+      "id": "v189",
+      "en": "cancel",
+      "ko": "취소하다",
+      "ex": "I had to cancel because I was sick.",
+      "exKo": "나는 아파서 취소해야 했다.",
+      "topic": "약속",
+      "level": "IL"
+    },
+    {
+      "id": "v190",
+      "en": "reschedule",
+      "ko": "일정을 변경하다",
+      "ex": "Can we reschedule for next week?",
+      "exKo": "다음 주로 일정을 바꿀 수 있을까?",
+      "topic": "약속",
+      "level": "IM"
+    },
+    {
+      "id": "v191",
+      "en": "on time",
+      "ko": "제시간에",
+      "ex": "I always try to be on time.",
+      "exKo": "나는 항상 제시간에 오려고 한다.",
+      "topic": "약속",
+      "level": "IL"
+    },
+    {
+      "id": "v192",
+      "en": "run late",
+      "ko": "늦어지다",
+      "ex": "Sorry, I'm running a little late.",
+      "exKo": "미안, 조금 늦을 것 같아.",
+      "topic": "약속",
+      "level": "IM"
+    },
+    {
+      "id": "v193",
+      "en": "stand someone up",
+      "ko": "바람맞히다",
+      "ex": "My friend stood me up yesterday.",
+      "exKo": "친구가 어제 나를 바람맞혔다.",
+      "topic": "약속",
+      "level": "IH"
+    },
+    {
+      "id": "v194",
+      "en": "punctual",
+      "ko": "시간을 엄수하는",
+      "ex": "My boss is extremely punctual.",
+      "exKo": "우리 상사는 시간을 엄청 잘 지킨다.",
+      "topic": "약속",
+      "level": "IH"
+    },
+    {
+      "id": "v195",
+      "en": "last-minute",
+      "ko": "막판의, 임박한",
+      "ex": "I hate last-minute changes to plans.",
+      "exKo": "나는 막판 일정 변경이 싫다.",
+      "topic": "약속",
+      "level": "AL"
+    },
+    {
+      "id": "v196",
+      "en": "overwhelming",
+      "ko": "압도적인, 감당하기 힘든",
+      "ex": "The workload can be overwhelming right before a big deadline.",
+      "exKo": "큰 마감 직전에는 업무량이 압도적일 수 있다.",
+      "topic": "자기소개",
+      "level": "IH"
+    },
+    {
+      "id": "v197",
+      "en": "rewarding",
+      "ko": "보람 있는",
+      "ex": "Even though my job is demanding, finishing a project feels really rewarding.",
+      "exKo": "내 일이 힘들긴 하지만 프로젝트를 끝내면 정말 보람차다.",
+      "topic": "자기소개",
+      "level": "IH"
+    },
+    {
+      "id": "v198",
+      "en": "perfectionist",
+      "ko": "완벽주의자",
+      "ex": "I'm a bit of a perfectionist when it comes to details at work.",
+      "exKo": "일할 때 세부 사항에 있어서 나는 약간 완벽주의자다.",
+      "topic": "자기소개",
+      "level": "AL"
+    },
+    {
+      "id": "v199",
+      "en": "cozy",
+      "ko": "아늑한",
+      "ex": "My room is small, but warm lighting makes it super cozy.",
+      "exKo": "내 방은 작지만 따뜻한 조명 덕분에 아주 아늑하다.",
+      "topic": "집",
+      "level": "IH"
+    },
+    {
+      "id": "v200",
+      "en": "cramped",
+      "ko": "비좁은, 답답한",
+      "ex": "Our old apartment felt cramped once we bought a bigger dining table.",
+      "exKo": "더 큰 식탁을 산 뒤로 예전 아파트가 비좁게 느껴졌다.",
+      "topic": "집",
+      "level": "AL"
+    },
+    {
+      "id": "v201",
+      "en": "sunlit",
+      "ko": "햇볕이 잘 드는",
+      "ex": "My favorite spot in the house is the sunlit balcony where I drink coffee.",
+      "exKo": "집에서 내가 가장 좋아하는 공간은 커피를 마시는 햇볕 잘 드는 발코니다.",
+      "topic": "집",
+      "level": "AL"
+    },
+    {
+      "id": "v202",
+      "en": "vibrant",
+      "ko": "활기찬, 생동감 있는",
+      "ex": "My neighborhood has turned into a vibrant area with lots of young people.",
+      "exKo": "우리 동네는 젊은 사람들이 많은 활기찬 지역으로 변했다.",
+      "topic": "동네",
+      "level": "IH"
+    },
+    {
+      "id": "v203",
+      "en": "gentrification",
+      "ko": "젠트리피케이션(상권 고급화로 인한 임대료 상승)",
+      "ex": "Because of gentrification, many small local shops had to close down.",
+      "exKo": "젠트리피케이션 때문에 많은 동네 소상공인 가게들이 문을 닫아야 했다.",
+      "topic": "동네",
+      "level": "AL"
+    },
+    {
+      "id": "v204",
+      "en": "pedestrian-friendly",
+      "ko": "보행자 친화적인",
+      "ex": "The city recently redesigned the main street to make it more pedestrian-friendly.",
+      "exKo": "시에서 최근 메인 거리를 더 보행자 친화적으로 재설계했다.",
+      "topic": "동네",
+      "level": "AL"
+    },
+    {
+      "id": "v205",
+      "en": "soothing",
+      "ko": "마음을 진정시키는, 편안한",
+      "ex": "I put on soothing jazz music whenever I need to wind down at night.",
+      "exKo": "밤에 긴장을 풀어야 할 때마다 마음을 진정시키는 재즈 음악을 튼다.",
+      "topic": "음악감상",
+      "level": "IH"
+    },
+    {
+      "id": "v206",
+      "en": "nostalgic",
+      "ko": "향수를 불러일으키는, 그리운",
+      "ex": "Listening to songs from my high school days always makes me feel nostalgic.",
+      "exKo": "고등학생 때 듣던 노래를 들으면 항상 향수에 젖는다.",
+      "topic": "음악감상",
+      "level": "IH"
+    },
+    {
+      "id": "v207",
+      "en": "goosebumps",
+      "ko": "소름(감동·전율)",
+      "ex": "Her live vocal performance was so powerful that it gave me goosebumps.",
+      "exKo": "그녀의 라이브 보컬 공연은 너무 강렬해서 소름이 돋았다.",
+      "topic": "음악감상",
+      "level": "AL"
+    },
+    {
+      "id": "v208",
+      "en": "thought-provoking",
+      "ko": "생각할 거리를 던져주는",
+      "ex": "It was a thought-provoking movie that stayed on my mind for days.",
+      "exKo": "며칠 동안 머릿속에 남을 만큼 생각할 거리를 주는 영화였다.",
+      "topic": "영화",
+      "level": "IH"
+    },
+    {
+      "id": "v209",
+      "en": "cinematography",
+      "ko": "영상미, 촬영 기법",
+      "ex": "Even if the story was slow, the cinematography was absolutely breathtaking.",
+      "exKo": "이야기 전개는 느렸지만 영상미가 정말 숨 막힐 정도였다.",
+      "topic": "영화",
+      "level": "AL"
+    },
+    {
+      "id": "v210",
+      "en": "predictable",
+      "ko": "뻔한, 예측 가능한",
+      "ex": "I didn't enjoy the thriller much because the ending was way too predictable.",
+      "exKo": "결말이 너무 뻔해서 그 스릴러 영화를 별로 즐기지 못했다.",
+      "topic": "영화",
+      "level": "IH"
+    },
+    {
+      "id": "v211",
+      "en": "lush",
+      "ko": "우거진, 무성한",
+      "ex": "In late spring, the park is filled with lush green trees and blooming flowers.",
+      "exKo": "늦봄이면 공원은 우거진 초록 나무와 활짝 핀 꽃들로 가득하다.",
+      "topic": "공원",
+      "level": "IH"
+    },
+    {
+      "id": "v212",
+      "en": "refreshing",
+      "ko": "상쾌한, 기분 전환이 되는",
+      "ex": "Taking a short stroll in the morning air is so refreshing.",
+      "exKo": "아침 공기를 마시며 짧게 산책하는 것은 정말 상쾌하다.",
+      "topic": "공원",
+      "level": "IH"
+    },
+    {
+      "id": "v213",
+      "en": "picturesque",
+      "ko": "그림 같은, 풍경이 아름다운",
+      "ex": "There's a picturesque wooden bridge overlooking the pond in the park.",
+      "exKo": "공원에는 연못이 내려다보이는 그림 같은 나무 다리가 있다.",
+      "topic": "공원",
+      "level": "AL"
+    },
+    {
+      "id": "v214",
+      "en": "breathtaking",
+      "ko": "숨이 멎을 듯 아름다운",
+      "ex": "The view of the ocean from the cliff was honestly breathtaking.",
+      "exKo": "절벽에서 바라본 바다 풍경은 솔직히 숨이 멎을 듯 아름다웠다.",
+      "topic": "해변/여행",
+      "level": "IH"
+    },
+    {
+      "id": "v215",
+      "en": "secluded",
+      "ko": "한적한, 외딴",
+      "ex": "We stumbled upon a secluded beach with hardly any tourists around.",
+      "exKo": "우리는 관광객이 거의 없는 한적한 해변을 우연히 발견했다.",
+      "topic": "해변/여행",
+      "level": "AL"
+    },
+    {
+      "id": "v216",
+      "en": "unforgettable",
+      "ko": "잊을 수 없는",
+      "ex": "Watching the sunrise by the sea with my friends was an unforgettable moment.",
+      "exKo": "친구들과 바닷가에서 일출을 본 것은 잊을 수 없는 순간이었다.",
+      "topic": "해변/여행",
+      "level": "IH"
+    },
+    {
+      "id": "v217",
+      "en": "spontaneous",
+      "ko": "즉흥적인",
+      "ex": "Last weekend, my friend and I took a spontaneous road trip to Gangneung.",
+      "exKo": "지난 주말에 친구와 나는 즉흥적으로 강릉으로 자동차 여행을 떠났다.",
+      "topic": "국내여행",
+      "level": "IH"
+    },
+    {
+      "id": "v218",
+      "en": "overrated",
+      "ko": "과대평가된",
+      "ex": "Honestly, that famous tourist spot felt a bit overrated and way too crowded.",
+      "exKo": "솔직히 그 유명한 관광지는 좀 과대평가됐고 너무 붐비는 느낌이었다.",
+      "topic": "국내여행",
+      "level": "AL"
+    },
+    {
+      "id": "v219",
+      "en": "hidden gem",
+      "ko": "숨은 명소, 숨겨진 보석",
+      "ex": "That small coastal town is a real hidden gem if you want peace and quiet.",
+      "exKo": "조용하고 평화로운 곳을 원한다면 그 작은 해안 마을은 진짜 숨은 명소다.",
+      "topic": "국내여행",
+      "level": "IH"
+    },
+    {
+      "id": "v220",
+      "en": "eye-opening",
+      "ko": "눈이 번쩍 뜨이는, 새로운 시각을 주는",
+      "ex": "Experiencing a completely different lifestyle abroad was truly eye-opening.",
+      "exKo": "해외에서 완전히 다른 생활 방식을 경험한 것은 정말 새로운 시각을 열어주었다.",
+      "topic": "해외여행",
+      "level": "IH"
+    },
+    {
+      "id": "v221",
+      "en": "hassle",
+      "ko": "번거로움, 귀찮은 일",
+      "ex": "Going through airport security during peak season can be such a hassle.",
+      "exKo": "성수기에 공항 보안 검색을 통과하는 건 정말 번거로울 수 있다.",
+      "topic": "해외여행",
+      "level": "IH"
+    },
+    {
+      "id": "v222",
+      "en": "broaden one's horizons",
+      "ko": "시야를 넓히다",
+      "ex": "Traveling overseas helps you broaden your horizons and appreciate diversity.",
+      "exKo": "해외여행은 시야를 넓히고 다양성을 이해하는 데 도움이 된다.",
+      "topic": "해외여행",
+      "level": "AL"
+    },
+    {
+      "id": "v223",
+      "en": "invigorating",
+      "ko": "활력을 주는, 기운 나게 하는",
+      "ex": "A brisk morning run feels invigorating and wakes me up better than coffee.",
+      "exKo": "상쾌한 아침 달리기는 활력을 주고 커피보다 잠을 더 잘 깨워준다.",
+      "topic": "운동",
+      "level": "AL"
+    },
+    {
+      "id": "v224",
+      "en": "consistent",
+      "ko": "꾸준한, 일관된",
+      "ex": "Staying consistent with my workout routine is the hardest part for me.",
+      "exKo": "운동 루틴을 꾸준히 유지하는 것이 나에게는 가장 어려운 부분이다.",
+      "topic": "운동",
+      "level": "IH"
+    },
+    {
+      "id": "v225",
+      "en": "exhilarating",
+      "ko": "짜릿한, 신나는",
+      "ex": "Reaching the top of the mountain after a steep hike is exhilarating.",
+      "exKo": "가파른 등산 끝에 산 정상에 오르는 것은 정말 짜릿하다.",
+      "topic": "운동",
+      "level": "AL"
+    },
+    {
+      "id": "v226",
+      "en": "ambiance",
+      "ko": "분위기(공간·장소)",
+      "ex": "I go to that café more for the warm ambiance than for the coffee itself.",
+      "exKo": "나는 커피 자체보다 따뜻한 분위기 때문에 그 카페에 간다.",
+      "topic": "카페",
+      "level": "AL"
+    },
+    {
+      "id": "v227",
+      "en": "artisanal",
+      "ko": "수제의, 장인이 만든",
+      "ex": "The neighborhood is packed with artisanal bakeries and indie coffee shops.",
+      "exKo": "그 동네는 수제 베이커리와 인디 커피숍들로 가득하다.",
+      "topic": "카페",
+      "level": "AL"
+    },
+    {
+      "id": "v228",
+      "en": "pricey",
+      "ko": "비싼, 가격대가 있는",
+      "ex": "Specialty cafés can be a bit pricey, so I treat myself only on weekends.",
+      "exKo": "스페셜티 카페는 좀 비쌀 수 있어서 주말에만 나에게 선물처럼 간다.",
+      "topic": "카페",
+      "level": "IH"
+    },
+    {
+      "id": "v229",
+      "en": "splurge",
+      "ko": "큰맘 먹고 돈을 쓰다, 사치하다",
+      "ex": "I rarely buy luxury items, but I decided to splurge on a good winter coat.",
+      "exKo": "명품은 거의 안 사지만, 좋은 겨울 코트 하나에는 큰맘 먹고 돈을 쓰기로 했다.",
+      "topic": "쇼핑",
+      "level": "AL"
+    },
+    {
+      "id": "v230",
+      "en": "practical",
+      "ko": "실용적인",
+      "ex": "As I get older, I tend to choose practical items over flashy ones.",
+      "exKo": "나이가 들수록 화려한 것보다 실용적인 물건을 고르는 편이다.",
+      "topic": "쇼핑",
+      "level": "IH"
+    },
+    {
+      "id": "v231",
+      "en": "buyer's remorse",
+      "ko": "구매 후 후회",
+      "ex": "Whenever I buy clothes late at night online, I end up with buyer's remorse.",
+      "exKo": "밤늦게 온라인으로 옷을 살 때마다 결국 구매 후 후회를 하게 된다.",
+      "topic": "쇼핑",
+      "level": "AL"
+    },
+    {
+      "id": "v232",
+      "en": "streamlined",
+      "ko": "간소화된, 효율화된",
+      "ex": "Mobile banking apps have made transferring money so much more streamlined.",
+      "exKo": "모바일 뱅킹 앱 덕분에 송금이 훨씬 더 간소화되었다.",
+      "topic": "은행",
+      "level": "AL"
+    },
+    {
+      "id": "v233",
+      "en": "fraudulent",
+      "ko": "사기의, 부정한",
+      "ex": "My bank immediately blocked my card after detecting a fraudulent transaction.",
+      "exKo": "은행이 부정 거래를 감지하자마자 내 카드를 즉시 정지시켰다.",
+      "topic": "은행",
+      "level": "AL"
+    },
+    {
+      "id": "v234",
+      "en": "hassle-free",
+      "ko": "번거로움 없는, 간편한",
+      "ex": "Setting up automatic bill payments is completely hassle-free these days.",
+      "exKo": "요즘은 공과금 자동이체를 설정하는 것이 전혀 번거롭지 않다.",
+      "topic": "은행",
+      "level": "IH"
+    },
+    {
+      "id": "v235",
+      "en": "seamless",
+      "ko": "매끄러운, 끊김 없는",
+      "ex": "Syncing photos between my phone and laptop is completely seamless.",
+      "exKo": "휴대폰과 노트북 사이의 사진 동기화가 완전히 매끄럽다.",
+      "topic": "휴대폰/기술",
+      "level": "AL"
+    },
+    {
+      "id": "v236",
+      "en": "obsolete",
+      "ko": "구식의, 쓸모없어진",
+      "ex": "Technology advances so fast that a smartphone feels obsolete within three years.",
+      "exKo": "기술이 너무 빠르게 발전해서 스마트폰이 3년 만에 구식처럼 느껴진다.",
+      "topic": "휴대폰/기술",
+      "level": "AL"
+    },
+    {
+      "id": "v237",
+      "en": "glitch",
+      "ko": "일시적 오류, 결함",
+      "ex": "The app had a weird glitch right when I was trying to pay at the counter.",
+      "exKo": "카운터에서 결제하려던 참에 앱에 이상한 오류가 났다.",
+      "topic": "휴대폰/기술",
+      "level": "IH"
+    },
+    {
+      "id": "v238",
+      "en": "sustainable",
+      "ko": "지속 가능한",
+      "ex": "More consumers are looking for sustainable packaging when they shop online.",
+      "exKo": "온라인 쇼핑할 때 지속 가능한 포장을 찾는 소비자가 늘고 있다.",
+      "topic": "재활용",
+      "level": "IH"
+    },
+    {
+      "id": "v239",
+      "en": "eco-conscious",
+      "ko": "환경을 의식하는, 친환경적인",
+      "ex": "Younger generations seem much more eco-conscious than people used to be.",
+      "exKo": "젊은 세대는 예전 사람들보다 훨씬 더 환경을 의식하는 것 같다.",
+      "topic": "재활용",
+      "level": "AL"
+    },
+    {
+      "id": "v240",
+      "en": "excessive",
+      "ko": "지나친, 과도한",
+      "ex": "Excessive plastic packaging from food delivery has become a serious concern.",
+      "exKo": "음식 배달에서 나오는 과도한 플라스틱 포장이 심각한 문제가 되었다.",
+      "topic": "재활용",
+      "level": "IH"
+    },
+    {
+      "id": "v241",
+      "en": "sweltering",
+      "ko": "찌는 듯이 더운",
+      "ex": "Walking outside in August feels sweltering because of the high humidity.",
+      "exKo": "8월에 밖을 걸으면 높은 습도 때문에 찌는 듯이 덥다.",
+      "topic": "날씨",
+      "level": "AL"
+    },
+    {
+      "id": "v242",
+      "en": "bone-chilling",
+      "ko": "뼈가 시릴 정도로 추운",
+      "ex": "The wind in January can be bone-chilling, so a long padded jacket is a must.",
+      "exKo": "1월의 바람은 뼈가 시릴 정도로 추워서 롱패딩이 필수다.",
+      "topic": "날씨",
+      "level": "AL"
+    },
+    {
+      "id": "v243",
+      "en": "gloomy",
+      "ko": "우울한, 흐린",
+      "ex": "Rainy days make the sky look gloomy, which sometimes lowers my mood.",
+      "exKo": "비 오는 날은 하늘이 흐려 보여서 가끔 내 기분도 가라앉는다.",
+      "topic": "날씨",
+      "level": "IH"
+    },
+    {
+      "id": "v244",
+      "en": "heartwarming",
+      "ko": "마음이 따뜻해지는",
+      "ex": "Watching the whole family laugh together during Chuseok is always heartwarming.",
+      "exKo": "추석에 온 가족이 함께 웃는 모습을 보면 항상 마음이 따뜻해진다.",
+      "topic": "명절",
+      "level": "IH"
+    },
+    {
+      "id": "v245",
+      "en": "hectic",
+      "ko": "정신없이 바쁜",
+      "ex": "Holiday travel can be super hectic with bumper-to-bumper traffic on the highways.",
+      "exKo": "명절 이동은 고속도로가 꽉 막혀서 정신없이 바쁠 수 있다.",
+      "topic": "명절",
+      "level": "IH"
+    },
+    {
+      "id": "v246",
+      "en": "meaningful",
+      "ko": "의미 있는",
+      "ex": "Even if we keep the rituals simple, spending quality time together feels meaningful.",
+      "exKo": "의식을 간소화하더라도 함께 좋은 시간을 보내는 것이 의미 있게 느껴진다.",
+      "topic": "명절",
+      "level": "IH"
+    },
+    {
+      "id": "v247",
+      "en": "authentic",
+      "ko": "정통의, 진짜의",
+      "ex": "That tiny restaurant serves the most authentic Thai food I've ever had in Seoul.",
+      "exKo": "그 작은 식당은 내가 서울에서 먹어본 것 중 가장 정통 태국 음식을 낸다.",
+      "topic": "음식/식당",
+      "level": "IH"
+    },
+    {
+      "id": "v248",
+      "en": "savory",
+      "ko": "풍미 있는, 감칠맛 나는",
+      "ex": "I prefer savory snacks like dumplings over sweet desserts.",
+      "exKo": "나는 달콤한 디저트보다 만두처럼 감칠맛 나는 간식을 더 좋아한다.",
+      "topic": "음식/식당",
+      "level": "AL"
+    },
+    {
+      "id": "v249",
+      "en": "spotless",
+      "ko": "티끌 하나 없이 깨끗한",
+      "ex": "Our hotel room was spotless, and the staff were incredibly attentive.",
+      "exKo": "우리 호텔 방은 티끌 하나 없이 깨끗했고 직원들은 정말 세심했다.",
+      "topic": "호텔",
+      "level": "IH"
+    },
+    {
+      "id": "v250",
+      "en": "unreasonable",
+      "ko": "터무니없는, 부당한",
+      "ex": "Charging extra for basic Wi-Fi at a five-star hotel seemed unreasonable.",
+      "exKo": "5성급 호텔에서 기본 와이파이에 추가 요금을 받는 것은 부당해 보였다.",
+      "topic": "호텔",
+      "level": "IH"
+    },
+    {
+      "id": "v251",
+      "en": "functional",
+      "ko": "기능적인, 실용 위주의",
+      "ex": "When buying a desk, I care more about whether it's functional than stylish.",
+      "exKo": "책상을 살 때 멋스러운 것보다 기능적인지를 더 중요하게 본다.",
+      "topic": "가구",
+      "level": "IH"
+    },
+    {
+      "id": "v252",
+      "en": "misinformation",
+      "ko": "허위 정보, 잘못된 정보",
+      "ex": "One major drawback of social media is how quickly misinformation spreads.",
+      "exKo": "소셜 미디어의 큰 단점 중 하나는 허위 정보가 얼마나 빨리 퍼지는가이다.",
+      "topic": "인터넷",
+      "level": "AL"
+    },
+    {
+      "id": "v253",
+      "en": "rejuvenated",
+      "ko": "원기를 회복한, 상쾌해진",
+      "ex": "After getting eight hours of solid sleep, I woke up feeling completely rejuvenated.",
+      "exKo": "8시간 푹 자고 나니 완전히 원기를 회복한 기분으로 일어났다.",
+      "topic": "건강",
+      "level": "AL"
+    },
+    {
+      "id": "v254",
+      "en": "versatile",
+      "ko": "다재다능한, 여기저기 잘 어울리는",
+      "ex": "A plain white shirt is so versatile that you can wear it for work or a date.",
+      "exKo": "무지 흰 셔츠는 활용도가 높아서 출근할 때도, 데이트할 때도 입을 수 있다.",
+      "topic": "패션",
+      "level": "AL"
+    },
+    {
+      "id": "v255",
+      "en": "congested",
+      "ko": "혼잡한, 정체된",
+      "ex": "Downtown roads are heavily congested during the evening rush hour.",
+      "exKo": "퇴근 시간대에는 시내 도로가 극심하게 정체된다.",
+      "topic": "교통",
+      "level": "IH"
+    },
+    {
+      "id": "v256",
+      "en": "usually",
+      "ko": "보통, 대개",
+      "ex": "I usually wake up around seven in the morning.",
+      "exKo": "나는 보통 아침 7시쯤 일어난다.",
+      "topic": "중·고등 기초",
+      "level": "NH"
+    },
+    {
+      "id": "v257",
+      "en": "sometimes",
+      "ko": "가끔",
+      "ex": "I sometimes walk home when the weather is nice.",
+      "exKo": "날씨가 좋을 때는 가끔 집까지 걸어간다.",
+      "topic": "중·고등 기초",
+      "level": "NH"
+    },
+    {
+      "id": "v258",
+      "en": "already",
+      "ko": "이미, 벌써",
+      "ex": "I already finished my homework before dinner.",
+      "exKo": "나는 저녁 식사 전에 이미 숙제를 끝냈다.",
+      "topic": "중·고등 기초",
+      "level": "NH"
+    },
+    {
+      "id": "v259",
+      "en": "almost",
+      "ko": "거의",
+      "ex": "It's almost noon, so let's grab lunch soon.",
+      "exKo": "거의 정오니까 곧 점심을 먹으러 가자.",
+      "topic": "중·고등 기초",
+      "level": "NH"
+    },
+    {
+      "id": "v260",
+      "en": "actually",
+      "ko": "사실은, 실제로",
+      "ex": "Actually, I prefer tea over coffee in the afternoon.",
+      "exKo": "사실 오후에는 커피보다 차를 더 좋아한다.",
+      "topic": "중·고등 기초",
+      "level": "IL"
+    },
+    {
+      "id": "v261",
+      "en": "probably",
+      "ko": "아마도",
+      "ex": "It will probably rain later, so take an umbrella.",
+      "exKo": "이따가 아마 비가 올 테니 우산을 챙겨라.",
+      "topic": "중·고등 기초",
+      "level": "IL"
+    },
+    {
+      "id": "v262",
+      "en": "definitely",
+      "ko": "확실히, 꼭",
+      "ex": "I will definitely visit that café again next weekend.",
+      "exKo": "다음 주말에 그 카페에 꼭 다시 가볼 것이다.",
+      "topic": "중·고등 기초",
+      "level": "IL"
+    },
+    {
+      "id": "v263",
+      "en": "decide",
+      "ko": "결정하다",
+      "ex": "We couldn't decide where to eat for dinner.",
+      "exKo": "우리는 저녁을 어디서 먹을지 결정하지 못했다.",
+      "topic": "중·고등 기초",
+      "level": "NH"
+    },
+    {
+      "id": "v264",
+      "en": "explain",
+      "ko": "설명하다",
+      "ex": "Could you explain how to get to the station?",
+      "exKo": "역에 어떻게 가는지 설명해 주실 수 있나요?",
+      "topic": "중·고등 기초",
+      "level": "NH"
+    },
+    {
+      "id": "v265",
+      "en": "remember",
+      "ko": "기억하다",
+      "ex": "I still remember my first day of high school.",
+      "exKo": "나는 아직도 고등학교 첫날을 기억한다.",
+      "topic": "중·고등 기초",
+      "level": "NH"
+    },
+    {
+      "id": "v266",
+      "en": "forget",
+      "ko": "잊어버리다",
+      "ex": "Don't forget to bring your ID card tomorrow.",
+      "exKo": "내일 신분증 가져오는 걸 잊지 마.",
+      "topic": "중·고등 기초",
+      "level": "NH"
+    },
+    {
+      "id": "v267",
+      "en": "borrow",
+      "ko": "빌리다",
+      "ex": "Can I borrow your charger for a few minutes?",
+      "exKo": "충전기 잠깐만 빌려도 될까?",
+      "topic": "중·고등 기초",
+      "level": "NH"
+    },
+    {
+      "id": "v268",
+      "en": "lend",
+      "ko": "빌려주다",
+      "ex": "My friend kindly lent me his umbrella.",
+      "exKo": "친구가 친절하게 우산을 빌려주었다.",
+      "topic": "중·고등 기초",
+      "level": "NH"
+    },
+    {
+      "id": "v269",
+      "en": "prefer",
+      "ko": "더 좋아하다, 선호하다",
+      "ex": "I prefer staying home on rainy weekends.",
+      "exKo": "나는 비 오는 주말에는 집에 있는 걸 더 좋아한다.",
+      "topic": "중·고등 기초",
+      "level": "IL"
+    },
+    {
+      "id": "v270",
+      "en": "recommend",
+      "ko": "추천하다",
+      "ex": "Can you recommend a good restaurant around here?",
+      "exKo": "이 근처에 좋은 식당 하나 추천해 줄 수 있어?",
+      "topic": "중·고등 기초",
+      "level": "IL"
+    },
+    {
+      "id": "v271",
+      "en": "prepare",
+      "ko": "준비하다",
+      "ex": "I'm preparing for an important job interview next week.",
+      "exKo": "나는 다음 주 중요한 취업 면접을 준비하고 있다.",
+      "topic": "중·고등 기초",
+      "level": "NH"
+    },
+    {
+      "id": "v272",
+      "en": "improve",
+      "ko": "향상시키다, 나아지다",
+      "ex": "Practicing every day really helped me improve my speaking.",
+      "exKo": "매일 연습한 것이 말하기 실력을 높이는 데 정말 도움이 됐다.",
+      "topic": "중·고등 기초",
+      "level": "IL"
+    },
+    {
+      "id": "v273",
+      "en": "promise",
+      "ko": "약속하다",
+      "ex": "I promise I won't be late next time.",
+      "exKo": "다음에는 늦지 않겠다고 약속할게.",
+      "topic": "중·고등 기초",
+      "level": "NH"
+    },
+    {
+      "id": "v274",
+      "en": "realize",
+      "ko": "깨닫다",
+      "ex": "I didn't realize how late it was until I checked my watch.",
+      "exKo": "시계를 볼 때까지 시간이 얼마나 늦었는지 깨닫지 못했다.",
+      "topic": "중·고등 기초",
+      "level": "IL"
+    },
+    {
+      "id": "v275",
+      "en": "suppose",
+      "ko": "추측하다, ~하기로 되어 있다",
+      "ex": "I'm supposed to meet my cousin at six.",
+      "exKo": "나는 6시에 사촌을 만나기로 되어 있다.",
+      "topic": "중·고등 기초",
+      "level": "IL"
+    },
+    {
+      "id": "v276",
+      "en": "comfortable",
+      "ko": "편안한",
+      "ex": "These sneakers are really comfortable for walking.",
+      "exKo": "이 운동화는 걷기에 정말 편안하다.",
+      "topic": "중·고등 기초",
+      "level": "NH"
+    },
+    {
+      "id": "v277",
+      "en": "convenient",
+      "ko": "편리한",
+      "ex": "Living near a subway station is very convenient.",
+      "exKo": "지하철역 근처에 사는 것은 매우 편리하다.",
+      "topic": "중·고등 기초",
+      "level": "NH"
+    },
+    {
+      "id": "v278",
+      "en": "crowded",
+      "ko": "붐비는, 복잡한",
+      "ex": "The subway is always crowded during the morning commute.",
+      "exKo": "아침 출근 시간에는 지하철이 항상 붐빈다.",
+      "topic": "중·고등 기초",
+      "level": "NH"
+    },
+    {
+      "id": "v279",
+      "en": "nervous",
+      "ko": "긴장한, 불안한",
+      "ex": "I always get nervous right before speaking in front of people.",
+      "exKo": "나는 사람들 앞에서 말하기 직전에 항상 긴장한다.",
+      "topic": "중·고등 기초",
+      "level": "NH"
+    },
+    {
+      "id": "v280",
+      "en": "excited",
+      "ko": "신난, 기대되는",
+      "ex": "I'm so excited about our summer trip to Jeju.",
+      "exKo": "우리의 여름 제주 여행이 정말 기대된다.",
+      "topic": "중·고등 기초",
+      "level": "NH"
+    },
+    {
+      "id": "v281",
+      "en": "disappointed",
+      "ko": "실망한",
+      "ex": "I was a little disappointed because the concert was canceled.",
+      "exKo": "콘서트가 취소되어서 조금 실망했다.",
+      "topic": "중·고등 기초",
+      "level": "IL"
+    },
+    {
+      "id": "v282",
+      "en": "embarrassed",
+      "ko": "당황한, 민망한",
+      "ex": "I felt so embarrassed when I forgot his name.",
+      "exKo": "그의 이름을 잊어버렸을 때 정말 민망했다.",
+      "topic": "중·고등 기초",
+      "level": "IL"
+    },
+    {
+      "id": "v283",
+      "en": "relieved",
+      "ko": "안도한, 다행인",
+      "ex": "I was relieved to hear that I passed the exam.",
+      "exKo": "시험에 합격했다는 소식을 듣고 안도했다.",
+      "topic": "중·고등 기초",
+      "level": "IL"
+    },
+    {
+      "id": "v284",
+      "en": "grateful",
+      "ko": "감사하는",
+      "ex": "I'm really grateful for all the help you gave me.",
+      "exKo": "네가 준 모든 도움에 정말 감사해.",
+      "topic": "중·고등 기초",
+      "level": "IL"
+    },
+    {
+      "id": "v285",
+      "en": "curious",
+      "ko": "궁금한, 호기심이 많은",
+      "ex": "I'm curious about how that new café looks inside.",
+      "exKo": "저 새로 생긴 카페 내부가 어떻게 생겼는지 궁금하다.",
+      "topic": "중·고등 기초",
+      "level": "IL"
+    },
+    {
+      "id": "v286",
+      "en": "familiar",
+      "ko": "익숙한, 친숙한",
+      "ex": "That song sounds familiar, but I can't remember the title.",
+      "exKo": "저 노래 익숙하게 들리는데 제목이 기억 안 나.",
+      "topic": "중·고등 기초",
+      "level": "IL"
+    },
+    {
+      "id": "v287",
+      "en": "helpful",
+      "ko": "도움이 되는, 친절한",
+      "ex": "The staff at the store were super helpful.",
+      "exKo": "그 가게 직원들은 정말 친절하고 도움이 되었다.",
+      "topic": "중·고등 기초",
+      "level": "NH"
+    },
+    {
+      "id": "v288",
+      "en": "polite",
+      "ko": "예의 바른",
+      "ex": "It's important to be polite when talking to elders.",
+      "exKo": "어른들과 이야기할 때는 예의 바르게 행동하는 것이 중요하다.",
+      "topic": "중·고등 기초",
+      "level": "IL"
+    },
+    {
+      "id": "v289",
+      "en": "patient",
+      "ko": "참을성 있는",
+      "ex": "My English teacher is always kind and patient with beginners.",
+      "exKo": "내 영어 선생님은 초보자들에게 항상 친절하고 참을성이 많다.",
+      "topic": "중·고등 기초",
+      "level": "IL"
+    },
+    {
+      "id": "v290",
+      "en": "schedule",
+      "ko": "일정, 스케줄",
+      "ex": "My schedule is pretty tight this week because of meetings.",
+      "exKo": "이번 주는 회의 때문에 일정이 꽤 빠듯하다.",
+      "topic": "중·고등 기초",
+      "level": "NH"
+    },
+    {
+      "id": "v291",
+      "en": "habit",
+      "ko": "습관",
+      "ex": "Reading for ten minutes before bed is a great habit.",
+      "exKo": "자기 전에 10분씩 독서하는 것은 좋은 습관이다.",
+      "topic": "중·고등 기초",
+      "level": "NH"
+    },
+    {
+      "id": "v292",
+      "en": "advice",
+      "ko": "조언, 충고",
+      "ex": "Thank you for giving me such practical advice.",
+      "exKo": "그렇게 실용적인 조언을 해줘서 고마워.",
+      "topic": "중·고등 기초",
+      "level": "IL"
+    },
+    {
+      "id": "v293",
+      "en": "opinion",
+      "ko": "의견",
+      "ex": "In my opinion, studying a little every day works best.",
+      "exKo": "내 의견으로는 매일 조금씩 공부하는 것이 가장 효과적이다.",
+      "topic": "중·고등 기초",
+      "level": "IL"
+    },
+    {
+      "id": "v294",
+      "en": "reason",
+      "ko": "이유",
+      "ex": "The main reason I like walking is that it clears my mind.",
+      "exKo": "내가 걷기를 좋아하는 주된 이유는 머리가 맑아지기 때문이다.",
+      "topic": "중·고등 기초",
+      "level": "NH"
+    },
+    {
+      "id": "v295",
+      "en": "experience",
+      "ko": "경험",
+      "ex": "Working part-time at a café was a valuable experience.",
+      "exKo": "카페에서 아르바이트를 한 것은 값진 경험이었다.",
+      "topic": "중·고등 기초",
+      "level": "NH"
+    },
+    {
+      "id": "v296",
+      "en": "opportunity",
+      "ko": "기회",
+      "ex": "I hope to get an opportunity to travel abroad next year.",
+      "exKo": "내년에 해외여행을 갈 기회가 생기길 바란다.",
+      "topic": "중·고등 기초",
+      "level": "IL"
+    },
+    {
+      "id": "v297",
+      "en": "direction",
+      "ko": "방향, 길 안내",
+      "ex": "I stopped a passerby to ask for directions to the museum.",
+      "exKo": "박물관 가는 길을 물으려고 지나가는 행인을 세웠다.",
+      "topic": "중·고등 기초",
+      "level": "NH"
+    },
+    {
+      "id": "v298",
+      "en": "prescription",
+      "ko": "처방전",
+      "ex": "The doctor gave me a prescription for my sore throat.",
+      "exKo": "의사가 목 아픈 데 먹는 약 처방전을 주었다.",
+      "topic": "중·고등 기초",
+      "level": "IL"
+    },
+    {
+      "id": "v299",
+      "en": "symptom",
+      "ko": "증상",
+      "ex": "My main symptoms are a runny nose and a mild fever.",
+      "exKo": "내 주된 증상은 콧물과 미열이다.",
+      "topic": "중·고등 기초",
+      "level": "IL"
+    },
+    {
+      "id": "v300",
+      "en": "favor",
+      "ko": "부탁, 호의",
+      "ex": "Could you do me a quick favor and hold this bag?",
+      "exKo": "잠깐 부탁 하나만 들어줄래? 이 가방 좀 들어줘.",
+      "topic": "중·고등 기초",
+      "level": "IL"
+    },
+    {
+      "id": "v301",
+      "en": "deadline",
+      "ko": "마감 기한",
+      "ex": "We had to stay late at the office to meet the tight deadline.",
+      "exKo": "빠듯한 마감 기한을 맞추기 위해 사무실에 늦게까지 남아야 했다.",
+      "topic": "업무·실용(AL)",
+      "level": "IH"
+    },
+    {
+      "id": "v302",
+      "en": "priority",
+      "ko": "우선순위",
+      "ex": "When my workload piles up, I list my tasks by priority.",
+      "exKo": "업무가 쌓이면 우선순위별로 할 일을 정리한다.",
+      "topic": "업무·실용(AL)",
+      "level": "IH"
+    },
+    {
+      "id": "v303",
+      "en": "productive",
+      "ko": "생산적인",
+      "ex": "Working from a quiet café helps me stay much more productive.",
+      "exKo": "조용한 카페에서 일하면 훨씬 더 생산적으로 일할 수 있다.",
+      "topic": "업무·실용(AL)",
+      "level": "IH"
+    },
+    {
+      "id": "v304",
+      "en": "efficient",
+      "ko": "효율적인",
+      "ex": "Using shared online documents is way more efficient than sending emails back and forth.",
+      "exKo": "이메일을 주고받는 것보다 온라인 공유 문서를 쓰는 게 훨씬 효율적이다.",
+      "topic": "업무·실용(AL)",
+      "level": "IH"
+    },
+    {
+      "id": "v305",
+      "en": "collaborate",
+      "ko": "협업하다",
+      "ex": "My team collaborates closely with the design department on every launch.",
+      "exKo": "우리 팀은 매 출시마다 디자인 부서와 긴밀하게 협업한다.",
+      "topic": "업무·실용(AL)",
+      "level": "AL"
+    },
+    {
+      "id": "v306",
+      "en": "compromise",
+      "ko": "타협하다, 절충안",
+      "ex": "We had different opinions at first, but we managed to reach a compromise.",
+      "exKo": "처음엔 의견이 달랐지만 결국 절충안을 찾을 수 있었다.",
+      "topic": "업무·실용(AL)",
+      "level": "AL"
+    },
+    {
+      "id": "v307",
+      "en": "postpone",
+      "ko": "연기하다, 미루다",
+      "ex": "We had to postpone the client meeting until next Wednesday.",
+      "exKo": "고객사 회의를 다음 주 수요일로 연기해야 했다.",
+      "topic": "업무·실용(AL)",
+      "level": "IH"
+    },
+    {
+      "id": "v308",
+      "en": "alternative",
+      "ko": "대안, 대체 수단",
+      "ex": "Since the original venue was booked, we came up with two alternatives.",
+      "exKo": "원래 장소가 예약돼 있어서 우리는 두 가지 대안을 제시했다.",
+      "topic": "업무·실용(AL)",
+      "level": "AL"
+    },
+    {
+      "id": "v309",
+      "en": "negotiate",
+      "ko": "협상하다, 조율하다",
+      "ex": "We negotiated a slightly lower price by agreeing to a longer contract.",
+      "exKo": "더 긴 계약 기간에 동의하는 대신 가격을 조금 낮추는 것으로 조율했다.",
+      "topic": "업무·실용(AL)",
+      "level": "AL"
+    },
+    {
+      "id": "v310",
+      "en": "feedback",
+      "ko": "피드백, 의견",
+      "ex": "Getting honest feedback from my manager really helped improve my presentation.",
+      "exKo": "팀장님께 솔직한 피드백을 받은 것이 발표를 개선하는 데 정말 도움이 됐다.",
+      "topic": "업무·실용(AL)",
+      "level": "IH"
+    },
+    {
+      "id": "v311",
+      "en": "supervisor",
+      "ko": "상사, 관리자",
+      "ex": "I always check with my supervisor before making any major changes.",
+      "exKo": "큰 변경 사항을 결정하기 전에는 항상 상사에게 확인을 받는다.",
+      "topic": "업무·실용(AL)",
+      "level": "IH"
+    },
+    {
+      "id": "v312",
+      "en": "colleague",
+      "ko": "직장 동료",
+      "ex": "I'm lucky to work with supportive colleagues who always have my back.",
+      "exKo": "항상 나를 든든하게 도와주는 동료들과 함께 일해서 운이 좋다.",
+      "topic": "업무·실용(AL)",
+      "level": "IH"
+    },
+    {
+      "id": "v313",
+      "en": "remote work",
+      "ko": "재택근무, 원격근무",
+      "ex": "Remote work saves commuting time, though it can blur the line between work and rest.",
+      "exKo": "재택근무는 통근 시간을 아껴주지만 일과 휴식의 경계가 흐려질 수 있다.",
+      "topic": "업무·실용(AL)",
+      "level": "IH"
+    },
+    {
+      "id": "v314",
+      "en": "overtime",
+      "ko": "야근, 초과근무",
+      "ex": "During product launches, working overtime is pretty hard to avoid.",
+      "exKo": "제품 출시 기간에는 야근을 피하기가 꽤 어렵다.",
+      "topic": "업무·실용(AL)",
+      "level": "IH"
+    },
+    {
+      "id": "v315",
+      "en": "reimburse",
+      "ko": "환급하다, 비용을 돌려주다",
+      "ex": "The company reimburses all travel expenses from business trips.",
+      "exKo": "회사는 출장에서 발생한 모든 경비를 환급해 준다.",
+      "topic": "업무·실용(AL)",
+      "level": "AL"
+    },
+    {
+      "id": "v316",
+      "en": "clarify",
+      "ko": "명확히 하다",
+      "ex": "Could you clarify whether breakfast is included in the conference package?",
+      "exKo": "컨퍼런스 패키지에 조식이 포함되는지 명확히 알려주시겠어요?",
+      "topic": "업무·실용(AL)",
+      "level": "AL"
+    },
+    {
+      "id": "v317",
+      "en": "allocate",
+      "ko": "할당하다, 배분하다",
+      "ex": "I try to allocate at least thirty minutes a day to studying English.",
+      "exKo": "하루에 최소 30분은 영어 공부에 배분하려고 노력한다.",
+      "topic": "업무·실용(AL)",
+      "level": "AL"
+    },
+    {
+      "id": "v318",
+      "en": "delegate",
+      "ko": "위임하다, 맡기다",
+      "ex": "Learning how to delegate smaller tasks helped me avoid burnout.",
+      "exKo": "작은 업무를 위임하는 법을 배우면서 번아웃을 피할 수 있었다.",
+      "topic": "업무·실용(AL)",
+      "level": "AL"
+    },
+    {
+      "id": "v319",
+      "en": "feasible",
+      "ko": "실현 가능한",
+      "ex": "Finishing the whole redesign in two days just isn't feasible.",
+      "exKo": "이틀 만에 전체 리디자인을 끝내는 건 현실적으로 불가능하다.",
+      "topic": "업무·실용(AL)",
+      "level": "AL"
+    },
+    {
+      "id": "v320",
+      "en": "drawback",
+      "ko": "단점, 결점",
+      "ex": "The only drawback of living downtown is the constant traffic noise.",
+      "exKo": "시내에 사는 유일한 단점은 끊임없는 교통 소음이다.",
+      "topic": "업무·실용(AL)",
+      "level": "AL"
+    },
+    {
+      "id": "v321",
+      "en": "incentive",
+      "ko": "동기 부여, 장려책",
+      "ex": "Flexible working hours are a huge incentive for young employees.",
+      "exKo": "유연근무제는 젊은 직원들에게 큰 동기 부여가 된다.",
+      "topic": "업무·실용(AL)",
+      "level": "AL"
+    },
+    {
+      "id": "v322",
+      "en": "implement",
+      "ko": "시행하다, 도입하다",
+      "ex": "The city recently implemented stricter recycling rules for apartments.",
+      "exKo": "시에서 최근 아파트에 더 엄격한 분리수거 규정을 도입했다.",
+      "topic": "업무·실용(AL)",
+      "level": "AL"
+    },
+    {
+      "id": "v323",
+      "en": "accommodate",
+      "ko": "수용하다, 편의를 맞추다",
+      "ex": "The hotel was kind enough to accommodate our request for a late check-out.",
+      "exKo": "호텔 측에서 친절하게도 레이트 체크아웃 요청을 수용해 주었다.",
+      "topic": "업무·실용(AL)",
+      "level": "AL"
+    },
+    {
+      "id": "v324",
+      "en": "prompt",
+      "ko": "신속한, 즉각적인",
+      "ex": "I really appreciated their prompt response to my complaint.",
+      "exKo": "내 불만 사항에 신속하게 대응해 준 점이 정말 고마웠다.",
+      "topic": "업무·실용(AL)",
+      "level": "AL"
+    },
+    {
+      "id": "v325",
+      "en": "shortage",
+      "ko": "부족, 품귀",
+      "ex": "There's a serious shortage of parking spaces in my neighborhood.",
+      "exKo": "우리 동네에는 주차 공간이 심각하게 부족하다.",
+      "topic": "업무·실용(AL)",
+      "level": "IH"
+    }
+  ]
+}

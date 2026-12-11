@@ -1,0 +1,68 @@
+{"items":[
+{"type":"intro","name":"자기소개","frame":[
+{"step":"Greeting","ko":"인사와 이름","examples":["Hi, my name is Minji, and I'm glad to have this chance to talk with you.","Hello! Let me introduce myself. I'm Junho."]},
+{"step":"Basic Info","ko":"나이, 사는 곳, 가족","examples":["I'm in my early thirties and I live in Seoul with my family.","I live in a small apartment near the Han River with my wife."]},
+{"step":"Job/Study","ko":"직업 또는 학업","examples":["I work as a software engineer at an IT company.","I'm a college student majoring in business."]},
+{"step":"Hobbies","ko":"취미와 관심사","examples":["In my free time, I'm really into hiking and watching movies.","These days, I'm hooked on cooking simple dishes at home."]},
+{"step":"Personality","ko":"성격","examples":["People say I'm outgoing and easygoing.","I'd say I'm a pretty laid-back person."]},
+{"step":"Wrap-up","ko":"마무리","examples":["So, that's a little bit about me. Thanks for listening.","That's pretty much who I am."]}],
+"fillers":["Well,","Let me see,","You know,","Actually,","To be honest,","I mean,"]},
+{"type":"describe","name":"묘사","frame":[
+{"step":"Intro","ko":"주제 도입, 한 줄 요약","examples":["Oh, my favorite park? It's Olympic Park, and I absolutely love it.","Well, let me tell you about my house. It's small but really cozy."]},
+{"step":"Location/Overview","ko":"위치와 전체 인상","examples":["It's located about ten minutes from my place.","It's right in the middle of the city, so it's easy to get to."]},
+{"step":"Details","ko":"구체적 묘사(보이는 것, 소리, 분위기)","examples":["There are huge trees, a lake, and lots of walking trails.","When you walk in, the first thing you notice is the big window in the living room."]},
+{"step":"Feelings","ko":"느낌과 이유","examples":["Whenever I'm there, I feel totally relaxed.","What I like most about it is how peaceful it is."]},
+{"step":"Wrap-up","ko":"마무리","examples":["So, that's why it's my favorite place.","Anyway, that's pretty much it. I really recommend it."]}],
+"fillers":["Well,","Let me think...","You know what?","How can I put it?","Basically,","What else... oh, and"]},
+{"type":"routine","name":"루틴/습관","frame":[
+{"step":"Intro","ko":"빈도와 전체 요약","examples":["I usually go to the gym about three times a week.","I have a pretty simple routine when I go shopping."]},
+{"step":"Before","ko":"시작 전 준비","examples":["First, I pack my bag with a towel and water.","Before I leave, I always make a shopping list."]},
+{"step":"During","ko":"과정 순서대로","examples":["Then, I warm up for ten minutes and do some weights.","After that, I walk around and compare prices."]},
+{"step":"After","ko":"끝난 후","examples":["When I'm done, I grab a protein shake on the way home.","Finally, I head home and put everything away."]},
+{"step":"Wrap-up","ko":"느낌과 마무리","examples":["It's become a big part of my life.","That's my usual routine, and I stick to it pretty well."]}],
+"fillers":["Usually,","Most of the time,","First of all,","And then,","After that,","Once in a while,"]},
+{"type":"past","name":"과거 경험","frame":[
+{"step":"Intro","ko":"언제, 어떤 경험인지","examples":["Oh, I remember one time, about two years ago.","Let me tell you about the most memorable trip I've ever had."]},
+{"step":"Background","ko":"배경 상황","examples":["It all started when my friend suggested going to Jeju.","I was really stressed at work at that time."]},
+{"step":"Event","ko":"사건 전개","examples":["All of a sudden, it started pouring rain.","Then, out of nowhere, we got completely lost."]},
+{"step":"Resolution","ko":"해결/결과","examples":["Luckily, a local guy helped us find the way.","In the end, we made it to the hotel safe and sound."]},
+{"step":"Feeling/Lesson","ko":"느낀 점","examples":["Looking back, it was actually a lot of fun.","I learned that I should always check the weather."]},
+{"step":"Wrap-up","ko":"마무리","examples":["Long story short, that's why I'll never forget that trip.","So yeah, that was quite an experience."]}],
+"fillers":["I remember,","Back then,","Anyway,","So, what happened was","Believe it or not,","Long story short,"]},
+{"type":"compare","name":"비교/변화","frame":[
+{"step":"Intro","ko":"비교 주제 제시","examples":["Houses have changed a lot over the past ten years.","There are some big differences between now and when I was a kid."]},
+{"step":"Past","ko":"과거 모습","examples":["Back in the day, most people lived in houses with yards.","In the past, we used to pay with cash for everything."]},
+{"step":"Present","ko":"현재 모습","examples":["These days, almost everyone lives in apartments.","Nowadays, we just tap our phones to pay."]},
+{"step":"Reason","ko":"변화 이유","examples":["I think it's mainly because of technology.","The main reason is that cities got more crowded."]},
+{"step":"Opinion","ko":"내 의견과 마무리","examples":["Personally, I think the change is mostly positive.","Overall, I prefer the way things are now, but I miss some old things."]}],
+"fillers":["Compared to before,","On the other hand,","Whereas","These days,","In contrast,","Overall,"]},
+{"type":"roleplay","name":"롤플레이 11번 질문하기","frame":[
+{"step":"Greeting","ko":"인사와 상황 설명","examples":["Hi, I'm calling because I'm interested in joining your gym.","Hello, I saw your ad and I'd like to ask a few questions."]},
+{"step":"Question 1","ko":"첫 질문","examples":["First, could you tell me what your opening hours are?","I was wondering what kind of classes you offer."]},
+{"step":"Question 2","ko":"두번째 질문","examples":["Also, how much is the monthly membership?","Do you happen to know if there's parking available?"]},
+{"step":"Question 3","ko":"세번째 질문","examples":["One more thing, is there any discount for students?","Would it be possible to try a class for free first?"]},
+{"step":"Closing","ko":"감사 인사와 마무리","examples":["Great, thank you so much for your help.","That's all I wanted to know. Have a nice day!"]}],
+"fillers":["Excuse me,","By the way,","One more thing,","Oh, and also,","Just to make sure,","I see."]},
+{"type":"roleplay_problem","name":"롤플레이 12번 문제해결","frame":[
+{"step":"Greeting","ko":"인사와 연락 이유","examples":["Hi, I'm afraid I have a little problem.","Hello, I'm calling about the tickets I booked."]},
+{"step":"Problem","ko":"문제 설명","examples":["Unfortunately, I just found out I can't make it on Saturday.","It turns out the item I received is broken."]},
+{"step":"Alternative 1","ko":"첫 대안 제시","examples":["Would it be possible to change it to next weekend?","Could I exchange it for a new one?"]},
+{"step":"Alternative 2","ko":"두번째 대안","examples":["If that doesn't work, could I just get a refund?","Otherwise, I'd be happy to pick up a different model."]},
+{"step":"Apology/Closing","ko":"사과와 마무리","examples":["I'm really sorry for the trouble. Please let me know.","Thanks for understanding. I'll wait for your call."]}],
+"fillers":["I'm sorry, but","Unfortunately,","The thing is,","If possible,","Otherwise,","I really appreciate it."]},
+{"type":"roleplay_experience","name":"롤플레이 13번 관련경험","frame":[
+{"step":"Intro","ko":"비슷한 경험 있음","examples":["Actually, something similar happened to me last year.","Oh, I've had a problem like that before."]},
+{"step":"Background","ko":"상황 배경","examples":["I had ordered a new laptop online.","I was supposed to meet a friend at a concert."]},
+{"step":"Problem","ko":"발생한 문제","examples":["But when it arrived, the screen was cracked.","Then my flight got delayed by five hours."]},
+{"step":"Solution","ko":"해결 과정","examples":["So I called customer service right away and explained everything.","I had no choice but to rebook my ticket."]},
+{"step":"Result/Feeling","ko":"결과와 느낀 점","examples":["In the end, they sent me a new one for free.","Since then, I always double-check everything."]}],
+"fillers":["Come to think of it,","Anyway,","So, what I did was","Thankfully,","In the end,","Looking back,"]},
+{"type":"issue","name":"사회이슈/의견","frame":[
+{"step":"Intro","ko":"이슈 도입","examples":["That's a really interesting question. These days, people talk a lot about online privacy.","Well, one big issue in my country is housing prices."]},
+{"step":"Opinion","ko":"내 입장","examples":["Personally, I think it's a serious problem.","In my opinion, it's getting worse every year."]},
+{"step":"Reason/Example","ko":"이유와 예시","examples":["For example, my friend's account got hacked last month.","The main reason is that young people can't afford homes."]},
+{"step":"Other Side","ko":"반대 측면","examples":["Of course, some people might say it's not a big deal.","On the other hand, there are some good policies too."]},
+{"step":"Solution","ko":"해결책 제안","examples":["I think the government should make stricter rules.","It would help if companies were more transparent."]},
+{"step":"Wrap-up","ko":"마무리","examples":["All in all, we need to pay more attention to this issue.","So, that's my take on it."]}],
+"fillers":["As far as I know,","To be honest,","I'd say","It seems like","For instance,","All in all,"]}
+]}

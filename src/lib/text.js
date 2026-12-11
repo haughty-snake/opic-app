@@ -1,6 +1,6 @@
 // Text similarity + speech metrics (pure functions, unit-tested)
 export const normalize = (s) => (s || '').toLowerCase()
-  .replace(/[’']/g, "'").replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
+  .replace(/[‘’']/g, "'").replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
 
 export const words = (s) => normalize(s).split(' ').filter(Boolean);
 

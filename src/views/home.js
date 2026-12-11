@@ -70,7 +70,7 @@ export default function home(root) {
       <a class="card link" href="#/roadmap"><div class="emoji">🗺️</div><h3>NH→AL 로드맵</h3><p class="muted small">현재 단계(${esc(s.profile.level)}) 체크리스트 ${doneChecks}/${checks.length}</p><div class="bar"><i style="width:${lvlPct}%"></i></div></a>
       <a class="card link" href="#/cards"><div class="emoji">🧠</div><h3>단어·숙어 SRS</h3><p class="muted small">단어 ${content.vocab.length} + 숙어 ${content.idioms.length} · 간격반복</p></a>
       <a class="card link" href="#/patterns"><div class="emoji">🧩</div><h3>회화 패턴</h3><p class="muted small">${content.patterns.length}개 말하기 블록 · 내 문장 만들기</p></a>
-      <a class="card link" href="#/grammar"><div class="emoji">🏗️</div><h3>말하기 문법 뼈대</h3><p class="muted small">${content.grammar.length}개 레슨 · 시제·연결어·가정법</p></a>
+      <a class="card link" href="#/grammar"><div class="emoji">🏗️</div><h3>말하기 문법 뼈대</h3><p class="muted small">${content.grammar.length}강 · 중·고등 기초부터 시제·가정법까지</p></a>
       <a class="card link" href="#/listening"><div class="emoji">🎧</div><h3>듣기·받아쓰기</h3><p class="muted small">${content.listening.length}문장 · 속도조절 TTS 딕테이션</p></a>
       <a class="card link" href="#/speaking"><div class="emoji">🎙️</div><h3>쉐도잉·따라말하기</h3><p class="muted small">STT 정확도 채점 + 발음 피드백</p></a>
       <a class="card link" href="#/dialog"><div class="emoji">💬</div><h3>대화 롤플레이</h3><p class="muted small">${content.dialogs.length}개 실생활 시나리오 · TTS/STT 대화</p></a>

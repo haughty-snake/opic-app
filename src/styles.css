@@ -154,3 +154,15 @@ details summary { cursor: pointer; color: var(--muted); }
 .heat { display: grid; grid-template-columns: repeat(14, 1fr); gap: 4px; }
 .heat i { aspect-ratio: 1; border-radius: 4px; background: rgba(255, 255, 255, .06); }
 .heat i.l1 { background: rgba(124, 92, 255, .35); } .heat i.l2 { background: rgba(124, 92, 255, .65); } .heat i.l3 { background: var(--p2); }
+
+/* Mobile full-menu drawer */
+.drawer-backdrop { display: none; position: fixed; inset: 0; background: rgba(0, 0, 0, .6); z-index: 40; backdrop-filter: blur(4px); }
+.drawer-backdrop.open { display: block; }
+.drawer { position: fixed; left: 12px; right: 12px; bottom: calc(76px + var(--safe-b)); max-height: 70vh; overflow-y: auto; background: var(--bg2); border: 1px solid var(--line); border-radius: 20px; padding: 16px; z-index: 45; box-shadow: var(--shadow); display: none; }
+.drawer.open { display: block; animation: fade .2s ease; }
+.drawer-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+.drawer-grid a { display: flex; align-items: center; gap: 8px; padding: 10px 12px; border-radius: 12px; background: var(--glass); border: 1px solid var(--line); text-decoration: none; color: var(--text); font-size: .9rem; }
+.drawer-grid a.on { border-color: var(--p1); background: var(--glass2); }
+.tabbar button { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: .7rem; color: var(--muted); background: transparent; border: 0; padding: 4px; border-radius: 10px; cursor: pointer; }
+.tabbar button b { font-size: 1.3rem; font-weight: 400; }
+

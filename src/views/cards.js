@@ -40,7 +40,7 @@ export default function cards(root) {
         ${chips([['vocab', `단어 (${content.vocab.length})`], ['idioms', `숙어·구동사 (${content.idioms.length})`], ['fav', '★ 즐겨찾기']], deck, 'data-deck')}
         ${chips([['study', '🃏 암기 세션'], ['browse', '📋 전체 목록']], mode, 'data-mode')}
       </div>
-      ${chips(topics.slice(0, 14).map((t) => [t, t === 'ALL' ? '전체 주제' : t]), topic, 'data-topic')}
+      ${chips(topics.slice(0, 18).map((t) => [t, t === 'ALL' ? '전체 주제' : t]), topic, 'data-topic')}
 
       <div class="row small muted" style="margin-bottom:12px">
         <span>총 ${list.length}개</span> · <span>복습 대기 ${dueCnt}개</span> · <span>완전 암기 ${learnedCnt}개</span>

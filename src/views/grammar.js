@@ -2,25 +2,35 @@ import { getState, update, addXP } from '../lib/store.js';
 import { content } from '../lib/content.js';
 import { speak, listen, sttSupported } from '../lib/speech.js';
 import { compare } from '../lib/text.js';
-import { $, esc, header, marksHTML, toast } from '../lib/ui.js';
+import { $, esc, header, chips, marksHTML, toast } from '../lib/ui.js';
 
 export default function grammar(root) {
   let curId = null;
+  let stage = 'ALL';
   let rec = null;
+
+  const getStage = (g) => {
+    if (g.stage) return g.stage;
+    if (g.level === 'NH' || g.level === 'IL') return '중등 기초';
+    if (g.level?.startsWith('IM')) return '고등 필수';
+    return 'OPIc 실전';
+  };
 
   function render() {
     const s = getState();
     const lessons = content.grammar;
+    const filtered = stage === 'ALL' ? lessons : lessons.filter((g) => getStage(g) === stage);
     if (!curId) {
       root.innerHTML = `
-        ${header('말하기 문법 뼈대', '시험용 암기 문법이 아니라, 영어로 말을 조립하는 핵심 뼈대 25강입니다.')}
+        ${header('말하기 문법 뼈대 (중·고등 기초 ~ OPIc)', '중학교·고등학교 필수 회화 구조부터 AL 고급 표현까지 말하기 위주로 조립합니다.')}
+        ${chips([['ALL', `전체 (${lessons.length})`], ['중등 기초', '중등 기초 (NH~IL)'], ['고등 필수', '고등 필수 (IM)'], ['OPIc 실전', 'OPIc 실전 (IH~AL)']], stage, 'data-stage')}
         <div class="grid">
-          ${lessons.map((g, i) => {
+          ${filtered.map((g, i) => {
             const st = s.grammar[g.id];
             return `
               <div class="card link" data-open="${esc(g.id)}">
                 <div class="row" style="justify-content:space-between">
-                  <span class="tag">${esc(g.level)}</span>
+                  <span><span class="tag">${esc(g.level)}</span><span class="tag cyan">${esc(getStage(g))}</span></span>
                   <span class="small ${st?.done ? 'ok' : 'muted'}">${st?.done ? `완료 ✓ (${st.best}%)` : `Lesson ${i + 1}`}</span>
                 </div>
                 <h3 style="margin-top:8px">${esc(g.title)}</h3>
@@ -30,6 +40,7 @@ export default function grammar(root) {
           }).join('')}
         </div>
       `;
+      root.querySelectorAll('[data-stage]').forEach((el) => (el.onclick = () => { stage = el.dataset.stage; render(); }));
       root.querySelectorAll('[data-open]').forEach((el) => (el.onclick = () => { curId = el.dataset.open; render(); }));
       return;
     }

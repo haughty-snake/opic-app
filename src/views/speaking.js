@@ -24,7 +24,7 @@ export default function speaking(root) {
 
   function render() {
     const it = list[idx];
-    const levels = ['ALL', 'IL', 'IM1', 'IM2', 'IM3', 'IH', 'AL'];
+    const levels = ['ALL', 'NH', 'IL', 'IM1', 'IM2', 'IM3', 'IH', 'AL'];
     const canSTT = sttSupported();
 
     root.innerHTML = `
@@ -107,5 +107,8 @@ export default function speaking(root) {
   }
 
   load();
-  return () => { if (rec) rec.stop(); };
+  return () => {
+    if (rec) rec.stop();
+    if (audioRec) { audioRec.stop().catch(() => {}); audioRec = null; }
+  };
 }

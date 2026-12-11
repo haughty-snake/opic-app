@@ -10,16 +10,16 @@ export default function patterns(root) {
   let rec = null;
 
   function render() {
-    const levels = ['ALL', 'IL', 'IM1', 'IM2', 'IM3', 'IH', 'AL'];
+    const levels = ['ALL', 'NH', 'IL', 'IM1', 'IM2', 'IM3', 'IH', 'AL'];
     const list = content.patterns.filter((p) =>
       (lv === 'ALL' || p.level === lv) &&
       (!query || (p.pattern + p.ko + p.use).toLowerCase().includes(query.toLowerCase()))
     );
 
     root.innerHTML = `
-      ${header('회화 패턴 블록', '패턴 1개를 익히면 수십 문장을 즉흥으로 말할 수 있습니다. 내 문장을 만들어 소리 내어 말해보세요.')}
+      ${header('회화 패턴 블록', '중·고등 기본 회화부터 OPIc 고급 필러·스토리텔링까지, 패턴으로 즉흥 말하기를 익힙니다.')}
       <input type="text" id="q" placeholder="패턴·뜻·용도 검색 (예: filler, 비교, into...)" value="${esc(query)}" style="margin-bottom:10px" />
-      ${chips(levels.map((l) => [l, l === 'ALL' ? '전체' : l]), lv, 'data-lv')}
+      ${chips(levels.map((l) => [l, l === 'ALL' ? '전체' : l === 'NH' ? 'NH (중·고등 기초)' : l]), lv, 'data-lv')}
       <div class="stack">
         ${list.map((p) => `
           <div class="card">

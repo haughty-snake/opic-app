@@ -19,7 +19,7 @@ export default function listening(root) {
 
   function render() {
     const it = list[idx];
-    const levels = ['ALL', 'IL', 'IM1', 'IM2', 'IM3', 'IH', 'AL'];
+    const levels = ['ALL', 'NH', 'IL', 'IM1', 'IM2', 'IM3', 'IH', 'AL'];
     root.innerHTML = `
       ${header('듣기·받아쓰기 (딕테이션)', '원어민 속도로 듣고 받아 적으며 연음과 문장 구조를 귀에 익힙니다.')}
       ${chips(levels.map((l) => [l, l === 'ALL' ? '전체' : l]), lv, 'data-lv')}

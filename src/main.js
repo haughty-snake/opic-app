@@ -23,7 +23,7 @@ export const ROUTES = [
   { path: 'dialog', label: '대화 롤플레이', ico: '💬', view: dialog, group: '훈련' },
   { path: 'scripts', label: '문제은행·템플릿', ico: '📚', view: scripts, group: 'OPIc 실전' },
   { path: 'mock', label: '모의고사', ico: '⏱️', view: mock, group: 'OPIc 실전', tab: true },
-  { path: 'settings', label: '설정·백업', ico: '⚙️', view: settings, group: '기타', tab: true },
+  { path: 'settings', label: '설정·백업', ico: '⚙️', view: settings, group: '기타' },
 ];
 
 function renderNav(active) {
@@ -35,7 +35,27 @@ function renderNav(active) {
   }
   document.getElementById('sidebar').innerHTML = html + '</nav>';
   document.getElementById('tabbar').innerHTML = ROUTES.filter((r) => r.tab)
-    .map((r) => `<a href="#/${r.path}" id="tab-${r.path}" class="${r.path === active ? 'on' : ''}"><b>${r.ico}</b>${r.label.split('·')[0]}</a>`).join('');
+    .map((r) => `<a href="#/${r.path}" id="tab-${r.path}" class="${r.path === active ? 'on' : ''}"><b>${r.ico}</b>${r.label.split('·')[0]}</a>`).join('')
+    + `<button id="tab-more" type="button"><b>☰</b>전체</button>`;
+
+  let drawer = document.getElementById('mobile-drawer');
+  let backdrop = document.getElementById('mobile-backdrop');
+  if (!drawer) {
+    backdrop = document.createElement('div');
+    backdrop.id = 'mobile-backdrop';
+    backdrop.className = 'drawer-backdrop';
+    drawer = document.createElement('div');
+    drawer.id = 'mobile-drawer';
+    drawer.className = 'drawer';
+    document.body.append(backdrop, drawer);
+  }
+  drawer.innerHTML = `<div class="row" style="justify-content:space-between;margin-bottom:10px"><b>전체 메뉴</b><button id="drawer-close" class="btn ghost small">닫기 ✕</button></div>
+    <div class="drawer-grid">${ROUTES.map((r) => `<a href="#/${r.path}" class="${r.path === active ? 'on' : ''}">${r.ico} ${r.label}</a>`).join('')}</div>`;
+  const toggle = (open) => { drawer.classList.toggle('open', open); backdrop.classList.toggle('open', open); };
+  toggle(false);
+  document.getElementById('tab-more').onclick = () => toggle(!drawer.classList.contains('open'));
+  backdrop.onclick = () => toggle(false);
+  document.getElementById('drawer-close').onclick = () => toggle(false);
 }
 
 let cleanup = null;
