@@ -7,17 +7,18 @@
 
 ---
 
-## 1. 주요 기능 및 화면 구성 (11개 메뉴)
+## 1. 주요 기능 및 화면 구성 (12개 메뉴)
 
 | 메뉴 | 경로 | 핵심 기능 |
 |---|---|---|
-| **홈** | `#/home` | 현재→목표 등급, 오늘 XP, 연속 학습일(Streak), 28일 히트맵, 빠른 자가 레벨 진단 |
+| **홈** | `#/home` | 현재→목표 등급, 오늘 XP, Streak, 28일 히트맵, Paul Nation Four Strands 4대 균형 학습 트래커, 레벨 진단 |
 | **로드맵** | `#/roadmap` | NH → IL → IM1 → IM2 → IM3 → IH → AL 7단계 목표, 집중 영역, 체크리스트 |
+| **매뉴얼·학습법** | `#/manual` | 전체 12개 기능 상세 사용법, 적용된 SLA 논문·이론, 등급별 추천 루틴, 백업·복구 가이드 |
 | **단어·숙어** | `#/cards` | 에빙하우스 망각곡선 기억률(%) + SM-2 긴급복습, 4가지 암기 모드(플래시카드·자동 재생 암기·4지선다·빈칸 타이핑), 검색 |
 | **회화 패턴** | `#/patterns` | 246개 말하기 블록, 패턴별 예문 듣기, 내 문장 직접 말하기(STT)/작성 |
 | **말하기 문법** | `#/grammar` | 중등 기초·고등 필수·OPIc 실전 47강, 한→영 말하기/입력 드릴 및 정확도 채점 |
 | **듣기·받아쓰기** | `#/listening` | 0.7x / 0.95x / 1.15x 속도 조절 TTS 딕테이션, 단어 단위 오답 밑줄 비교 |
-| **쉐도잉·말하기** | `#/speaking` | 원어민 음성 따라 말하기, STT 실시간 채점, 미지원 환경 녹음(`MediaRecorder`) 대체 |
+| **쉐도잉·4/3/2** | `#/speaking` | Kadota-Tamai 쉐도잉(STT 채점 + 녹음 비교) & Paul Nation 4/3/2 유창성 훈련(90초→60초→45초) |
 | **대화 롤플레이** | `#/dialog` | 중·고등 일상 기본 회화부터 OPIc 실전까지 45개 2인 대화 (A: TTS / B: STT·입력) |
 | **문제은행·템플릿** | `#/scripts` | 152개 OPIc 문항(IM vs AL 비교 + 나만의 스크립트 메모) + 9종 유형별 답변 프레임 |
 | **모의고사** | `#/mock` | Background Survey 선택 → 5문항(미니)/15문항(실전), Eva 2회 제한 재생, WPM·연결어·시제 분석 |
@@ -104,7 +105,8 @@ npm run android:build  # Debug APK 생성 (android/app/build/outputs/apk/debug/a
 
 ## 6. 문서 목록
 - [역할자 정의 (기획/개발/페르소나)](docs/roles.md)
-- [벤치마킹 분석 (Duolingo, Anki, Speak, ELSA, Cake, OPIc 강의)](docs/benchmark.md)
+- [벤치마킹 분석 (Duolingo, Anki, Speak, ELSA, Cake, OPIc 강의, 라이선스 검토)](docs/benchmark.md)
+- [적용된 영어 학습 이론 및 논문 근거 (SLA Research Basis)](docs/learning-theory.md)
 - [OPIc 등급 및 공략 가이드 (NH→AL)](docs/opic-guide.md)
 - [주요 의사결정 로그](docs/decisions.md)
 - [화면 이동 및 상태 다이어그램](docs/navigation-state-diagram.md)

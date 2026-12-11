@@ -13,15 +13,17 @@ import mock from './views/mock.js';
 import scripts from './views/scripts.js';
 import dialog from './views/dialog.js';
 import settings from './views/settings.js';
+import manual from './views/manual.js';
 
 export const ROUTES = [
   { path: 'home', label: '홈', ico: '🏠', view: home, group: '학습', tab: true },
   { path: 'roadmap', label: '로드맵', ico: '🗺️', view: roadmap, group: '학습' },
+  { path: 'manual', label: '매뉴얼·학습법', ico: '📖', view: manual, group: '학습' },
   { path: 'cards', label: '단어·숙어', ico: '🧠', view: cards, group: '기초 체력', tab: true },
   { path: 'patterns', label: '회화 패턴', ico: '🧩', view: patterns, group: '기초 체력' },
   { path: 'grammar', label: '말하기 문법', ico: '🏗️', view: grammar, group: '기초 체력' },
   { path: 'listening', label: '듣기·받아쓰기', ico: '🎧', view: listening, group: '훈련', tab: true },
-  { path: 'speaking', label: '쉐도잉·말하기', ico: '🎙️', view: speaking, group: '훈련' },
+  { path: 'speaking', label: '쉐도잉·4/3/2', ico: '🎙️', view: speaking, group: '훈련' },
   { path: 'dialog', label: '대화 롤플레이', ico: '💬', view: dialog, group: '훈련' },
   { path: 'scripts', label: '문제은행·템플릿', ico: '📚', view: scripts, group: 'OPIc 실전' },
   { path: 'mock', label: '모의고사', ico: '⏱️', view: mock, group: 'OPIc 실전', tab: true },

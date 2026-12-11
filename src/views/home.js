@@ -17,6 +17,13 @@ export default function home(root) {
   const doneChecks = checks.filter((c) => s.checklist[c.id]).length;
   const lvlPct = checks.length ? Math.round((doneChecks / checks.length) * 100) : 0;
 
+  // Paul Nation's Four Strands balance (Input / Output / Form / Fluency)
+  const strInput = Object.keys(s.listening).length;
+  const strOutput = s.mocks.length * 5 + Object.keys(s.dialogs).length * 2 + Object.keys(s.myScripts || {}).length;
+  const strForm = Object.keys(s.srs).length + Object.keys(s.grammar).length * 5;
+  const strFluency = Object.keys(s.speaking).length;
+  const strMax = Math.max(strInput, strOutput, strForm, strFluency, 1);
+
   // 28-day heatmap
   const cells = [];
   for (let i = 27; i >= 0; i--) {
@@ -91,6 +98,18 @@ export default function home(root) {
     </div>
 
     <div class="card" style="margin-top:20px">
+      <div class="row" style="justify-content:space-between;margin-bottom:10px">
+        <h3 style="margin:0">Paul Nation Four Strands (4대 균형 학습)</h3>
+        <a href="#/manual" class="small">📖 학습법·매뉴얼</a>
+      </div>
+      <div class="grid two" style="gap:10px;margin-bottom:16px">
+        ${[
+          ['🎧 의미 입력 (듣기)', strInput],
+          ['💬 의미 출력 (모의고사·대화·스크립트)', strOutput],
+          ['🧠 언어 집중 (단어·문법)', strForm],
+          ['⚡ 유창성 (쉐도잉·4/3/2)', strFluency],
+        ].map(([label, val]) => `<div><div class="row small" style="justify-content:space-between"><span>${label}</span><b>${val}</b></div><div class="bar"><i style="width:${Math.round((val / strMax) * 100)}%"></i></div></div>`).join('')}
+      </div>
       <div class="row" style="justify-content:space-between;margin-bottom:10px">
         <h3 style="margin:0">최근 28일 학습 기록</h3>
         <span class="muted small">레벨 진행도 ${levelIndex(s.profile.level) + 1} / ${LEVELS.length}</span>
